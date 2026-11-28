@@ -1,0 +1,12 @@
+{
+  "source": "data/existing/robot_lift_verified/experiments/lift_near_id0_20261123_0320/mission/ros/ros_policy_relay_cpp_8490_1795371598084.log",
+  "source_sha256": "5434e5e87e64f72c2da1f83a4d1da33c8f949c75a421d3553a37f262ec8d0b6f",
+  "policy_inferences": 82,
+  "dispatched": 41,
+  "source_duration_s": 38.601441383361816,
+  "video_frames": 928,
+  "fps": 24,
+  "max_absolute_dispatched_correction_mrad": 1.4400000000001079,
+  "separate_baseline_hardware_run": false,
+  "movie_sha256": "42120d6f15072c9f18331f9c751f301872343a776c7a8e4475a75b475bc36f07"
+}

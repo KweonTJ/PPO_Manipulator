@@ -1,0 +1,47 @@
+{
+  "run_id": "v6_smoke_20261128T095619_612774Z",
+  "kind": "smoke",
+  "conditions": [
+    {
+      "residual_scale": 0.0,
+      "episodes": 2,
+      "successes": 2,
+      "success_rate": 1.0,
+      "mean_total_reward": 232.7058813014305,
+      "outcomes": {
+        "success": 2
+      },
+      "common_success_mean_time_s": 30.299999999994085,
+      "common_success_mean_delta_s": 0.0
+    },
+    {
+      "residual_scale": 0.06,
+      "episodes": 2,
+      "successes": 2,
+      "success_rate": 1.0,
+      "mean_total_reward": 221.33659288433256,
+      "outcomes": {
+        "success": 2
+      },
+      "common_success_mean_time_s": 30.359999999994052,
+      "common_success_mean_delta_s": 0.05999999999996675
+    },
+    {
+      "residual_scale": 0.12,
+      "episodes": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "mean_total_reward": 122.30274422014574,
+      "outcomes": {
+        "success": 1,
+        "stale_rgb_target": 1
+      },
+      "common_success_mean_time_s": 30.499999999993975,
+      "common_success_mean_delta_s": 0.19999999999988916
+    }
+  ],
+  "common_success_n": 1,
+  "common_success_seeds": [
+    8000
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "selected_id": 0,
+  "operator_confirmed_full_success": true,
+  "automatic_full_sequence": true,
+  "retract_mode": "lift",
+  "sequence": [
+    "pick",
+    "lift",
+    "rotate_right_90",
+    "lower_to_captured_grasp_pose",
+    "open",
+    "stay"
+  ],
+  "body_retraction": false,
+  "model_sha256": "fe3656701f104022872ad804ac120496c4b31de8cf9e7c3a2f94250e4ceef00c",
+  "calibration_fit_applied": false
+}

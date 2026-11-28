@@ -1,0 +1,31 @@
+[INFO] [1795371598.466949745] [v4l2_camera]: Driver: uvcvideo
+[INFO] [1795371598.467144663] [v4l2_camera]: Version: 331668
+[INFO] [1795371598.467159479] [v4l2_camera]: Device: USB Composite Device:     HCAM0
+[INFO] [1795371598.467165336] [v4l2_camera]: Location: usb-3610000.usb-2.4
+[INFO] [1795371598.467170008] [v4l2_camera]: Capabilities:
+[INFO] [1795371598.467174744] [v4l2_camera]:   Read/write: NO
+[INFO] [1795371598.467180024] [v4l2_camera]:   Streaming: YES
+[INFO] [1795371598.467193432] [v4l2_camera]: Current pixel format: YUYV @ 320x240
+[INFO] [1795371598.467282651] [v4l2_camera]: Available pixel formats: 
+[INFO] [1795371598.467291195] [v4l2_camera]:   MJPG - Motion-JPEG
+[INFO] [1795371598.467295739] [v4l2_camera]:   YUYV - YUYV 4:2:2
+[INFO] [1795371598.467300316] [v4l2_camera]: Available controls: 
+[INFO] [1795371598.467312412] [v4l2_camera]:   Brightness (1) = 0
+[INFO] [1795371598.467319452] [v4l2_camera]:   Contrast (1) = 256
+[INFO] [1795371598.467325596] [v4l2_camera]:   Saturation (1) = 256
+[INFO] [1795371598.467331516] [v4l2_camera]:   Gamma (1) = 20
+[INFO] [1795371598.467337437] [v4l2_camera]:   Gain (1) = 4
+[INFO] [1795371598.467343293] [v4l2_camera]:   Power Line Frequency (3) = 0
+[INFO] [1795371598.468230423] [v4l2_camera]:   White Balance Temperature (1) = 4500
+[INFO] [1795371598.468269656] [v4l2_camera]:   Sharpness (1) = 128
+[INFO] [1795371598.468280249] [v4l2_camera]:   Backlight Compensation (1) = 0
+[ERROR] [1795371598.468296025] [v4l2_camera]: Failed getting value for control 10092545: Permission denied (13); returning 0!
+[INFO] [1795371598.468399228] [v4l2_camera]:   Camera Controls (6) = 0
+[INFO] [1795371598.468413757] [v4l2_camera]:   Auto Exposure (3) = 3
+[INFO] [1795371598.469310871] [v4l2_camera]:   Exposure Time, Absolute (1) = 80 [inactive]
+[WARN] [1795371598.473799453] [eef_camera.v4l2_camera]: Control type not currently supported: 6, for control: Camera Controls
+[INFO] [1795371598.474466961] [eef_camera.v4l2_camera]: camera calibration URL: file:///home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/eef_usb_camera.yaml
+[WARN] [1795371598.475203719] [eef_camera.v4l2_camera]: [usb_composite_device:_____hcam0] does not match eef_usb_camera in file /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/eef_usb_camera.yaml
+[INFO] [1795371598.492065084] [v4l2_camera]: Starting camera
+[WARN] [1795371598.559793628] [eef_camera.v4l2_camera]: Image encoding not the same as requested output, performing possibly slow conversion: yuv422_yuy2 => rgb8
+[INFO] [1795371642.023420396] [rclcpp]: signal_handler(SIGINT/SIGTERM)

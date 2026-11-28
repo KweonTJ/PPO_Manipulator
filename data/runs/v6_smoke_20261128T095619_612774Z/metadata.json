@@ -1,0 +1,32 @@
+{
+  "run_id": "v6_smoke_20261128T095619_612774Z",
+  "kind": "smoke",
+  "status": "completed",
+  "seeds": [
+    8000,
+    8003
+  ],
+  "scales": [
+    0.0,
+    0.06,
+    0.12
+  ],
+  "deterministic": true,
+  "simulation_only": true,
+  "model_sha256": "6d8fc7f6607cc49a654dc577260e61947aa9e1b8fe23f6160330c15e0558c8c1",
+  "script_sha256": "d0a5a1c557601446eff204786060f39b6a98212ec05213d2943a50ca37492aa1",
+  "source_transfer_manifest_sha256": "f16258b31e4d55ddcc387eab1f8c50f0a97373cca775fb57ee0875187847d35c",
+  "control_period_s": 0.02,
+  "packages": {
+    "gymnasium": "1.3.0",
+    "mujoco": "3.10.0",
+    "stable-baselines3": "2.9.0",
+    "torch": "2.13.0",
+    "numpy": "2.4.6",
+    "opencv-python": "5.0.0.93",
+    "scipy": "1.17.1"
+  },
+  "completed_episodes": 6,
+  "paired_initial_conditions_verified": true,
+  "finished_utc": "2026-11-28T09:56:39.720666+00:00"
+}

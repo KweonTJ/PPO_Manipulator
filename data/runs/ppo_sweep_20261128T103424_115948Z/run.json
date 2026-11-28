@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-28T10:34:24.116260+00:00",
+  "seed_pairs": 3,
+  "jobs": 12,
+  "workers": 4,
+  "device": "cpu",
+  "vec_env": "DummyVecEnv",
+  "forecast_steps": 2408448,
+  "environment_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+  "script_sha256": "b5ef31b479ad8495bf9ff7c7f3a8ee0b5f544b7a522ee2a41d9496fe33ea3943",
+  "packages": {
+    "stable-baselines3": "2.9.0",
+    "torch": "2.13.0",
+    "gymnasium": "1.3.0",
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "opencv-python": "5.0.0.93"
+  },
+  "checkpoint_code_sha256": "26613c48b2754636f7d0e2d76bd29ba0f2cb219aeafbc48b9833d2d9c59f5178",
+  "restarts": [
+    {
+      "utc": "2026-11-28T10:40:29.413130+00:00",
+      "previous_script": "49754e1c0bc7e3e6dd3e7ca233086a7d8737bd8b76984a0428b79a87f8cd2fe2"
+    }
+  ],
+  "ended_utc": "2026-11-28T11:20:41.867174+00:00"
+}

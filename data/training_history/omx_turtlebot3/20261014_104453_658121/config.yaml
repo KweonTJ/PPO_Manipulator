@@ -1,0 +1,62 @@
+# A new experiment. Never loaded by the legacy arm_grasp trainers.
+name: omx_turtlebot3
+schema_version: 1
+scene: assets/mjcf/omx_turtlebot3/scene.xml
+stay: [0.104311, 0.027612, -0.001534, -1.638291]
+physics_timestep: 0.002
+frame_skip: 10
+joint_step: 0.014
+residual_scale: 0.12
+gripper_open: 0.019
+gripper_close: -0.010
+gripper_force_limit: 2.0  # N, simulation assumption: hardware force is uncalibrated.
+joint_margin: 0.015
+max_episode_steps: 1800
+phase_timeout_steps: 600
+position_tolerance: 0.007
+grasp_offset_z: 0.006  # Clear the shelf front lip with the wrist collision mesh.
+joint_tolerance: 0.055
+stable_steps: 12
+seed: 42
+
+scene_layout:
+  # Training placement, not measured robot-to-shelf/follower calibration.
+  shelf_position: [0.235, 0.0, 0.0]
+  shelf_stack_pitch: 0.156  # Unmeasured interlock pitch: preserve digital-twin estimate.
+  follower_position: [-0.052, -0.320, 0.0]
+  follower_deck_z: 0.070
+  object_size: [0.050, 0.050, 0.050]  # User confirmed 2026-10-14: 5 cm cube.
+  object_mass: 0.035
+  object_friction: 0.9
+  object_x: 0.200
+  lower_object_x: 0.145
+  object_y: [-0.060, 0.060]
+  position_jitter: 0.002
+
+perception:
+  mode: pose_sensor_surrogate
+  # Ground-truth poses with noise/validity gates, NOT an ArUco image detector.
+  marker_ids: [1, 2, 3, 4]
+  position_noise_std: 0.001
+  dropout_probability: 0.01
+  stable_frames: 3
+
+curriculum:
+  # All episodes start at Stay. No grasped/phase-skipping resets.
+  target_levels: [2]
+  # Lower shelf remains in the scene; enable only after clearance validation.
+  require_reachable_target: true
+
+ppo:
+  total_timesteps: 500000
+  n_envs: 4
+  n_steps: 512
+  batch_size: 256
+  n_epochs: 5
+  learning_rate: 0.0003
+  gamma: 0.995
+  gae_lambda: 0.95
+  ent_coef: 0.002
+  net_arch: [128, 128]
+  device: auto
+  checkpoint_steps: 20000

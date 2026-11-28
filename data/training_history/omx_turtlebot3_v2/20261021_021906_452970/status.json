@@ -1,0 +1,27 @@
+{
+  "status": "interrupted",
+  "pid": 13429,
+  "steps": 26724,
+  "planned_steps": 500000,
+  "episodes": 12,
+  "training_successes": 12,
+  "by_level": {
+    "1": {
+      "episodes": 7,
+      "successes": 7
+    },
+    "2": {
+      "episodes": 5,
+      "successes": 5
+    }
+  },
+  "confirmed_scans": 12,
+  "completed_approaches": 12,
+  "failures": {
+    "success": 12
+  },
+  "last_checkpoint": "omx_turtlebot3_v2_20000_steps.zip",
+  "elapsed_seconds": 28.8,
+  "updated_utc": "2026-10-20T17:19:38.353164+00:00",
+  "error": "KeyboardInterrupt()"
+}

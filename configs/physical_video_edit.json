@@ -1,0 +1,7 @@
+{
+  "left": {"label": "룰베이스 기본 mp_control", "file": "video/original/KakaoTalk_20260616_151305719.mp4", "start": 75, "end": 121, "visible_lift_approx_s": 92, "youtube": "https://youtu.be/wjoOCyJBLjs"},
+  "right": {"label": "mp_control + PPO", "file": "video/original/KakaoTalk_20261124_102736920.mp4", "start": 44, "end": 86, "visible_lift_approx_s": 61, "crop_xywh": [12, 48, 944, 472]},
+  "fps": 25,
+  "last_hold_s": 2,
+  "provenance": "The user identified the June clip as mp_control only and the November KakaoTalk clips as PPO enabled. Right panel shows the physical camera of November scenario A. The identification is by the operator. Camera, object and initial layout differ. The footage is illustrative; source time is not a controlled cycle-time measurement."
+}

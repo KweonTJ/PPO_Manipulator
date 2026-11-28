@@ -1,0 +1,91 @@
+{
+  "is_success": true,
+  "phase": "RETURN_STAY",
+  "phase_index": 8,
+  "max_phase": 8,
+  "waypoint": 4,
+  "target_id": 1,
+  "target_level": 2,
+  "steps": 1525,
+  "failure_reason": "",
+  "bilateral_contact": false,
+  "deck_contact": true,
+  "collision_depth": 0.0,
+  "grasped": true,
+  "placed": true,
+  "stay_error": 0.00340523520490168,
+  "phase_history": [
+    "RECOGNIZE",
+    "OPEN",
+    "REACH",
+    "GRIP",
+    "RETRACT",
+    "ROTATE_RIGHT",
+    "EXTEND_LOWER",
+    "PLACE",
+    "RETURN_STAY"
+  ],
+  "perception_mode": "rgb_corner_pnp_pose_surrogate",
+  "model_version": "omx_turtlebot3_v6",
+  "base_fixed": true,
+  "object_count": 2,
+  "active_shelf_level": 2,
+  "marker_ids": [
+    1,
+    2
+  ],
+  "base_position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "layout_attempts": 1,
+  "initial_object_positions": [
+    [
+      0.22220343031851508,
+      -0.05895113982815589,
+      0.34014261380305805
+    ],
+    [
+      0.21381119416885422,
+      0.07496721034716869,
+      0.3430769832281612
+    ]
+  ],
+  "object_yaws": [
+    0.14158467087965293,
+    0.06956744675623275
+  ],
+  "support_heights": [
+    0.030842613803058,
+    0.03377698322816116
+  ],
+  "target_x": 0.22220343031851508,
+  "target_y": -0.05895113982815589,
+  "target_z": 0.34014261380305805,
+  "overview_confirmed": true,
+  "distinct_overview_frames": 3,
+  "target_view_frames": 5,
+  "recognition_stage": "TARGET",
+  "close_range_target_rgb_updates": 20,
+  "live_rgb_replans": 0,
+  "layout_rejections": {},
+  "mission_history": [
+    "RECOGNIZE_BOTH",
+    "REOBSERVE_TARGET",
+    "MANIPULATE"
+  ],
+  "rotation_complete": true,
+  "rotation_start_height": 0.36723117825830087,
+  "rotation_end_height": 0.36491476460157957,
+  "planned_transport_height": 0.3707175912655385,
+  "max_rotation_object_height_error": 0.0023182781146652842,
+  "max_rotation_eef_height_error": 0.00014916559137001517,
+  "speed_multiplier": 1.2,
+  "commanded_joint_step": 0.0144,
+  "accelerated_steps": 1249,
+  "precision_steps": 276,
+  "simulated_seconds": 30.499999999993975,
+  "phase_changed": false,
+  "waypoint_changed": false
+}

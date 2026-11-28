@@ -1,0 +1,41 @@
+{
+  "condition": "gamma_low",
+  "training_seed": 1642,
+  "parent_steps": 400000,
+  "parent_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "initial_weights_sha256": "06cf9c6c87be33e56d7eaa1357907d4780f05328bea9091011669e2f7c6d00d9",
+  "effective_ppo": {
+    "learning_rate": 0.00015,
+    "gamma": 0.98,
+    "ent_coef": 0.002,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 5,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "normalize_advantage": true
+  },
+  "n_envs": 4,
+  "started_utc": "2026-11-28T10:55:04.479447+00:00",
+  "optimizer_updates_at_start": 975,
+  "steps": 200704,
+  "optimizer_updates_at_end": 1465,
+  "policy_zip_sha256": "c5d76a860670c8d27a176e701a5e81cffa412834f0d4c859199b61d037374db0",
+  "weights_sha256": "7894de24c34987364dfd1437b0a7b70ec7dc268a8aa941a14d3ba4e2bbf06d5e",
+  "last_update_metrics": {
+    "train/learning_rate": 0.00015,
+    "train/entropy_loss": -4.452111482620239,
+    "train/policy_gradient_loss": -0.004837568738730624,
+    "train/value_loss": 0.15180035093799232,
+    "train/approx_kl": 0.00720151187852025,
+    "train/clip_fraction": 0.0470703125,
+    "train/loss": 0.0348208025097847,
+    "train/explained_variance": 0.9967982769012451,
+    "train/std": 0.7374342679977417,
+    "train/n_updates": 1465.0,
+    "train/clip_range": 0.2
+  },
+  "finished_utc": "2026-11-28T11:06:21.679650+00:00"
+}

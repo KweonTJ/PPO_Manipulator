@@ -1,0 +1,13 @@
+{
+  "training_runs": 8,
+  "additional_source_files_copied": 89,
+  "source_checksums_verified": true,
+  "lineage_metric_points_checked_against_raw_csv": 864,
+  "lineage_steps": 600704,
+  "v5_full_run_steps": 1001472,
+  "png_svg_pairs": 7,
+  "visual_review": "all seven images inspected",
+  "stored_model_parameters_verified": true,
+  "relative_links": "verified",
+  "new_training_executed": false
+}

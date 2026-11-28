@@ -1,0 +1,23 @@
+{
+  "condition": "entropy_high",
+  "training_seed": 642,
+  "parent_steps": 400000,
+  "parent_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "initial_weights_sha256": "06cf9c6c87be33e56d7eaa1357907d4780f05328bea9091011669e2f7c6d00d9",
+  "effective_ppo": {
+    "learning_rate": 0.00015,
+    "gamma": 0.995,
+    "ent_coef": 0.02,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 5,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "normalize_advantage": true
+  },
+  "n_envs": 4,
+  "started_utc": "2026-11-28T10:26:04.138957+00:00",
+  "optimizer_updates_at_start": 975
+}

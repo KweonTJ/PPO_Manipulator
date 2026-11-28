@@ -1,0 +1,1611 @@
+{
+  "files": [
+    {
+      "path": "deploy_lift_turn_lower_20261123_0310/build.log",
+      "size": 228,
+      "sha256": "df223b7c514535c811cded1bc4f40df915f10f967eb87469715bac7b10c1e7fe"
+    },
+    {
+      "path": "deploy_lift_turn_lower_20261123_0310/lift_settle_build.log",
+      "size": 228,
+      "sha256": "f84802a2c20ddd474e6d7e4a6ebcf08cc484c159287f9c815efb58c8c8051b7f"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/final_joint_states.yaml",
+      "size": 519,
+      "sha256": "68e534eca1290bfd5df54ed357627eb5121164459e4ca181183dbc4e235cbb6f"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/launch.log",
+      "size": 28456,
+      "sha256": "eb0582cc4cd4417e87fbd40e9b3df92cde2d756459d7403e4df44dd294212db7"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/launch_ros/2026-11-23-03-19-57-722780-ubuntu-8483/launch.log",
+      "size": 2292,
+      "sha256": "30d912a72c8050ff8b8d408e7ebd4e8dc719406fa7936fd404dc172ac740fe67"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/controller_profile.yaml",
+      "size": 6772,
+      "sha256": "5308ac134569907d82b77262b30317b0cbb52a1da71854129cf4104bc2342c9c"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/gate.jsonl",
+      "size": 481,
+      "sha256": "d950872e3ea01854a916818ffebd22ad5b3db74587ef09cf38be5342e1731bac"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000000.png",
+      "size": 160695,
+      "sha256": "643c88bbb29889e5307a0ee968939fa5f1e6c3ecb3f90318eb4e0329c250cb49"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000001.png",
+      "size": 158869,
+      "sha256": "72df0a134664e2c1523e868d275d41bd4a8fdd2f3b0d33b02cec70e888f6a440"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000002.png",
+      "size": 163691,
+      "sha256": "104eeac8d1dbe31a256ebc7fbf2493368419f3a89619dde034ee3860869fcaf5"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000003.png",
+      "size": 163636,
+      "sha256": "02e90ad0d74e0b18cbdb183928a5cff2e467515a1f4fd34a4456f1ad0e89b7bb"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000004.png",
+      "size": 163380,
+      "sha256": "a24dee4741a83a2ccaaee2e7d7ca3b375e62350ddefb90a1785261cb23147de1"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000005.png",
+      "size": 147983,
+      "sha256": "e41171b2d151dd45111bcede2e013f7de1b2056761ce01a7399b46cc4774adef"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000006.png",
+      "size": 145771,
+      "sha256": "f30d1c9140e00f3600bbf200320fa00ad08104f1da179eb19be093bfadac6686"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000007.png",
+      "size": 155065,
+      "sha256": "4f123647dadff28fa0a299936b12e4a1f37bd7b056d7fc39c728692e9221288e"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000008.png",
+      "size": 146127,
+      "sha256": "80b2dc85762292b3f553d689c4a995285d3a2eff7ac15277ddcf06319b376617"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000009.png",
+      "size": 168493,
+      "sha256": "9291e3f8eb36d45032d520c2da73118279231d69d876d513b939ff6da7763d86"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000010.png",
+      "size": 193608,
+      "sha256": "b88c9b5ebb053186a1e0df152dd1a5396b6bb87f432de7304e60de15b8a95d5c"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000011.png",
+      "size": 191216,
+      "sha256": "e70a3fd3ceea4988f9166fc93b41c6cc40bd4eef37d0e664c9fb005e5d5bd697"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/frame_000012.png",
+      "size": 170539,
+      "sha256": "351c839c83c8c3f8ee7ad0ba9425c6df7aca5d5ce7ee472d9ca6028284bb3025"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/observer/observer.jsonl",
+      "size": 1107853,
+      "sha256": "6baf6c8320d9abf713bc7bede1611bc41011c9d663c340ea5ea0f0b529ede591"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/ros/mp_control_node_8488_1795371598084.log",
+      "size": 995,
+      "sha256": "18b21cc0386699f632a6327ebfa06fa98c4f73ef7b828d2d8c84a11d0767107e"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/ros/python_8492_1795371599912.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/ros/python_8494_1795371598784.log",
+      "size": 634,
+      "sha256": "2a65064fee49b6402899ddb5064162511b46a21e7d3ba95b886ee0436ef06d69"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/ros/ros_policy_relay_cpp_8490_1795371598084.log",
+      "size": 19158,
+      "sha256": "5434e5e87e64f72c2da1f83a4d1da33c8f949c75a421d3553a37f262ec8d0b6f"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/mission/ros/v4l2_camera_node_8486_1795371598327.log",
+      "size": 2671,
+      "sha256": "de6ec9c270a5ab919290244b2c9ba27e3b2902caf363aed68f06c7d631455025"
+    },
+    {
+      "path": "experiments/lift_near_id0_20261123_0320/result.json",
+      "size": 404,
+      "sha256": "0716138f56607edd491c017c63a271f0323ece162a885c8f28531670b976625f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/launch.log",
+      "size": 201301,
+      "sha256": "643ac821e903067c509022910ed05e85c5a82dfea5db2495a1117fc2a34278e7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/launch_ros/2026-11-23-03-11-41-717726-ubuntu-7940/launch.log",
+      "size": 2233,
+      "sha256": "74759d9cf025a3626f90fcdbeb9dbc5031df0ac922e0c03c7c1ed4036815ac2f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/controller_profile.yaml",
+      "size": 6730,
+      "sha256": "594a026d848a3362c2fef603af5c52d6c1f808c760bb7f82319142cad5ace28f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/gate.jsonl",
+      "size": 378,
+      "sha256": "fca87af8a4a45b7e3fcbc794e1ca6e19b4c866e1f2fab219521a95c32f111d76"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000000.png",
+      "size": 166744,
+      "sha256": "97bc836defd362b12dca569f9ded89760cb5b2b617fdf192c9ba7bf28f68625b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000001.png",
+      "size": 170502,
+      "sha256": "44839d3e9fe358352b773be67a665e63cd6a1824d208f11b56bf4448c65464d6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000002.png",
+      "size": 150284,
+      "sha256": "142bfaa0ecb38a91846c6ca5902b182a46e5b71912a260bdeb0c8b8b64c20f91"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000003.png",
+      "size": 150496,
+      "sha256": "56558344f0ade4b7bbc8e86d7630c698aa79f6cacdf15206db76d2f53edbd4bd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000004.png",
+      "size": 150356,
+      "sha256": "6dc43b1f20f3b5eb24e6b392d3ac579242242992868d7df660591be34d175d92"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000005.png",
+      "size": 146608,
+      "sha256": "c8ac7abb533ca1cce32bd450a0b5ee851a1525c63cb29f52655c6e6b98bba2ff"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000006.png",
+      "size": 147539,
+      "sha256": "05a71f3237bda60add972690bce17dabef0557cdf5affbb558975f0fe000994e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000007.png",
+      "size": 147625,
+      "sha256": "316b885749467859f7ef5f8c88e83bff082ca54fc0df6e43f0f3df9d34f31459"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000008.png",
+      "size": 147664,
+      "sha256": "2ba023a3230442ec65a18d5e9c1739fd673d437967c7472f6cdb373612dc20e7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000009.png",
+      "size": 147825,
+      "sha256": "e1d86f1d5ea0f4f35a8956c0a6693d15b142d1054c9a6ab194b14ae71edd40d6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000010.png",
+      "size": 147655,
+      "sha256": "ccc5594e8552f31e1fc0cb6f596f7fcda7571d3e747bcf9cc1d4d59fa48f96d7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000011.png",
+      "size": 147807,
+      "sha256": "146e863eda994ea95648abec1a8bc444ecd6bf25007d18627437dc7c900689f3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000012.png",
+      "size": 147828,
+      "sha256": "09300da2b8860b0a0914e600a31b4b9dbf2f8492d72b41aa1d0628fd8259ca78"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000013.png",
+      "size": 147750,
+      "sha256": "9f3f88d695b22c0a49a3d65b719e8048f3929358865541df85e70438b008410d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000014.png",
+      "size": 147658,
+      "sha256": "bac8089408726be30c821f5bec702f319716c204f48fd7d1d1a1d94add28ad96"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000015.png",
+      "size": 147660,
+      "sha256": "97bd29958db39f18ee08c870fd22d1aec2681dd9f93fabc4c8b706df6f10d74e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000016.png",
+      "size": 147714,
+      "sha256": "9acdc4d02120f4840f7adc58fc95b1c2372a24975fad3f007fbbe163be602f96"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000017.png",
+      "size": 147832,
+      "sha256": "e5d33a87427f5ad6fac455a956fc83799a8c81942cd4c7098b6f7b05ae801198"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000018.png",
+      "size": 147746,
+      "sha256": "2c6283d7c13302245f3a6af5a56955376cc87cd1a9f863c1ac50368367e8982e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000019.png",
+      "size": 147571,
+      "sha256": "7df26e351b25bd0273f5090a6ac45266251f0f68dcdeaea6a63c30555a06ced1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000020.png",
+      "size": 147754,
+      "sha256": "6708389d4fe5a39cd1fb9602e02deab996c68d115d5543fd589172850326fecc"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000021.png",
+      "size": 147690,
+      "sha256": "df3b96cc3bfec4e3196c2224c39523dc179510b5bcb19dc0241799c43992e346"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000022.png",
+      "size": 147560,
+      "sha256": "3a0884122828703a0a35c9adf38521e967d80d44b598b82b6dbdeb41d1e3a57b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000023.png",
+      "size": 147478,
+      "sha256": "cd67a588ef53fbbbb8fa80a91110c3ed19c079d422853a70e14649deb759adb9"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000024.png",
+      "size": 147575,
+      "sha256": "473ab168e4b68e628de8defcab487ff99fbe18480c0d6469d4cca5c7fa68e0c2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000025.png",
+      "size": 147517,
+      "sha256": "94e489b3a9584a702ed2a217d280bee6d80823197717bd2c20d5268105fdecf3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000026.png",
+      "size": 147634,
+      "sha256": "07c004020154794f124890ad715e3cc959104f958b08ba46f22ab9986a1f1832"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000027.png",
+      "size": 147556,
+      "sha256": "6921464069437045a378eb62bd0ebaecf8e93db8dc3059f4b477f57e71aaf925"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000028.png",
+      "size": 147482,
+      "sha256": "7b75bc7774d4143ba55b61c1bc2271b66635d356c68a3d6aeb6862df1dedded0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000029.png",
+      "size": 147486,
+      "sha256": "89e3977af6b4267c6a747c7019366a35a5330b09e89bc2a73e9c012c4a02f0d3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000030.png",
+      "size": 147700,
+      "sha256": "b66b3d8dd32c4c0d585847dd394315344d2574380ae667f4e417e18be7b785e1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000031.png",
+      "size": 147520,
+      "sha256": "edd8f320f663553dd68589f79dd5a9303b6725d8a3473757da8eb2baab069dce"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000032.png",
+      "size": 147598,
+      "sha256": "656c91e1140ca8000f307bc4cda62383a1ab3420676ac6f088cff6faadad040e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000033.png",
+      "size": 147531,
+      "sha256": "33fba00e04e2037958ae0801f26ecf43c0e356b200adeb892511bd1ff3cd8fa7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000034.png",
+      "size": 147588,
+      "sha256": "0c30fcc7c9a3b10b5ce24828f8fea86132aa72a9a5aaee24567fdffcff2befb2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000035.png",
+      "size": 147557,
+      "sha256": "f4d91241ead1643aa6d2344a2fab8851bdc6670a9671536c3a414051b850b251"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000036.png",
+      "size": 147670,
+      "sha256": "f68acbe961780e9c0713f8e8dd01c725a758936c1f91f99e0adc386b99b34034"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000037.png",
+      "size": 147425,
+      "sha256": "b516532a46ec88647d1298b2a71bb695ed397d83d28a9ad200ee6215692e5d52"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000038.png",
+      "size": 147501,
+      "sha256": "90037dbe22907ad457f5fc729b026b6a2a65fdcdaa81c4566d367c3f2429aacd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000039.png",
+      "size": 147544,
+      "sha256": "e64bae72c61bde566bdea36f9f3a2e438276393684122d5059e9619fee7d6fc6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000040.png",
+      "size": 147696,
+      "sha256": "2e8c0741f64b970a17d1a99bfe2093b04fc7dccfbe4aee63b97750ac5504fe19"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000041.png",
+      "size": 147626,
+      "sha256": "7b96971a4341cf34e9d553c28e7da22cd833433106165bf1cf71b5c4cdb75a85"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000042.png",
+      "size": 147793,
+      "sha256": "833cbb3bcb0ea4e6d8652484254404d9d9671a5372b76cd7cbbb16c5b17aa335"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000043.png",
+      "size": 147939,
+      "sha256": "2c54c385ef927f47e3b5d5e01a4cd56e0b363fbc601f59d58824469595119aed"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000044.png",
+      "size": 147588,
+      "sha256": "8b601f285dbe294a4e6818791e3ca1b7bcf87612ee8c17a23acdc2998fe5dce0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000045.png",
+      "size": 147849,
+      "sha256": "42e2f421ded8e2823554e2807c851a02f2c230f1a98970f12dabbffb942f6356"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000046.png",
+      "size": 147501,
+      "sha256": "645fb4cd9dc64e3a8a1169f5a5a21c3c2285b13256e4157e4500c2872d3c2240"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000047.png",
+      "size": 147575,
+      "sha256": "49a42f4ea846bb1bf9be129b8d4e5e70230c00bc50aa1cdd2eb90666f631a7ed"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000048.png",
+      "size": 147500,
+      "sha256": "50a792c8acb06a4f32988b4a9425004b2726edb3a57b510213735be7c446cedf"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000049.png",
+      "size": 147599,
+      "sha256": "d538e6b4674458291e9280d66aa7c20b05e05af52fd01423fe1e044c4f302e42"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000050.png",
+      "size": 147515,
+      "sha256": "64a2183252f1e35d31a2df092bce35b1ad03f3764f9d258545432440e15483ed"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000051.png",
+      "size": 147549,
+      "sha256": "31d513831b4d29ba935b18c9ee8aa23a9bd0b08225de9363082eb8f6744929f3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000052.png",
+      "size": 147500,
+      "sha256": "3e0e0650016be7d60273c9d1253c889c52ec5ed5dda7f792f8c49067f31630e0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000053.png",
+      "size": 147556,
+      "sha256": "02a6b8198f7f065d06ca097de82adeac96fb011cff31fe53d12b8c07ab9e0f38"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000054.png",
+      "size": 147539,
+      "sha256": "4d56ac623e892ddc01093c13381c58a751b342bf40bd9e38db3aa757a36a5a59"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000055.png",
+      "size": 147366,
+      "sha256": "b1c6e6f5d2e8262904ef5fd49818dda7789167bcb940589d2a02cb6eb7550cf3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000056.png",
+      "size": 147394,
+      "sha256": "6f5cece121f5376a610c4ff88c4591a75b214986d6702d881fddebaf19ba7615"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000057.png",
+      "size": 147534,
+      "sha256": "95fed6353238c550449b069de6124c49f0e17b2e8ec942a93448babefa410ce4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000058.png",
+      "size": 147471,
+      "sha256": "7a2b36bd67ab9bae2add44a1b8290ec8b11917a51b4038d6ab99ce8f45c177c8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000059.png",
+      "size": 147770,
+      "sha256": "9bd4a276a135fe714a8783931411c9cbe46af118e4f2a2a6caacbd78681c8f88"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000060.png",
+      "size": 147487,
+      "sha256": "57a50bed02edea06fd5d11fd3ae01590311d7bb2f6624d94d64dcc1bdb837cec"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000061.png",
+      "size": 147755,
+      "sha256": "83c2b6e4d8623cefa6875c14f1ca1f1d603735df0230dcdb6cde18a275d05062"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000062.png",
+      "size": 147606,
+      "sha256": "7b50d859924fe76ba11585e96718940a87af57073989bf845d60fc146f183e10"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000063.png",
+      "size": 147908,
+      "sha256": "1fa413fa1de815af451d1286542f0ffc0d43b650bcae088c579ae56f8702eea4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000064.png",
+      "size": 147550,
+      "sha256": "516dbee3850bfd8bdc7e5dc2931ac30094fc591db3c83c9b3da290ea611e8ac8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000065.png",
+      "size": 147552,
+      "sha256": "cbcaa8783013254a000a957a86ad92e264d7d69bc4802a517e1653b26c7a8ab4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000066.png",
+      "size": 147504,
+      "sha256": "935a7d085f0a8b4ecdb5fa158b56e3549bc538fa8621e534b9ba059e40d180bd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000067.png",
+      "size": 147612,
+      "sha256": "089b85d009b9efa3a11122d1025d46cc1aa816e9055bbdf9f35ba17572b1a0e2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000068.png",
+      "size": 147460,
+      "sha256": "c988e8226ac4379367e74f19d5e883a04f3c28b2d061b83ec6e51d2753eb1847"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000069.png",
+      "size": 147514,
+      "sha256": "cdff4008df4c933963e52b4230797ba7a581541d674e2e62637171a9fdf91a47"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000070.png",
+      "size": 147665,
+      "sha256": "77a29a788d22a000ea30c0eeb9cdad6362561cbd8b4f1192d8ad13907111dbbc"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000071.png",
+      "size": 147635,
+      "sha256": "ef5604f5ce8a15430cc6bc86b63581a2324b129cdb6c8f16af2507347c534c67"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000072.png",
+      "size": 147682,
+      "sha256": "9e8c464ad56b447cbf394b5433edb5c3a8d603c37d21bff1948387c49ac45f25"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000073.png",
+      "size": 147524,
+      "sha256": "fe8b0f547a6e47ef962123862889cd931a366d98bc5c95f71e8fe02feb22eb36"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000074.png",
+      "size": 147777,
+      "sha256": "0259693515a70c241d1f62ef67e80a4768e95583d30991e2c1e8916cede69ac6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000075.png",
+      "size": 147765,
+      "sha256": "f728e64a1d7052e6ca51566b8438550c2f2e748dc12b095bb77c2165f701c93e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000076.png",
+      "size": 147741,
+      "sha256": "42599ca48138be6f670d5281021f1ec3e10938f1a50bf16916fcecc941e2d997"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000077.png",
+      "size": 147459,
+      "sha256": "32b82d1c28de993de53ae5cbd2a0a507737c69f5d2943dc6164cf8aa4b2fc9c2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000078.png",
+      "size": 147626,
+      "sha256": "16552e8daaedff15f9ae6016d6d0bc6f93cfeb9e91abc130a866dabffccfc10e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000079.png",
+      "size": 147568,
+      "sha256": "e2d21b922e0914d289df94e9dfa9d480bd09144149b130ec5ec061ecf0650a74"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000080.png",
+      "size": 147570,
+      "sha256": "8def3b937e639f7c5cb949bf2e683ef11f9dcbdd5cdac5420d02ca01e04dc07a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000081.png",
+      "size": 147497,
+      "sha256": "3d6520e6aeb25514d259b9fdbbbd077e1278e63f28d8f036ecfa0abea1a3a106"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000082.png",
+      "size": 147436,
+      "sha256": "8e3d7f7030e8f7b45c3887621a2ce0c5d8600ebda2d030a5e7ea4334d3c723c1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000083.png",
+      "size": 147609,
+      "sha256": "9d015fc38dbad7d375615f8f4ad6fbf15bcbb970e47dafc23444cb47b818bd26"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000084.png",
+      "size": 147638,
+      "sha256": "23f9cac8ba7f68633a9e663afcfdb0f0de1dbb4e9f5c4ca32f76733056d51448"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000085.png",
+      "size": 147584,
+      "sha256": "ee1e7440f50671e71ca27d17f9beb8fe5886229f90a5c85c352694a5b30fc746"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000086.png",
+      "size": 147367,
+      "sha256": "3cd5d486aca329c72bb39c0d18023e8d39cfa513b90a5a75da2a9cefebb5c40f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000087.png",
+      "size": 147357,
+      "sha256": "c8add30e1d47cd40a3b39f60cf54470f765c6848525ae8d0ddd77ace63ba0b6a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000088.png",
+      "size": 147589,
+      "sha256": "feec42215be4db1faa4215e9d5551390759d445b7a3119435ebcd33ffdf8ac69"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000089.png",
+      "size": 147567,
+      "sha256": "95450e82157e9797b77fec04f14e7801b7aa759f3873161ae8bf1f55d2241fa4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000090.png",
+      "size": 147755,
+      "sha256": "95217995deed858a8d11881794464d8372464dfb6a78b62c9c2c8f3393335885"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000091.png",
+      "size": 147698,
+      "sha256": "9b151a969f22af94ea48e595e01fc7800ffc94b49ea9cb49054908904f51c2c5"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000092.png",
+      "size": 147663,
+      "sha256": "46c0e8b4fa972ee13cff731d62c0ed85ec0df138b6ae91448c7050d30de44626"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000093.png",
+      "size": 147559,
+      "sha256": "a696b06c76b9f06da98f3f251cd5cfdbb3aded86b770161d91dcbdc1ec3a1df9"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000094.png",
+      "size": 147652,
+      "sha256": "46cd0fa90259c484793122d6c489e2bb725ea815bfc64873b724344c5a22125d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000095.png",
+      "size": 147655,
+      "sha256": "5d52f848ddd6062ecaac5db92e4c197afd01571bb36493ec5eac56cfe56db8a1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000096.png",
+      "size": 147605,
+      "sha256": "cd17d6e299e466670c23dbaa54889771f6f09f65b1dc29fcc1f54a05d96883a4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000097.png",
+      "size": 147650,
+      "sha256": "defded5e16455b0bdf3776694cffc8d81a0f34e72178029fc9c2e3093acac2c1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000098.png",
+      "size": 147498,
+      "sha256": "721a0a64ffde1f0701e2c1a6db28ce020f0a2ab9e9c99ecd21436a8316fda1bb"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000099.png",
+      "size": 147666,
+      "sha256": "0e32185e713e70c5079438947f155e94f654b0d36ef60e374e97cd028394d3e8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000100.png",
+      "size": 147648,
+      "sha256": "284ae5d4f0f6f62dcbcacf75644670060c5161f3f641a24ddd3bce89cb217007"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000101.png",
+      "size": 147459,
+      "sha256": "3b91da253045fe78fc26ffa80b347cf00f8cfec1469531bc885532b4cbeb5b4d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000102.png",
+      "size": 147555,
+      "sha256": "e3b85573a6a490fed1b0827635822bf8180822334c29b58d105e97b436363951"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000103.png",
+      "size": 147442,
+      "sha256": "010b25850a7775e132133795f56a6f86fae24b1d556c2efe1a5a67a63237f062"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000104.png",
+      "size": 147677,
+      "sha256": "4e8a4ef378fbd89dfa78d83eb694b9416603fd8c2f2fdfbb606a9c0728e1b3db"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000105.png",
+      "size": 147622,
+      "sha256": "627430e91df320c36c4a3162675c9a80f8b3ba275e2bcf2c70b41340bfdc9aea"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000106.png",
+      "size": 147573,
+      "sha256": "13131c74adda8294fa34982ce53983f69fe3972a668dd885ff10ac06fe8a5e6d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000107.png",
+      "size": 147407,
+      "sha256": "002d44aedbbc94b6e92795b7d5ad8f4398c1397c8790013ea152ef2476e8c437"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000108.png",
+      "size": 147534,
+      "sha256": "8ba523d3a2a64d798a0e9396b9b5217bc4cd28c318ecb1d6f0269460fc7b0964"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000109.png",
+      "size": 147771,
+      "sha256": "23b5f5ce0091bb0b2d4963b424370ef838b3348edae6943c11e2c1f16cc31549"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000110.png",
+      "size": 147694,
+      "sha256": "73f123ed8bd8044c7633708c59d7a1eba6746c53bf3aee195b7a525d0c8fe5fd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000111.png",
+      "size": 147521,
+      "sha256": "371c97eb02866e9fe73c08904cc6369be784ad1db4ff60f4f0774b523fa110ce"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000112.png",
+      "size": 147530,
+      "sha256": "2ee91c67197bf8a49dd412ef526ebe144d9dd4d955a01145e55779088f0bf4de"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000113.png",
+      "size": 147535,
+      "sha256": "71f082f3374fd3c46b3bf710d60451f10a5cf332a6a4532efe42d73f064b6f97"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000114.png",
+      "size": 147739,
+      "sha256": "53ea91e187da85c46095b3b716ef63d61cfb9b83357063a3a38714b830f06b37"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000115.png",
+      "size": 147833,
+      "sha256": "e3cc558579f31c521e7173585021c2694fd2d9db2275b224a15b984680625738"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000116.png",
+      "size": 147963,
+      "sha256": "d268671d7bec82088e625a48793d4545e507e776323a55dddba87a85d3115dec"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000117.png",
+      "size": 147819,
+      "sha256": "5fcb456aea5c949aa33cc86a369415b4724aba314a2d064e05f7f83517ee955d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000118.png",
+      "size": 147820,
+      "sha256": "dbd77feac10f3e516ec154e56f6ed696ca01a0ac53424d92b60b19f8c5bc0543"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000119.png",
+      "size": 147917,
+      "sha256": "70eef8db30250f8c048bbf550dacf7d4f397041e3b0f4d8b91a6254e2044b3b9"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000120.png",
+      "size": 147972,
+      "sha256": "ddf9613c6306d10229d26fb69021a99fa7092f8a2bb5bcb72a6996316ae1acb6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000121.png",
+      "size": 147565,
+      "sha256": "4a68b57cac4c44859978fc1b2dca8a85c1d6e20d44dcd666a5daee159abf591e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000122.png",
+      "size": 147746,
+      "sha256": "ab4ab698633b4e3d9206925fdaeda728b3daf26d7bf3508c15810317f7f72b2c"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000123.png",
+      "size": 147817,
+      "sha256": "07b6d6b227efd1e31ff9359b717c5e4dcab29c5a63ce92592670502a8f2d02e2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000124.png",
+      "size": 147641,
+      "sha256": "775d308bd714b3740d9330f5cb93e942a23cce6bf1a8d770b3a538671be91763"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000125.png",
+      "size": 147660,
+      "sha256": "253b5474fd23d7440d012e2a4b71ca0fd6a5df63839354c2952775f950079d7d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000126.png",
+      "size": 147634,
+      "sha256": "001c1462926bed5299c4594127f409d5a6bc4b9c2b38956a25bbfd064699d26e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000127.png",
+      "size": 147574,
+      "sha256": "92aec0add68e843ffb1d5df50b316bdaed8eef64fa9fe496864bb27b247a8fb2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000128.png",
+      "size": 147650,
+      "sha256": "a7dd252ec8ffcfa2acffb93164ee4f34743d68e5ca03205752dfc4f4d97ced74"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000129.png",
+      "size": 147738,
+      "sha256": "2351771a0de72a1c335ef67e9ce279dc84c0b2b0b981c7b1717f6de88ab7b216"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000130.png",
+      "size": 147583,
+      "sha256": "ed44043572e8bbc185123e62f1d4af89d49178f892a231cd8a2e8457b61e83fc"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000131.png",
+      "size": 147609,
+      "sha256": "0653a12aebf0dbb96d9d64cf4b6c9b341cd3b87f2f45c55efb8f846a61baa4be"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000132.png",
+      "size": 147755,
+      "sha256": "5834b73004bfd1b581ee2368c3d028cfa973fb22172cbda3a79f0100405d8b82"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000133.png",
+      "size": 147778,
+      "sha256": "e484edf19f2e22b747945fcb0e904566f0b87803a37d3244de12e112cdd36d21"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000134.png",
+      "size": 147850,
+      "sha256": "7d3333774dd2663ad5afd1fd7c68780337a3f711a01f266fddda6643eefba5de"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000135.png",
+      "size": 147760,
+      "sha256": "5a53cac07283276a7b406a4b234256ce2c2a599979a13b1a9c3e0e825d4b28b3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000136.png",
+      "size": 147661,
+      "sha256": "11c509d1dd529b1e338d34d52c88ee9495a3bdf2934387162c8bd769e5c2d0df"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000137.png",
+      "size": 147872,
+      "sha256": "7606865079fba2732294698e91e7c18b5a03fd29c00f6cf26cf7c22fa77f3c5d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000138.png",
+      "size": 147820,
+      "sha256": "f99966d0e16aedb2f24fbb08fafb3ccca884f3798eb50f4868d5826cca4eda3f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000139.png",
+      "size": 147843,
+      "sha256": "68bf638a12ef54c07d0af8420081885047070a2d8c8457473a3f7b0df02be96a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000140.png",
+      "size": 147873,
+      "sha256": "82c1c18d5c3a9482d4b5e41244d54318544ae4dee38a8366594b15a3b53eed44"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000141.png",
+      "size": 147904,
+      "sha256": "65d2221e249d90d76e8bc1a366f19861994ea309733ad5024aa3395c947237dd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000142.png",
+      "size": 147815,
+      "sha256": "dc851d9489bea13918a566f9b0f33f0f3dc5554ba7c256750a36e14e9add4543"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000143.png",
+      "size": 147980,
+      "sha256": "b40317300ff022e2a463928066744c1b52329dc843f0e1edc6818df27da56af7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000144.png",
+      "size": 147788,
+      "sha256": "3f9925599b27fdc6c428749227184b3f463b9a1fbf946f076cd91a3b43d64ad0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000145.png",
+      "size": 147873,
+      "sha256": "65436b717f126d8d185ec251e09f20887fe0074cbc9343a1d8c405d79fa5c143"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000146.png",
+      "size": 147829,
+      "sha256": "ab59475a2959c53bc4fa2e6310e0156115b6c9def3b2431274d61a233ac49f5b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000147.png",
+      "size": 147704,
+      "sha256": "7c7589d2b04eb68ffd07868c2fb074c29815832ebf38c52ed44ee4906399680f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000148.png",
+      "size": 147910,
+      "sha256": "1408455fe9eab4925e05e2fadbe6e6bbed24afa7f1296ceeef9499e1366bab71"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000149.png",
+      "size": 147749,
+      "sha256": "ed159e618136a7e741b96e1dcb14562cda21949451476f257cd6980d77f13a06"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000150.png",
+      "size": 147899,
+      "sha256": "a08f005e8cac92d15ce7b8950fdf0473c6c08d2048aedf640c8d7051581cfc1f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000151.png",
+      "size": 147422,
+      "sha256": "686bb9d92725ebcd126a67b884ba2ddf6ed512a10c2578c53d532bec98f6d9b6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000152.png",
+      "size": 147644,
+      "sha256": "92faa40a568b7efef860d2c92c22ac08142b15bd415c635d25839dd3a10226ce"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000153.png",
+      "size": 147606,
+      "sha256": "5c2f52f6225c9e861b9339c55d3c036c3c070073265bae685922b20832d03743"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000154.png",
+      "size": 147608,
+      "sha256": "540b592d714eb3dc39c47c2391b553291ce7e0737ff59ca8265e4604c77cf60d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000155.png",
+      "size": 147669,
+      "sha256": "db4221906d02094667628dc42e8b98f8c7d177910acef29b6a3af60e61b2ddc0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000156.png",
+      "size": 147566,
+      "sha256": "2c0d80bda6c181a7f74422ef3bb0faecee7b0b1b81378ba6107ca8172fa57862"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000157.png",
+      "size": 147624,
+      "sha256": "f080ece8daebc2359a42bac21008a67f0378b110ecf131a5ec57de088bdd0b09"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000158.png",
+      "size": 147598,
+      "sha256": "c0229d879880bcf40a12c67093ef48fcd7884b53639ea455fc03b4750fe1f02f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000159.png",
+      "size": 147754,
+      "sha256": "772a97454aa13deb7664088d366e9424643e8d4c84f713e39d271bee85ecc659"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000160.png",
+      "size": 147581,
+      "sha256": "33cc6d0a8e00bb2d0f51a808f8049049c212dfb6ee962c985a898f4978732dda"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000161.png",
+      "size": 147645,
+      "sha256": "ec68b867e222815f08af89660c1cdaf283d776b17eccc94271be73810023e432"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000162.png",
+      "size": 147536,
+      "sha256": "0129fcd09b3def24937b286c94b70fa20825d862f0aafdf46a074bf6e94c38af"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000163.png",
+      "size": 147893,
+      "sha256": "9598f6cea42ed0898287ab1c73c2d6a4ba95f32a81c4500695812363db85f9c1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000164.png",
+      "size": 147611,
+      "sha256": "1bcc05295c301196fd07c6a092b374d00e76c5a91b689116bcc013d027da4403"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000165.png",
+      "size": 147751,
+      "sha256": "3ef70164e96f2044aaf94b5f3a8b60aa24b28af5ea23205ac12d6b80cce1d927"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000166.png",
+      "size": 147858,
+      "sha256": "47ba0a564da38463f52ae5d99ee52d75ee7fc2d496d8dade6afb029bcd5a0240"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000167.png",
+      "size": 147743,
+      "sha256": "978754034bdaf5ea2e065adbe8cc06ab0bd1c5b97c1c552da606c0aef8bbdd0b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000168.png",
+      "size": 147635,
+      "sha256": "0d17317c69963f39e71a0e55e28c047019261b30c4ad33e65ea7c1a32b833140"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000169.png",
+      "size": 147875,
+      "sha256": "53cf53a0f1e0dbd1208f534b49173dd0af3aecd6c49d2c8d4d51e22e5a6a3d44"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000170.png",
+      "size": 148077,
+      "sha256": "c954300aad4362fb31477622aee781125f4ef6436710b6e4d02cd78ce5ed8623"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000171.png",
+      "size": 147522,
+      "sha256": "d2bac7b2f3af492f7af3d249e50908173f256462bd054d2cd9d8d34585853d3c"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000172.png",
+      "size": 147927,
+      "sha256": "27ae57b1711aadbcd6e00fda54e4e9c41993d7995dd71ac9f5a885ad571f9610"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000173.png",
+      "size": 147765,
+      "sha256": "77877273a2d90b75d57e2ce4434fd7e03d3d572082eda5bc4a2e8e346da729fd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000174.png",
+      "size": 147929,
+      "sha256": "67efbb43f252d5258cfb735d069f1f84ce370f255a45136e1ca15b9e741ea50a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000175.png",
+      "size": 147941,
+      "sha256": "d3e801b7a91d75296a8a1f5d3e05bcfc4a30906df0efd058523eaaae04e5ff77"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000176.png",
+      "size": 148058,
+      "sha256": "0296580c2a9ff2ac2f027ec77cacc5f672b24301f619ef4abdec76272a7cffa7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000177.png",
+      "size": 147857,
+      "sha256": "b7e0a52175e83b8cb99068a2454b69c4516107c6ccbb357aab85326f96efa608"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000178.png",
+      "size": 147956,
+      "sha256": "d377b45c860bc5dd0902d9be18885d2720ab34cd7053a8a83a660a4a5b1c4bb2"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000179.png",
+      "size": 147837,
+      "sha256": "53a8fc02d91dcf797bf2b0f3be128c8f13b9a638026da5ec1644c2ac1b0479fa"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000180.png",
+      "size": 147827,
+      "sha256": "cbaeeb1e56ba9a3435f4369371d61cb9acb403cc0371a3b34000cb80ae0925cf"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000181.png",
+      "size": 147994,
+      "sha256": "9c2bdb104945fa548a05d3e5b2ba1c84c1bbfa3b72f07f4b3a5996e135dd1711"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000182.png",
+      "size": 147809,
+      "sha256": "4f419c933ddaf9778f816126fc689683df629bc95adc572de9122a2dd93df43c"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000183.png",
+      "size": 147893,
+      "sha256": "233436223b4e1dd20fdbf672bfe6f5058c836d8697e161e4de4b9de9155ba95e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000184.png",
+      "size": 147835,
+      "sha256": "afca687fdf9f172e4cb484cf3e795b532a10b5d4884d8eca4a66a855e055906f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000185.png",
+      "size": 147901,
+      "sha256": "ed16c1ab56f958821ebf354242d96bf08325e068cf02fb04575060ed25798baf"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000186.png",
+      "size": 147888,
+      "sha256": "b8467d15b5d0d147be1ca1995926174fff3fff103a0c555fd5945622d331739e"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000187.png",
+      "size": 147797,
+      "sha256": "26a83a273e1fccdd6d9b8f9fdb3b44622415c54c86b5d4b4ba3954d1be4a3bf6"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000188.png",
+      "size": 147927,
+      "sha256": "7dad14db932f255c79631b82bf4610ea9ed76d45c4b64cb8af08316c446abb11"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000189.png",
+      "size": 147784,
+      "sha256": "54bfc2a53f810f4a67b8e2d6a41088956b9d98ffa8e65fac13606388358fdc94"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000190.png",
+      "size": 147956,
+      "sha256": "0d5c3bab1cc29c1355a237122ce0a02bb12d0eeed8660636654a7becb4b24246"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000191.png",
+      "size": 147914,
+      "sha256": "e1ad03334b8156719e61c8aa7f9eb232c545a013e92590d306b27439c42a0fc8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000192.png",
+      "size": 147797,
+      "sha256": "21685f5e58df380b5ea8f0500edd795bd6f68b271d90b03eee31e0c9564643d8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000193.png",
+      "size": 147918,
+      "sha256": "757392b1b72cc03e0640c1ebd75b0f177f6ba409e0a482b656309b3383f48333"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000194.png",
+      "size": 147893,
+      "sha256": "dbc0b2aa939ed4ff7ac6aa4efc30e78f4895ece1e042b2478f79aa6399d4164d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000195.png",
+      "size": 147890,
+      "sha256": "32d3b952e85925dc6971373510da5e032851ebe1b025e752282c767aba913c4f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000196.png",
+      "size": 147786,
+      "sha256": "db10aa1de1174b07dbde28966a8725146d874920853fd8b748b7d8ae7f0b8185"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000197.png",
+      "size": 147829,
+      "sha256": "1288d9926ff141c602fda2112ac7c3d3218b5814b20d87f4f3ad79d3ab237284"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000198.png",
+      "size": 147656,
+      "sha256": "1b6ab816b83bb7b0f36d523b426dafef36adcbae302517fb7dfa928f3843aad3"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000199.png",
+      "size": 147882,
+      "sha256": "7b058bbd55d5a6ca6d10b0b246de9cd0262007e9363c18643c9d5025e687e471"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000200.png",
+      "size": 147859,
+      "sha256": "1e0020c64652c89d80f5ac7f8e7ec4369cd6d4a7eeeb29272633e61c49ed97a9"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000201.png",
+      "size": 147817,
+      "sha256": "8369c6de35ccb3ec05f89487c7084cdb926a9a6a4cbdd4d2f9b524f26a2d7187"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000202.png",
+      "size": 147949,
+      "sha256": "a05b97d7753428ee657db74f197551356732156ef5033cc231a0c5fc4cd0e259"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000203.png",
+      "size": 147783,
+      "sha256": "b09c633abde235210598e0fa414b683f389c29a0179ba416e97a1ded5622404c"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000204.png",
+      "size": 145400,
+      "sha256": "b5b972ec317915479f6e848cb85e561273283867b5aee2210ea2c2af97b7e517"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000205.png",
+      "size": 145668,
+      "sha256": "4f6e8d0231ea71f69603188b439c3c06707e0aa743d5370e63721b9bce63b883"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000206.png",
+      "size": 145593,
+      "sha256": "10291e638bc49b6838a39e3fa341a9668df828225d5b87c222a836c0d42a367f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000207.png",
+      "size": 142735,
+      "sha256": "0ac89312ad90862b47ebc4eb4fa4b673e4773833fb1d5274ee7b1a0178960409"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000208.png",
+      "size": 142432,
+      "sha256": "de9e3cc95eeaa06812ed1b0d30520751441b9747eb83cc40ef622d789fd8d548"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000209.png",
+      "size": 143633,
+      "sha256": "504bb12e22d8c30c1dc57a5e667854513a1e0bba1688a833495f53e861857118"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000210.png",
+      "size": 144260,
+      "sha256": "7af54de5fe6ee81bfe0e9acedf8de9daf991b0ad4f6e65a48e2dca25acfcb79d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000211.png",
+      "size": 141265,
+      "sha256": "37358c612be3bef9055da775a1f356dbcca52f7e47531453a5476a0d2eecca8c"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000212.png",
+      "size": 138233,
+      "sha256": "aec12c7ab567eaa12920d6bfc9ad389e95b036d806a02c0f1d801d77e1c1ce4a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000213.png",
+      "size": 137612,
+      "sha256": "ccd318c37ea85c6cdea4090a76eb2f6f99674a502b26de898fe2ca497db835a5"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000214.png",
+      "size": 139673,
+      "sha256": "d1ad2e0bfe69f2361c266c483a5b7b8062791173452e5468ab00f0340b9c112d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000215.png",
+      "size": 131085,
+      "sha256": "fbd88ad48706a864017cf12a56465530f2ab09bb3241c37bc726b11dfdc90caf"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000216.png",
+      "size": 138187,
+      "sha256": "bedaef78d71ec1dcc1d20d3127dfbc976bb90d6a99e1cd31f9ffba91ef4f70b7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000217.png",
+      "size": 110772,
+      "sha256": "dc89d2a2efb32061ac612415b3ec004fbadd05b0c6422e2bdace07e16aeeb83b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000218.png",
+      "size": 147818,
+      "sha256": "ac8291a86b7f4d9510bb0362eefc229db166f3735e1ea0de1f74aff012e4151d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000219.png",
+      "size": 143060,
+      "sha256": "fc4bcecf3b49961d2f340be4ddfc62a4048f0c05ccea3c80a0369d0ad7d09508"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000220.png",
+      "size": 144349,
+      "sha256": "726b3f1bd65a47d8b042947a8706c6241b390acc887f4cc59f34e939e7c1b9b7"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000221.png",
+      "size": 144460,
+      "sha256": "bf2f34fca77302cbd698b0900b731cce70573458b5c8b026780575ac4c3d9fc1"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000222.png",
+      "size": 143983,
+      "sha256": "7a1ac794e7bbf4072669cba07933ebb3a036921604cc870478f0ea28f7112f37"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000223.png",
+      "size": 143768,
+      "sha256": "e17529ee02c319f28bf91e61814626318f42e9feb51fa8d15ab2753f520b7a52"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000224.png",
+      "size": 144728,
+      "sha256": "10beb44a9a76e568c18019b7b40c59e4bb163481505b8e1b6ce238a092d78f09"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000225.png",
+      "size": 134960,
+      "sha256": "8e3173f66c192a2b9d23c25f9451153c51e82a118c5824daf7b5c5f9c87ca09b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000226.png",
+      "size": 145925,
+      "sha256": "87c9b22d0f6ca18f5a055d36b42acbaad0d798d75e83aaca89f356446777b7c8"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000227.png",
+      "size": 145290,
+      "sha256": "23210a589e7230e535496cedf1f3652625e1b0a8d34a502cfdf2695a4c704e2a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000228.png",
+      "size": 145120,
+      "sha256": "7314c6f74d326b53d60d2b1e756ebeb5db5c64d8c553267b1c73d265929c4245"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000229.png",
+      "size": 145155,
+      "sha256": "c8e4ef9ebf54e1393e33c8185700d8bfb6dc4e68069dcad374d16c76ce4a3e19"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000230.png",
+      "size": 145150,
+      "sha256": "20a0e3e96b4a542ce278a18b98847f1ebd1aac68b79a8ac9e48db05eb2b01677"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000231.png",
+      "size": 145228,
+      "sha256": "c5c653d9f67cf436845a9a2e91b73a7ded57c2cd21a22dedaa3100aca4dd3bea"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000232.png",
+      "size": 145028,
+      "sha256": "108f4a43b31e226905952d9b1f7bc4c96c280b2c6e97b6758fe599ca8619c61b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000233.png",
+      "size": 179060,
+      "sha256": "e0a8dd5e7b58ede1a4d5f40a502a923c24a2a9a9429b28013c52d7da5b105f40"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000234.png",
+      "size": 180590,
+      "sha256": "18b87ca979be2f5e41872faddcd09c5d635dd2d82b7666630701b350618cf00d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000235.png",
+      "size": 180221,
+      "sha256": "1f641af5ca744b7bed68d7849c301b62608f8e91e6905412940cca5f1ad8c6ba"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000236.png",
+      "size": 180464,
+      "sha256": "16f9951002f2a41a5418258668c7e0964c8b1c7ee12773e28b882141dd759405"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000237.png",
+      "size": 180324,
+      "sha256": "047147904061e771e09b0a64b6d59555ed2f1241188c38612e1477ea091e5103"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000238.png",
+      "size": 180439,
+      "sha256": "f511815b7d4e396c1f1e03f2765b050c6e2b612f0322d2a003d118fa1c377011"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000239.png",
+      "size": 180804,
+      "sha256": "0531c2d90cbacd29a251a7bb973ca8af88e741f675c14951d6f7cf3027793c12"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000240.png",
+      "size": 180455,
+      "sha256": "eae7e03b0a789bb9362e0bb11c9831ad7b78745503f8ecc94576792d5873227d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000241.png",
+      "size": 180598,
+      "sha256": "c3d26a1ba3d9b88dd24cfec1a1c9bb5ac3e13b92a396522773e4dbd1af60a8e4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000242.png",
+      "size": 181068,
+      "sha256": "1426f3ace4dcd4e22b9a5dab860ab2c1394bdeb6f83f71325c63087cff47bb2f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000243.png",
+      "size": 180653,
+      "sha256": "d00e9dc24b1849d351257b8a702ac727ea0d575d9e19cdc3a4e83ba415efdaa0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000244.png",
+      "size": 181821,
+      "sha256": "c1e2dea51fa9420b7ceeab590865a6772f631b4687e938829362cc9280bd6e1a"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000245.png",
+      "size": 180639,
+      "sha256": "2da3db2fd2c453069402d99b44c26bb8c345f045d6096409645604256a453284"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000246.png",
+      "size": 180021,
+      "sha256": "303a98ff87e977eb4908d56ec2ff78b0858fc05e8a416f8cb5ac843ac5935f51"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000247.png",
+      "size": 165092,
+      "sha256": "e97b23a50e581822c4ee1641bb69ce64db2d9102de37bf7a4a097780e0f47291"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000248.png",
+      "size": 178715,
+      "sha256": "5672efc23fdedece8392a8f001f8a8e85c4f78068400e3af22b0e5148f6bff4f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000249.png",
+      "size": 181957,
+      "sha256": "ef37ee7d7d6999cc5fa051c138f1528c0c9403abde30b7108a602bfbb22d1a89"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000250.png",
+      "size": 181718,
+      "sha256": "683fc2ba621b4d3b18da1d9b7c32d10a6e6bf5181d3f5cd049887bd28a44351f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000251.png",
+      "size": 181682,
+      "sha256": "74b6a164a4011d677c4f9a4bf3c703a262d8dc91d7a3e0eb6db99c9d3ea37763"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000252.png",
+      "size": 181673,
+      "sha256": "a5b8cec413de1c54e3a84392aeb7db83055b9cde257f14fa889280f6ec01f00b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000253.png",
+      "size": 181634,
+      "sha256": "e82e12b7438cfa7b923118326ad3489b09f9a9c08c5a5bbb5e952b05393578c0"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000254.png",
+      "size": 181737,
+      "sha256": "8dea15f144ee613e033b01f51179d2dd31c8e5d8c3767eb5c5ac151b18e4c2ee"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000255.png",
+      "size": 181842,
+      "sha256": "0d81b9c2bdfea5d13e87541285b30fb3ee50def310f0526f9f4032a5b674738d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000256.png",
+      "size": 181825,
+      "sha256": "d1b144165ee8f7cf96cfda7c2f810ed29ddf643ad6722c4586a6b3cdc0a1921d"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000257.png",
+      "size": 181996,
+      "sha256": "7f68278a124f06e2cb05aa3f009325f471f02d972dcab240c6cab4f47ed237fb"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000258.png",
+      "size": 181825,
+      "sha256": "7ac05774bf34421f76678ab2689a80f67eea8c40e3f955af4ee83373acba9940"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000259.png",
+      "size": 181871,
+      "sha256": "7b50b61b561e9a6a95f47114cc736b6784b97718e1612b890ad282c1ae0bcf48"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000260.png",
+      "size": 181828,
+      "sha256": "1049a49930e7927643586d64448110cc761aa6bacd43a680765e4dd475694665"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000261.png",
+      "size": 181882,
+      "sha256": "c36ebcd0cca1870ba78ea4fb69ad9c58a46a4f3fab130ee65bc275a1faf6d7b4"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000262.png",
+      "size": 181965,
+      "sha256": "6ee9946b2da960613c92b3df778260e63931777d99d7128d1562c02a3ffc788f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000263.png",
+      "size": 182048,
+      "sha256": "cdf4ded8be89e3b93dcf6a63a62a878da699aa1b8477bf8f41f86f00df5acaaa"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000264.png",
+      "size": 171195,
+      "sha256": "e818c0ca97e286a621f5c10387a3a63404350419e0fb9b75ea0add54df54bfdd"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000265.png",
+      "size": 172498,
+      "sha256": "320a79c09cc563bcb8725fc214635c65f7ee95d8ace60b70078bab4f2872f40b"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000266.png",
+      "size": 187459,
+      "sha256": "db3009974ed30c5212ae245d82ec370c74944a16468bf5478b5706246a349659"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000267.png",
+      "size": 188200,
+      "sha256": "d66d602b14bb2d4417b2be252d5ab382e194a2816efb6364507fc3a8185f02ad"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000268.png",
+      "size": 188374,
+      "sha256": "6fb7193d8ff3c2a5a97b38c19c49f5b2e112f3508227a01b639040b10c1cf387"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000269.png",
+      "size": 188634,
+      "sha256": "391490ce77287093fb6958bc934b599bc8c3d14ee5b7c2d66a7d7dfc3dddd663"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000270.png",
+      "size": 188732,
+      "sha256": "6578ecaedc186b8ac56ee526583e71aadc27feec2e02d0681f0212431c8def12"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000271.png",
+      "size": 188599,
+      "sha256": "0eff50a0d84c1c0bf653802fe75da1468dd55624b37b5ca1b2a5c4cab20cb563"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000272.png",
+      "size": 188846,
+      "sha256": "b0c486a64623928ac3de80f6d30cec7169c56f5b4c48b3a4536b20bd8cd4ce3f"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000273.png",
+      "size": 188868,
+      "sha256": "2367f70e96f57fa874eb6f54ea945127ad5a2464fbb33f6421939fe67b95a478"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000274.png",
+      "size": 188895,
+      "sha256": "d21a340f5f6f1d8eaa88341ce48c5c3a0c7d5ac49f439b46fe5a72318e6c89da"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000275.png",
+      "size": 188925,
+      "sha256": "a6a5be3d958387d809e3563136bb2b355883d9e674e8dd849fc83c67f0fb5eea"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000276.png",
+      "size": 188709,
+      "sha256": "e19f56fe377d7a6e3fbd671ca02cb35830e5e43a077dfec48203e64ce7237a26"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000277.png",
+      "size": 188863,
+      "sha256": "ddaa2275725ffa179b4575dfae02b4af307386e5b5f5a60189ad7c26bdb23d45"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000278.png",
+      "size": 188812,
+      "sha256": "501be174d1a1fcd33c10b8276fccc0807e16391d956cf0fdd034f70dbd0e2e21"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000279.png",
+      "size": 188756,
+      "sha256": "730a07c58a6ea95b4fe275be13a96a2ad1d8172e8a6e535314dc0b1226ba2aaa"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000280.png",
+      "size": 188858,
+      "sha256": "52ed479bb18a78c3973965dc1920e0c62ac4cbde849ba186e58c040c8dcb1a98"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000281.png",
+      "size": 188823,
+      "sha256": "7c33a6a5c60c18365badbfb7602e21b940b693198a8e432b058fae840ae84718"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/frame_000282.png",
+      "size": 188855,
+      "sha256": "152761d2a9dd3065d970322925feb1a7440fa30926892a54654bb09a1fdf4064"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/observer/observer.jsonl",
+      "size": 8263440,
+      "sha256": "e19e1d931cbfc5498cd9e2d24320766df55e26ac0603addd66285496c5f789ff"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/ros/mp_control_node_7946_1795371102067.log",
+      "size": 895,
+      "sha256": "56785366087dacd4dfb7ac1fca363a8e15f5f85ab350d2e388d0c5647e042ab5"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/ros/python_7950_1795371103970.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/ros/python_7952_1795371102761.log",
+      "size": 531,
+      "sha256": "154b02a2ea0509c5db967f2555f8f5d9129d47935f359eb4b0075e83052bcc05"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/ros/ros_policy_relay_cpp_7948_1795371102072.log",
+      "size": 175248,
+      "sha256": "1c2f8573eaa28d6efcaf75349546a45343387987d671d1a569a95d1cb6bc1d00"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/mission/ros/v4l2_camera_node_7944_1795371102246.log",
+      "size": 2671,
+      "sha256": "f426dd91aa7639ac908da71917d68dd6f1a4773168c67e58366a16496df41b72"
+    },
+    {
+      "path": "experiments/lift_turn_lower_id0_20261123_0312/operator_finish.json",
+      "size": 919,
+      "sha256": "31e3b08dc3a16a398d89e85fb62f95fcd6b276ecf1615edd37cb312f945b4c55"
+    }
+  ],
+  "snapshot_unix": 1795371802.1218784,
+  "remote_artifacts_deleted": false
+}

@@ -1,0 +1,42 @@
+header:
+  stamp:
+    sec: 1795371798
+    nanosec: 849362775
+  frame_id: base_link
+name:
+- wheel_right_joint
+- joint2
+- wheel_left_joint
+- joint1
+- joint4
+- gripper_left_joint
+- gripper_right_joint
+- joint3
+position:
+- 6.079165862390796
+- 0.04601942363656923
+- 1.2471263805510262
+- 0.09357282806102411
+- -1.6290875967345508
+- 0.019006021961903093
+- 0.019006021961903093
+- -0.009203884727313847
+velocity:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+effort:
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+---

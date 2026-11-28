@@ -1,0 +1,20 @@
+1795371101.7198741 [INFO] [launch]: All log files can be found below /home/a/omx_v6_cpp_ws_20261122/experiments/lift_turn_lower_id0_20261123_0312/launch_ros/2026-11-23-03-11-41-717726-ubuntu-7940
+1795371101.7202044 [INFO] [launch]: Default logging verbosity is set to INFO
+1795371101.8467603 [INFO] [launch.user]: mp_control + C++ ONNX trial; execute=True; requires existing hardware at Stay; no serial device opened by this launch
+1795371101.8498149 [INFO] [onnx_probe_cpp-1]: process started with pid [7941]
+1795371101.9929309 [INFO] [onnx_probe_cpp-1]: process has finished cleanly [pid 7941]
+1795371102.0473421 [INFO] [v4l2_camera_node-2]: process started with pid [7944]
+1795371102.0479558 [INFO] [mp_control_node-3]: process started with pid [7946]
+1795371102.0482106 [INFO] [ros_policy_relay_cpp-4]: process started with pid [7948]
+1795371102.0484202 [INFO] [python-5]: process started with pid [7950]
+1795371102.0486205 [INFO] [python-6]: process started with pid [7952]
+1795371418.0263834 [ERROR] [python-6]: process has died [pid 7952, exit code 1, cmd '/home/a/omx_v6_cpp_ws_20261122/.venv_omx_cpp/bin/python -m omx_turtlebot3_runtime.ros_trial_gate --output /home/a/omx_v6_cpp_ws_20261122/experiments/lift_turn_lower_id0_20261123_0312/mission/gate.jsonl --startup-timeout 45 --mission-timeout 300 --selected-id 0 --retract-mode lift --execute'].
+1795371418.0294089 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Mission gate stopped; inspect gate.jsonl
+1795371418.0377564 [INFO] [python-5]: sending signal 'SIGINT' to process[python-5]
+1795371418.0403340 [INFO] [ros_policy_relay_cpp-4]: sending signal 'SIGINT' to process[ros_policy_relay_cpp-4]
+1795371418.0428164 [INFO] [mp_control_node-3]: sending signal 'SIGINT' to process[mp_control_node-3]
+1795371418.0454857 [INFO] [v4l2_camera_node-2]: sending signal 'SIGINT' to process[v4l2_camera_node-2]
+1795371418.2757986 [INFO] [v4l2_camera_node-2]: process has finished cleanly [pid 7944]
+1795371418.2990873 [INFO] [ros_policy_relay_cpp-4]: process has finished cleanly [pid 7948]
+1795371418.3089850 [INFO] [mp_control_node-3]: process has finished cleanly [pid 7946]
+1795371418.5124459 [INFO] [python-5]: process has finished cleanly [pid 7950]

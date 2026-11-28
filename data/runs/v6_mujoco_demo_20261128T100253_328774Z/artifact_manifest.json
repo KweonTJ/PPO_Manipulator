@@ -1,0 +1,25 @@
+{
+  "run_id": "v6_mujoco_demo_20261128T100253_328774Z",
+  "files": [
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100253_328774Z/config.yaml",
+      "bytes": 2767,
+      "sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100253_328774Z/initial_info.json",
+      "bytes": 1744,
+      "sha256": "e8e18ab05bfbedd43ffea07937cf3ce2200e91a24e1d7131da21b4b2b9f00b67"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100253_328774Z/metadata.json",
+      "bytes": 2647,
+      "sha256": "b5ef8e0cbf9dd922ee1ecd0277487f71b835efd276eb6aa0016bf9133f8e963f"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100253_328774Z/00_START.png",
+      "bytes": 330217,
+      "sha256": "ec9ff641f9cd89d2a83185edd4eedbadffae491ae75938cd8fc8e8d3ec3378ea"
+    }
+  ]
+}

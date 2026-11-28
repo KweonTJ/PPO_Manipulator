@@ -1,0 +1,19 @@
+{
+  "pid": 47171,
+  "command": [
+    "/home/ktj/omx_train_ws/.venv/bin/python",
+    "/home/ktj/omx_train_ws/train/train_omx_turtlebot3_v4.py",
+    "--worker",
+    "--config",
+    "/home/ktj/omx_train_ws/configs/omx_turtlebot3_v4.yaml",
+    "--output-dir",
+    "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887",
+    "--n-envs",
+    "4",
+    "--timesteps",
+    "1000000",
+    "--device",
+    "cuda"
+  ],
+  "run_directory": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887"
+}

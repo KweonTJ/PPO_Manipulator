@@ -1,0 +1,8 @@
+Starting >>> mp_control
+[Processing: mp_control]
+[Processing: mp_control]
+Finished <<< mp_control [1min 6s]
+Starting >>> omx_turtlebot3_runtime
+Finished <<< omx_turtlebot3_runtime [2.09s]
+
+Summary: 2 packages finished [1min 9s]

@@ -1,0 +1,18 @@
+1795371597.7248392 [INFO] [launch]: All log files can be found below /home/a/omx_v6_cpp_ws_20261122/experiments/lift_near_id0_20261123_0320/launch_ros/2026-11-23-03-19-57-722780-ubuntu-8483
+1795371597.7253606 [INFO] [launch]: Default logging verbosity is set to INFO
+1795371597.8522420 [INFO] [launch.user]: mp_control + C++ ONNX trial; execute=True; requires existing hardware at Stay; no serial device opened by this launch
+1795371597.8553932 [INFO] [onnx_probe_cpp-1]: process started with pid [8484]
+1795371597.9941227 [INFO] [onnx_probe_cpp-1]: process has finished cleanly [pid 8484]
+1795371598.0624042 [INFO] [v4l2_camera_node-2]: process started with pid [8486]
+1795371598.0631030 [INFO] [mp_control_node-3]: process started with pid [8488]
+1795371598.0633390 [INFO] [ros_policy_relay_cpp-4]: process started with pid [8490]
+1795371598.0635114 [INFO] [python-5]: process started with pid [8492]
+1795371598.0636637 [INFO] [python-6]: process started with pid [8494]
+1795371641.8943696 [INFO] [ros_policy_relay_cpp-4]: process has finished cleanly [pid 8490]
+1795371642.0120440 [INFO] [python-6]: process has finished cleanly [pid 8494]
+1795371642.0190010 [INFO] [python-5]: sending signal 'SIGINT' to process[python-5]
+1795371642.0216281 [INFO] [mp_control_node-3]: sending signal 'SIGINT' to process[mp_control_node-3]
+1795371642.0229292 [INFO] [v4l2_camera_node-2]: sending signal 'SIGINT' to process[v4l2_camera_node-2]
+1795371642.0892127 [ERROR] [python-5]: process has died [pid 8492, exit code -2, cmd '/home/a/omx_v6_cpp_ws_20261122/.venv_omx_cpp/bin/python -m omx_turtlebot3_runtime.ros_policy_observer --config /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/runtime.yaml --training /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_policy/share/omx_turtlebot3_policy/models/omx_turtlebot3_v6/training_config.yaml --scene /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/assets/scene.xml --log-dir /home/a/omx_v6_cpp_ws_20261122/experiments/lift_near_id0_20261123_0320/mission/observer --selected-id 0'].
+1795371642.2654500 [INFO] [mp_control_node-3]: process has finished cleanly [pid 8488]
+1795371642.2836571 [INFO] [v4l2_camera_node-2]: process has finished cleanly [pid 8486]

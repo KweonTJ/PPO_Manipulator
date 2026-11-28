@@ -1,0 +1,34 @@
+{
+  "commit": "7f1ad28a797c4c2a00325e7a18d425bd03523f18",
+  "tag": "robot-lift-pick-place-20261123-0320",
+  "archive": "controller_and_model_source.tar.gz",
+  "archive_sha256": "968283c125327c7a5e2ef73dcd4d783a351b60ead9d7e8b1c47cb61ff27fa700",
+  "source_files": 153,
+  "packages": [
+    "mp_control",
+    "omx_turtlebot3_control_cpp",
+    "omx_turtlebot3_runtime",
+    "omx_turtlebot3_policy"
+  ],
+  "successful_run_id": "lift_near_id0_20261123_0320",
+  "duration_seconds": 38.67327304699984,
+  "operator_confirmed_full_success": true,
+  "model_sha256": "fe3656701f104022872ad804ac120496c4b31de8cf9e7c3a2f94250e4ceef00c",
+  "default_mode": "lift",
+  "sequence": [
+    "pick",
+    "lift",
+    "rotate_right_90",
+    "lower_to_captured_grasp_pose",
+    "open",
+    "stay"
+  ],
+  "selected_marker": 0,
+  "robot_workspace": "/home/a/omx_v6_cpp_ws_20261122",
+  "robot_build_succeeded": true,
+  "robot_state": "Stay, stopped, gripper open",
+  "experimental_data_archive": "logs/lift_pick_place_verified_20261123_0320.tar.gz",
+  "experimental_data_sha256": "6fefbc072afcd38c8c4345d6523483bc200d76cc5e83ed50704b6d00167b719f",
+  "experimental_files_verified": 321,
+  "calibration_fit_applied": false
+}

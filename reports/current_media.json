@@ -1,0 +1,27 @@
+{
+  "mujoco_demo": {
+    "run_id": "v6_mujoco_demo_20261128T100440_575507Z",
+    "video": "video/mujoco/v6_mujoco_demo_20261128T100440_575507Z/v6_ppo_seed8000.mp4",
+    "images": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z",
+    "data": "data/runs/v6_mujoco_demo_20261128T100440_575507Z",
+    "simulation_success": true,
+    "simulation_seconds": 30.499999999993975,
+    "video_seconds": 30.56
+  },
+  "mp_control_vs_ppo": {
+    "video": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+    "controller_identity": "operator-confirmed",
+    "source_conditions_matched": false,
+    "edit_record": "video/comparison/physical_comparison.json",
+    "command_replay": "video/comparison/mp_control_vs_ppo_robot_commands.mp4"
+  },
+  "retrained_ppo_case": {
+    "video": "video/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.mp4",
+    "poster": "image/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.png",
+    "data": "data/runs/ppo_sweep_20261128T103424_115948Z/analysis/case_video.json",
+    "training_seed": 642,
+    "evaluation_seed": 9000,
+    "common_initial_condition_sha256": "f89bb8b4863984e271d465163774118975d4d1e5c393a5050207b5476ce1f090",
+    "simulation_video_seconds": 29.96
+  }
+}

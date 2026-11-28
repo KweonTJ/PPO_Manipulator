@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "label": "룰베이스 기본 mp_control",
+      "file": "video/original/KakaoTalk_20260616_151305719.mp4",
+      "start": 75,
+      "end": 121,
+      "visible_lift_approx_s": 92,
+      "youtube": "https://youtu.be/wjoOCyJBLjs",
+      "sha256": "9993c49503862578fe267428864b6180fe30a05319743fd67071e0d53dc18a4e",
+      "bytes": 108661242
+    },
+    {
+      "label": "mp_control + PPO",
+      "file": "video/original/KakaoTalk_20261124_102736920.mp4",
+      "start": 44,
+      "end": 86,
+      "visible_lift_approx_s": 61,
+      "crop_xywh": [
+        12,
+        48,
+        944,
+        472
+      ],
+      "sha256": "6b422fd2990a316814ba8f7109691c1451f1f421e20226694d6c5480768b1752",
+      "bytes": 56925475
+    }
+  ],
+  "controller_identity": "operator-confirmed",
+  "full_mission_start_synchronized": false,
+  "common_initial_state_verified": false,
+  "visual_anchor": "approximately at output t=17s, payload lifted",
+  "original_playback_rate": 1.0,
+  "source_duration_s": [
+    46,
+    42
+  ],
+  "output_probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "25/1",
+        "nb_frames": "1200"
+      }
+    ],
+    "format": {
+      "duration": "48.000000",
+      "size": "11229058"
+    }
+  },
+  "output_sha256": "fd49ffe794e2547230cb47c595da0c1c2e6212278aa7f2890e110a83f560dce3",
+  "full_decode_verified": true,
+  "thumbnail": "image/robot/mp_control_vs_ppo_hardware.png"
+}

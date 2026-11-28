@@ -1,0 +1,71 @@
+{
+  "training_seed": 642,
+  "eval_seed": 9000,
+  "conditions": [
+    "base",
+    "lr_high"
+  ],
+  "selection": "first by training seed, evaluation seed, condition order among paired success vs stale_rgb_target changes",
+  "simulation_only": true,
+  "same_initial_condition_sha256": "f89bb8b4863984e271d465163774118975d4d1e5c393a5050207b5476ce1f090",
+  "model_sha256": {
+    "base": "07b01500a2a5035b4b8a018ada4134f4349ddc3311da7b88b9fbdf50a4683983",
+    "lr_high": "826eb5bc5ec44281cb5033bd3ac13bbddbd6acee9ce794e3b3307e68a756f76c"
+  },
+  "matched_stored_success_time_return": true,
+  "outcomes": {
+    "base": {
+      "success": false,
+      "reason": "stale_rgb_target",
+      "terminal_phase": "REACH",
+      "time_s": 21.71999999999884,
+      "return_sum": 20.253373878190686,
+      "last_recorded_age_s": 15.019999999999357,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.499999999999506,
+      "age_gate_s": 15.0
+    },
+    "lr_high": {
+      "success": true,
+      "reason": "",
+      "terminal_phase": "RETURN_STAY",
+      "time_s": 28.91999999999485,
+      "return_sum": 217.54398285180304,
+      "last_recorded_age_s": 22.299999999995364,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.399999999999517,
+      "age_gate_s": 15.0
+    }
+  },
+  "fps": 25,
+  "frames": 749,
+  "final_hold_s": 1,
+  "camera": {
+    "lookat": [
+      0.02,
+      -0.08,
+      0.22
+    ],
+    "distance": 1.05,
+    "azimuth": 45,
+    "elevation": -26
+  },
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "749"
+      }
+    ],
+    "format": {
+      "duration": "29.960000"
+    }
+  },
+  "video": "video/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.mp4",
+  "video_sha256": "d8256f99ecc1345f572f4b382a9720e5d20dc68b8e01e8188eff5006d05d7d0f",
+  "poster": "image/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.png",
+  "poster_sha256": "d44560e76c6c7da289ed26aa2f78f774de64fa91c198bc02b46ed3c75ed6883d"
+}

@@ -1,0 +1,45 @@
+{
+  "status": "training_completed_not_deployment_validated",
+  "pid": 47171,
+  "steps": 1001472,
+  "planned_steps": 1000000,
+  "episodes": 490,
+  "training_successes": 481,
+  "by_level": {
+    "1": {
+      "episodes": 234,
+      "successes": 234
+    },
+    "2": {
+      "episodes": 256,
+      "successes": 247
+    }
+  },
+  "confirmed_scans": 489,
+  "completed_alignments": 489,
+  "completed_approaches": 489,
+  "target_xyz_envelope_m": {
+    "x": {
+      "min": 0.20410398113634431,
+      "max": 0.23795213388635644
+    },
+    "y": {
+      "min": -0.08972323392923874,
+      "max": 0.08968005403603829
+    },
+    "z": {
+      "min": 0.1534083534418663,
+      "max": 0.34929033284175703
+    }
+  },
+  "rgb_reobserved_episodes": 489,
+  "failures": {
+    "success": 481,
+    "camera_or_host_heading_timeout": 1,
+    "wrong_object_contact": 3,
+    "stale_rgb_target": 5
+  },
+  "last_checkpoint": "omx_turtlebot3_v4.zip",
+  "elapsed_seconds": 2677.5,
+  "updated_utc": "2026-10-20T19:01:31.106208+00:00"
+}

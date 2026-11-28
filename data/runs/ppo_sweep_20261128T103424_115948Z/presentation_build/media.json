@@ -1,0 +1,17 @@
+[
+  {
+    "slide": 11,
+    "path": "video/mujoco/v6_mujoco_demo_20261128T100440_575507Z/v6_ppo_seed8000.mp4",
+    "name": "mujoco_ppo.mp4"
+  },
+  {
+    "slide": 13,
+    "path": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+    "name": "robot_comparison.mp4"
+  },
+  {
+    "slide": 16,
+    "path": "video/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.mp4",
+    "name": "paired_ppo_case.mp4"
+  }
+]

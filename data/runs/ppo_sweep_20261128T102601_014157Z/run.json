@@ -1,0 +1,23 @@
+{
+  "status": "interrupted",
+  "started_utc": "2026-11-28T10:26:01.014575+00:00",
+  "seed_pairs": 3,
+  "jobs": 12,
+  "workers": 6,
+  "device": "cpu",
+  "vec_env": "DummyVecEnv",
+  "forecast_steps": 2408448,
+  "environment_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+  "script_sha256": "d8a38a83507d64c4d6da27f90bf2afc990b22a8ad04926879ee7e4197b43b079",
+  "packages": {
+    "stable-baselines3": "2.9.0",
+    "torch": "2.13.0",
+    "gymnasium": "1.3.0",
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "opencv-python": "5.0.0.93"
+  },
+  "exit_code": 143,
+  "note": "The external process stopped before any final checkpoint. Partial metrics are retained and excluded from comparisons."
+}

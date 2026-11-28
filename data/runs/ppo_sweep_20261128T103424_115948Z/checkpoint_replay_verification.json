@@ -1,0 +1,9 @@
+{
+  "source_checkpoint_step": 16384,
+  "comparison_step": 24576,
+  "additional_steps": 8192,
+  "uninterrupted_weights_sha256": "d365b229488ba712f88d8efe06ce9c83e3ad3f849791df1e95e0a9e2929c30bf",
+  "resumed_weights_sha256": "d365b229488ba712f88d8efe06ce9c83e3ad3f849791df1e95e0a9e2929c30bf",
+  "bitwise_identical": true,
+  "restored_mujoco_observations_rewards_info_identical_for_steps": 500
+}
