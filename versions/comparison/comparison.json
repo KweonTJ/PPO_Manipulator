@@ -1,0 +1,11 @@
+{
+  "same_success": 600,
+  "same_reason": 600,
+  "same_weights": 12,
+  "same_optimizer": 12,
+  "maximum_return_delta": 0.0,
+  "maximum_seconds_delta": 0.0,
+  "ablation_same_success": 150,
+  "old_run": "ppo_sweep_20261128T103424_115948Z",
+  "new_run": "openai_gym_omx_20261203T192544_252990Z"
+}

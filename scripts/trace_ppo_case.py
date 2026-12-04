@@ -22,11 +22,14 @@ from matplotlib import font_manager
 import numpy as np
 import torch
 from stable_baselines3 import PPO
-from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env
 
 
 def main(run):
     torch.set_num_threads(1)
+    if run.name.startswith("openai_gym_omx_"):
+        from openai_gym_env import make_omx as make_env
+    else:
+        from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env as make_env
     plan = json.loads((run / "plan.json").read_text())
     order = list(plan["conditions"])
     # Complete earlier training seeds before choosing an example from a later seed.
@@ -62,7 +65,7 @@ def main(run):
     for key, expected in chosen_rows.items():
         d = run / key / str(seed)
         policy = PPO.load(d / "policy.zip", device="cpu")
-        env = OmxTurtlebot3V6Env(d / "config.yaml")
+        env = make_env(d / "config.yaml")
         try:
             obs, info = env.reset(seed=evalseed)
             ret = 0.0

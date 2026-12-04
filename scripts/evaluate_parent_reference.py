@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 import shutil
-from run_ppo_sweep import (
+from ppo_sweep_common import (
     ROOT,
     PPO,
     torch,
@@ -44,7 +44,11 @@ def main(run):
             v6_training_steps=0,
         ),
     )
-    test_policy(out, plan, "v5_parent_unadapted", model.seed)
+    if run.name.startswith("openai_gym_omx_"):
+        from openai_gym_env import make_omx
+        test_policy(out, plan, "v5_parent_unadapted", model.seed, make_env=make_omx)
+    else:
+        test_policy(out, plan, "v5_parent_unadapted", model.seed)
     print(out)
 
 

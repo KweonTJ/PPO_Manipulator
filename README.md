@@ -39,7 +39,25 @@
 # 2. MuJoCo 환경 및 PPO 제어
 ### 2.1 MuJoCo 환경
 
+<<<<<<< HEAD
 |항목|구현 내용|
+=======
+## 환경별 제출본
+
+같은 OMX 로봇팔과 선반 집기·놓기 실험을 두 환경 API로 실행했다. 각 폴더에서 해당 버전의 발표 자료, 영상, 학습 모델, 원자료, MuJoCo 장면과 ROS 로봇 소스를 열 수 있다.
+
+| 환경 | 실험 자료 |
+|---|---|
+| OpenAI Gym 0.26.2 | [OpenAI Gym 버전](versions/openai_gym/README.md) |
+| Gymnasium 1.3.0 | [Gymnasium 버전](versions/gymnasium/README.md) |
+| 두 버전의 쌍별 비교 | [같은 600개 평가의 비교표와 그래프](versions/comparison/README.md) |
+
+## 기존 Gymnasium 제출 자료
+
+MuJoCo에서 **할인율 0.98이 148/150회(98.7%)**로 가장 많이 성공했다. 기본 설정은 127/150회(84.7%)였다. 같은 배치와 학습 시드에서 기본 정책의 실패 21회가 성공으로 바뀌었다. 12개 모델이 공통으로 성공한 29개 배치의 시간은 두 설정 모두 약 28초였다. [모델별 결과와 분석](reports/PPO_PARAMETER_ANALYSIS.md)
+
+| 열어볼 파일 | 담긴 내용 |
+>>>>>>> 8200595 (OpenAI Gym version)
 |---|---|
 |로봇|베이스를 고정한 4자유도 OpenMANIPULATOR-X와 평행 그리퍼|
 |작업 공간|선반 2층에 물체 2개 배치, 지정된 ID의 물체 1개를 오른쪽 적재면으로 운반|

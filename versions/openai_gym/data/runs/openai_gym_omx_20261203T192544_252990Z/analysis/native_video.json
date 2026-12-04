@@ -1,0 +1,34 @@
+{
+  "backend": "OpenAI Gym 0.26.2",
+  "environment": "OMXShelf-v0",
+  "condition": "gamma_low",
+  "training_seed": 642,
+  "layout": 9000,
+  "success": true,
+  "simulated_seconds": 29.019999999994795,
+  "episode_return": 219.73772136520205,
+  "steps": 1451,
+  "frames": 727,
+  "fps": 25,
+  "deterministic": true,
+  "model_sha256": "645c757e8ce26f7ec0aeab7748df82b1b583fcbd7afef71d451c90ae19f12a51",
+  "layout_sha256": "f89bb8b4863984e271d465163774118975d4d1e5c393a5050207b5476ce1f090",
+  "video": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/openai_gym_omx.mp4",
+  "video_sha256": "c5283d488b046908565dbb5d77acb1d4c238a25fd0f3eb18fbf947dbc39e71cb",
+  "poster": "image/mujoco/openai_gym_omx_20261203T192544_252990Z/native_demo_poster.png",
+  "scene": "image/mujoco/openai_gym_omx_20261203T192544_252990Z/scene_only.jpg",
+  "ffprobe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "727"
+      }
+    ],
+    "format": {
+      "duration": "29.080000"
+    }
+  }
+}

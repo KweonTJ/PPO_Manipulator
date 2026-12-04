@@ -37,7 +37,8 @@ def write_checkpoint(directory, model, vector):
     envs = []
     for monitor in vector.envs:
         monitor.results_writer.file_handler.flush()
-        envs.append(dict(sim=pack_environment(monitor.env), monitor={k:v for k,v in vars(monitor).items() if k not in ('env','results_writer')},
+        simulator = monitor.env.native.unwrapped if hasattr(monitor.env, 'native') else monitor.env
+        envs.append(dict(sim=pack_environment(simulator), monitor={k:v for k,v in vars(monitor).items() if k not in ('env','results_writer')},
                          log=open(monitor.results_writer.file_handler.name).read()))
     state = dict(steps=model.num_timesteps, model=file.getvalue(), envs=envs,
                  vector={k:getattr(vector,k) for k in ('buf_obs','buf_dones','buf_rews','buf_infos','reset_infos','_seeds','_options')},
@@ -52,7 +53,8 @@ def write_checkpoint(directory, model, vector):
 
 def restore_training(checkpoint, model, vector):
     for monitor,saved in zip(vector.envs,checkpoint['envs'],strict=True):
-        restore_environment(monitor.env,saved['sim']);vars(monitor).update(saved['monitor'])
+        simulator = monitor.env.native.unwrapped if hasattr(monitor.env, 'native') else monitor.env
+        restore_environment(simulator,saved['sim']);vars(monitor).update(saved['monitor'])
         log=monitor.results_writer.file_handler;log.seek(0);log.truncate();log.write(saved['log']);log.flush()
     vars(vector).update(checkpoint['vector']);model._last_obs=checkpoint['last_obs'];model._last_episode_starts=checkpoint['last_starts']
     output=model.logger.output_formats[0];output.file.seek(0);output.file.truncate();output.file.write(checkpoint['metrics']);output.file.flush();output.keys=checkpoint['metric_keys']

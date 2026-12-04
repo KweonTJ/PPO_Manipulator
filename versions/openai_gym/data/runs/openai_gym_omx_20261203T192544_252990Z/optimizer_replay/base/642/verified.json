@@ -1,0 +1,23 @@
+{
+  "condition": "base",
+  "training_seed": 642,
+  "steps_repeated": 200704,
+  "starting_model_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "weights_sha256": "584757549c1830772de3ad77936ccc9863dcb064e4ed0e245ab1a262c7e0efb9",
+  "identical_final_optimizer_payload": true,
+  "matching_progress_rows": 98,
+  "final_update_metrics": {
+    "train/learning_rate": 0.00015,
+    "train/entropy_loss": -4.401693391799927,
+    "train/policy_gradient_loss": -0.007659796439111233,
+    "train/value_loss": 0.09130802042782307,
+    "train/approx_kl": 0.009047183208167553,
+    "train/clip_fraction": 0.0673828125,
+    "train/loss": 0.011627416126430035,
+    "train/explained_variance": 0.9963881373405457,
+    "train/std": 0.727739691734314,
+    "train/n_updates": 1465.0,
+    "train/clip_range": 0.2
+  },
+  "replay_policy_zip_sha256": "ad608a07b230aba5069119492f8776d549d130754adb0449c6c3743114a809ed"
+}

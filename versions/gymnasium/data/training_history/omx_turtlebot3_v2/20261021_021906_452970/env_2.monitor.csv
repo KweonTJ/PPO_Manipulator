@@ -1,0 +1,5 @@
+#{"t_start": 1792516749.5670624, "env_id": "None"}
+r,l,t,is_success,max_phase,target_id,target_level,scan_confirmed,approach_distance,failure_reason
+220.120036,1808,8.853725,True,8,2,2,True,0.3819505504302892,
+233.232523,1883,16.379079,True,8,2,1,True,0.38196727124426316,
+219.453654,1787,23.883098,True,8,4,2,True,0.3819596316000287,

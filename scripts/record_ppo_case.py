@@ -11,7 +11,7 @@ from pathlib import Path
 import subprocess
 
 os.environ.setdefault("MUJOCO_GL", "egl")
-from run_ppo_sweep import ROOT, PPO, OmxTurtlebot3V6Env, file_hash, layout_hash, torch, cv2
+from ppo_sweep_common import ROOT, PPO, file_hash, layout_hash, torch, cv2
 import mujoco
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -49,12 +49,16 @@ class Replay:
         self.model_hash = file_hash(directory / "policy.zip")
         assert self.model_hash == meta["policy_zip_sha256"]
         self.policy = PPO.load(directory / "policy.zip", device="cpu")
-        self.env = OmxTurtlebot3V6Env(directory / "config.yaml", render_mode="rgb_array")
+        if run.name.startswith("openai_gym_omx_"):
+            from openai_gym_env import make_omx as make_env
+        else:
+            from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env as make_env
+        self.env = make_env(directory / "config.yaml", render_mode="rgb_array")
         stack.callback(self.env.close)
         self.obs, self.info = self.env.reset(seed=case["eval_seed"])
         self.fingerprint = layout_hash(self.env, self.obs)
         assert self.fingerprint == self.row["initial_condition_sha256"]
-        self.env.renderer = mujoco.Renderer(self.env.model, height=392, width=592)
+        self.env.unwrapped.renderer = mujoco.Renderer(self.env.model, height=392, width=592)
         self.camera = camera
         self.calls = 0
         self.done = False
@@ -116,7 +120,9 @@ def render(run):
     background = Image.new("RGB", (1280, 720), "#F9FBFA")
     painter = ImageDraw.Draw(background)
     ink, muted, teal, rust = "#19313F", "#526B75", "#09786C", "#A7472D"
-    painter.text((30, 10), "같은 선반 배치에서 달라진 두 정책", font=font(36, True), fill=ink)
+    native = run.name.startswith("openai_gym_omx_")
+    title = "OpenAI Gym에서 실행한 같은 선반 배치의 두 정책" if native else "같은 선반 배치에서 달라진 두 정책"
+    painter.text((30, 10), title, font=font(36, True), fill=ink)
     painter.text(
         (32, 72),
         f'MuJoCo  ·  학습 시드 {case["training_seed"]}  ·  평가 배치 {case["eval_seed"]}  ·  보정 계수 0.12  ·  1배속',
@@ -244,6 +250,7 @@ def render(run):
     )
     partial.replace(video)
     record = dict(
+        backend="OpenAI Gym 0.26.2" if native else "Gymnasium 1.3.0",
         training_seed=case["training_seed"],
         eval_seed=case["eval_seed"],
         conditions=keys,

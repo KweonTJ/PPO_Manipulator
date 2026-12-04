@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "reports/training_history_index.json",
+      "bytes": 4405,
+      "sha256": "306e3ca229567fffa8ed8411e2aaa8a1ecf1ce059d4be5a208eb803f22374f5d"
+    },
+    {
+      "path": "reports/training_graph_coverage.json",
+      "bytes": 286,
+      "sha256": "12c59289f1acdfa78f11b22f276d044393b7975bc1ba0761fdbcb0ee1fe29196"
+    },
+    {
+      "path": "reports/ppo_model_spec.json",
+      "bytes": 1767,
+      "sha256": "4dcb4c73f04c976526c7cdb8ced0417a5dbb5db41360ce23e7fb99c5a6d4e2c1"
+    },
+    {
+      "path": "reports/RL_TRAINING_GUIDE.md",
+      "bytes": 15029,
+      "sha256": "ee77d52c6ba2f52d7af07172560a882cfe26ff193047d952cae1270738ca9234"
+    },
+    {
+      "path": "reports/SIM_TO_REAL_CONTROL.md",
+      "bytes": 9055,
+      "sha256": "cd2e387653f5637c80b76723c8fb34a98856036e81f1d6947cb45b986a879659"
+    },
+    {
+      "path": "reports/TRAINING_AND_CONTROL_VALIDATION.json",
+      "bytes": 398,
+      "sha256": "8f9076ca09772082143c8e1de8e25bdc868b382777b5b8bd897c34fb84f0f8ef"
+    },
+    {
+      "path": "image/training/full_history/all_versions_returns.png",
+      "bytes": 401863,
+      "sha256": "6e7fca2d33b7f59e474b42f73eabfe0b5e0a4b2ae1b375fcdaff88a8c63c3edf"
+    },
+    {
+      "path": "image/training/full_history/all_versions_returns.svg",
+      "bytes": 218232,
+      "sha256": "d5b4f7824a2ce7692fe16e5c1fc9cf4e61f4239bf8f118473e57862f48df9f41"
+    },
+    {
+      "path": "image/training/full_history/all_versions_success_rates.png",
+      "bytes": 247920,
+      "sha256": "fc86de567d28d30e2c853140efdf259646fdeac5d47e6b01cc51b0df145ca4de"
+    },
+    {
+      "path": "image/training/full_history/all_versions_success_rates.svg",
+      "bytes": 187405,
+      "sha256": "e2a9b8309b8ae2228473a55a8b5050f0723186ef59a00dc036998470348732cf"
+    },
+    {
+      "path": "image/training/full_history/ppo_optimization_metrics.png",
+      "bytes": 500547,
+      "sha256": "3088646074037c63c2baab86df9f96882789ccc5bb196cf23b777ebb563fffa3"
+    },
+    {
+      "path": "image/training/full_history/ppo_optimization_metrics.svg",
+      "bytes": 171300,
+      "sha256": "b6bdc8a86e74a294d14c06de65aef5bc4ab5eb5698d633aefc9a8ed2c1f30b3d"
+    },
+    {
+      "path": "image/training/full_history/v5_full_training.png",
+      "bytes": 163918,
+      "sha256": "a8d90fa0cbb6fa07051fdbbec85ef4fc58425d6c8dd5174652a5fea7b783025e"
+    },
+    {
+      "path": "image/training/full_history/v5_full_training.svg",
+      "bytes": 101452,
+      "sha256": "19f31b8144daa2980f639ea197df681c320725129ffa9cdd41af0eb33a46675b"
+    },
+    {
+      "path": "image/training/full_history/v6_full_lineage.png",
+      "bytes": 162487,
+      "sha256": "60cebe944624b7b9804048e9b91428cdcf1c56b30d76692395a5be3dbaa7e915"
+    },
+    {
+      "path": "image/training/full_history/v6_full_lineage.svg",
+      "bytes": 101925,
+      "sha256": "06bf668094c258db00c667698f8fd016e1ba977d807e1b5495781f28d86afe7f"
+    },
+    {
+      "path": "image/training/full_history/v6_full_lineage_metrics.csv",
+      "bytes": 48886,
+      "sha256": "2a09dc2d75af9eb63a5132bdcc06911a94cd797463d6a20197ef1eb2163d4386"
+    },
+    {
+      "path": "image/explanations/ppo_state_policy_value.png",
+      "bytes": 234103,
+      "sha256": "23c83e13704fcd1b301038cdceb27ea305acf1c37e9b69da5ca33c22406f117a"
+    },
+    {
+      "path": "image/explanations/ppo_state_policy_value.svg",
+      "bytes": 98879,
+      "sha256": "353d3d89a1a7a18cb095c447b0c21a7bcd707e0c785799678a31279ed4779646"
+    },
+    {
+      "path": "image/explanations/sim_real_control_comparison.png",
+      "bytes": 210453,
+      "sha256": "ce242506ec54bc6cd33f8479d4516168a1c595b8a4399af92f6bac9cb43b6dbc"
+    },
+    {
+      "path": "image/explanations/sim_real_control_comparison.svg",
+      "bytes": 102718,
+      "sha256": "8436ca31bbbee33e38470a475a3ea516482f1832116ebdc945be2349e43be3fe"
+    }
+  ]
+}

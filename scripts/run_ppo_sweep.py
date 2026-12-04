@@ -34,42 +34,7 @@ from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env
 from ppo_training_checkpoint import write_checkpoint, restore_training
 
 
-def now():
-    return datetime.now(timezone.utc).isoformat()
-
-
-def save_json(path, value):
-    temporary = path.with_suffix(path.suffix + '.tmp')
-    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
-    temporary.replace(path)
-
-
-def file_hash(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def weights_hash(policy):
-    digest = hashlib.sha256()
-    for name, tensor in sorted(policy.state_dict().items()):
-        digest.update(name.encode())
-        digest.update(tensor.detach().cpu().contiguous().numpy().tobytes())
-    return digest.hexdigest()
-
-
-def layout_hash(env, obs):
-    layout = dict(target_id=int(env.selected + 1), initial_positions=env.initial_positions.tolist(),
-                  object_yaws=env.object_yaws.tolist(), support_heights=env.support_heights.tolist(),
-                  initial_qpos=env.data.qpos.tolist(), initial_observation=obs.tolist())
-    return hashlib.sha256(json.dumps(layout, sort_keys=True, allow_nan=False).encode()).hexdigest()
-
-
-def verify_ppo(model, expected):
-    effective = {k: getattr(model, k) for k in expected}
-    effective['learning_rate'] = float(model.lr_schedule(1.0))
-    effective['clip_range'] = float(model.clip_range(1.0))
-    if effective != expected or model.rollout_buffer.gamma != expected['gamma'] or model.rollout_buffer.gae_lambda != expected['gae_lambda']:
-        raise ValueError(f'Effective PPO settings differ: {effective}')
-    return effective
+from ppo_sweep_common import now, save_json, file_hash, weights_hash, layout_hash, verify_ppo, test_policy
 
 
 class TrackTraining(BaseCallback):
@@ -140,56 +105,6 @@ def train(directory, plan, condition, seed):
         save_json(directory / 'training.json', metadata)
     finally:
         vector.close()
-
-
-def test_policy(directory, plan, condition, training_seed):
-    meta = json.loads((directory / 'training.json').read_text())
-    model = PPO.load(directory / 'policy.zip', device='cpu')
-    assert file_hash(directory / 'policy.zip') == meta['policy_zip_sha256'] and weights_hash(model.policy) == meta['weights_sha256']
-    verify_ppo(model, meta['effective_ppo'])
-    env = OmxTurtlebot3V6Env(directory / 'config.yaml')
-    assert env.base_residual_scale == 0.12
-    try:
-        with (directory / 'evaluation.csv').open('w', newline='') as output:
-            writer = None
-            for count, seed in enumerate(plan['evaluation_seeds'], 1):
-                obs, initial = env.reset(seed=seed)
-                fingerprint = layout_hash(env, obs)
-                reward_sum, abs_sum, squares, differences, clipped = 0., 0., 0., 0., 0
-                previous = np.zeros(4)
-                for step in range(1, env.cfg['max_episode_steps'] + 2):
-                    action = model.predict(obs, deterministic=True)[0]
-                    abs_sum += np.abs(action).sum(dtype=np.float64)
-                    squares += np.dot(action.astype(float), action)
-                    differences += np.sum((action - previous) ** 2)
-                    clipped += int((np.abs(action) >= 1.).sum())
-                    previous = action
-                    obs, reward, done, truncated, info = env.step(action)
-                    reward_sum += reward
-                    if done or truncated:
-                        break
-                else:
-                    raise RuntimeError(f'No terminal flag at {seed}')
-                row = dict(condition=condition, training_seed=training_seed, eval_seed=seed,
-                           initial_condition_sha256=fingerprint, target_id=initial['target_id'],
-                           target_x=initial['target_x'], target_y=initial['target_y'], target_z=initial['target_z'],
-                           success=int(info['is_success']), failure_reason=info['failure_reason'], final_phase=info['phase'],
-                           grasped=int(info['grasped']), placed=int(info['placed']), seconds=float(env.data.time),
-                           episode_return=reward_sum, steps=info['steps'], step_calls=step,
-                           mean_abs_action=abs_sum / (step * 4), action_rms=np.sqrt(squares / (step * 4)),
-                           action_change_rms=np.sqrt(differences / (step * 4)), clip_fraction=clipped / (step * 4),
-                           live_replans=info['live_rgb_replans'], close_rgb_updates=info['close_range_target_rgb_updates'],
-                           max_rotation_object_height_error_m=info['max_rotation_object_height_error'])
-                if writer is None:
-                    writer = csv.DictWriter(output, fieldnames=list(row))
-                    writer.writeheader()
-                writer.writerow(row)
-                output.flush()
-                if count % 5 == 0:
-                    save_json(directory / 'status.json', dict(stage='evaluation', episodes=count, updated=now()))
-    finally:
-        env.close()
-    save_json(directory / 'status.json', dict(stage='completed', episodes=len(plan['evaluation_seeds']), updated=now()))
 
 
 def worker(job):

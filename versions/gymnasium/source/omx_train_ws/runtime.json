@@ -1,0 +1,17 @@
+{
+  "environment": "gymnasium==1.3.0",
+  "python": "3.11.15",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "mujoco": "3.10.0",
+  "scene": "assets/mjcf/omx_turtlebot3_v6/scene.xml",
+  "control_config": "configs/omx_turtlebot3_v6.yaml",
+  "os": "Ubuntu 22.04.5 LTS",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "local_ros_distributions": [
+    "humble"
+  ],
+  "training_device": "cpu",
+  "robot": "OpenMANIPULATOR-X / TurtleBot3",
+  "physics_timestep_seconds": 0.002,
+  "control_timestep_seconds": 0.02
+}

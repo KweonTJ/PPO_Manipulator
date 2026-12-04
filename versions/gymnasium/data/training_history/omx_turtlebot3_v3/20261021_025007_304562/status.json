@@ -1,0 +1,28 @@
+{
+  "status": "training_completed_not_deployment_validated",
+  "pid": 26495,
+  "steps": 501760,
+  "planned_steps": 500000,
+  "episodes": 264,
+  "training_successes": 262,
+  "by_level": {
+    "1": {
+      "episodes": 149,
+      "successes": 149
+    },
+    "2": {
+      "episodes": 115,
+      "successes": 113
+    }
+  },
+  "confirmed_scans": 264,
+  "completed_alignments": 264,
+  "completed_approaches": 264,
+  "failures": {
+    "success": 262,
+    "phase_timeout": 2
+  },
+  "last_checkpoint": "omx_turtlebot3_v3.zip",
+  "elapsed_seconds": 846.8,
+  "updated_utc": "2026-10-20T18:04:17.510327+00:00"
+}

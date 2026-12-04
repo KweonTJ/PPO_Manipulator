@@ -1,0 +1,293 @@
+{
+  "name": "omx_turtlebot3_v2",
+  "status": "training_completed_not_deployment_validated",
+  "pid": 15093,
+  "started_utc": "2026-10-20T17:21:32.765455+00:00",
+  "fresh_weights": true,
+  "parent_checkpoint": null,
+  "total_timesteps": 500000,
+  "n_envs": 4,
+  "device": "cuda",
+  "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "observation_fields": [
+    [
+      "joint_position",
+      4
+    ],
+    [
+      "joint_velocity",
+      4
+    ],
+    [
+      "finger_position",
+      2
+    ],
+    [
+      "eef_position",
+      3
+    ],
+    [
+      "joint_goal",
+      4
+    ],
+    [
+      "phase_onehot",
+      9
+    ],
+    [
+      "waypoint_fraction",
+      1
+    ],
+    [
+      "perceived_object_positions",
+      12
+    ],
+    [
+      "perception_valid",
+      4
+    ],
+    [
+      "requested_id_onehot",
+      4
+    ],
+    [
+      "selected_position",
+      3
+    ],
+    [
+      "selected_minus_eef",
+      3
+    ],
+    [
+      "place_position",
+      3
+    ],
+    [
+      "bilateral_and_deck_contact",
+      2
+    ],
+    [
+      "previous_action",
+      4
+    ],
+    [
+      "base_position_velocity_goal",
+      3
+    ],
+    [
+      "mission_stage_onehot",
+      3
+    ],
+    [
+      "currently_visible",
+      4
+    ],
+    [
+      "pose_cache_age",
+      4
+    ]
+  ],
+  "observation_size": 76,
+  "action_size": 5,
+  "action_semantics": "4 bounded arm residuals + 1 bounded positive forward-speed residual",
+  "perception_mode": "camera_frustum_raycast_pose_surrogate",
+  "real_robot_deployable": false,
+  "config": {
+    "name": "omx_turtlebot3_v2",
+    "schema_version": 2,
+    "scene": "assets/mjcf/omx_turtlebot3_v2/scene.xml",
+    "stay": [
+      0.104311,
+      0.027612,
+      -0.001534,
+      -1.638291
+    ],
+    "physics_timestep": 0.002,
+    "frame_skip": 10,
+    "joint_step": 0.012,
+    "residual_scale": 0.12,
+    "gripper_open": 0.019,
+    "gripper_close": -0.01,
+    "gripper_force_limit": 2.0,
+    "joint_margin": 0.015,
+    "max_episode_steps": 3200,
+    "phase_timeout_steps": 900,
+    "position_tolerance": 0.007,
+    "grasp_offset_z": 0.006,
+    "joint_tolerance": 0.04,
+    "stable_steps": 12,
+    "seed": 242,
+    "scene_layout": {
+      "shelf_position": [
+        0.3,
+        0.0,
+        0.1
+      ],
+      "shelf_stack_pitch": 0.156,
+      "support_size": [
+        0.4,
+        0.4,
+        0.1
+      ],
+      "follower_position": [
+        -0.052,
+        -0.32,
+        0.0
+      ],
+      "follower_deck_z": 0.07,
+      "object_size": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "object_mass": 0.035,
+      "object_friction": 0.9,
+      "object_x": 0.237,
+      "lower_object_x": 0.22,
+      "object_y": [
+        -0.055,
+        0.055
+      ],
+      "position_jitter": 0.003
+    },
+    "base": {
+      "initial_front_gap": 0.5,
+      "chassis_front_x": 0.0395,
+      "parked_x": 0.0,
+      "cruise_speed": 0.055,
+      "max_speed": 0.06,
+      "residual_scale": 0.12,
+      "kp": 1800.0,
+      "kd": 240.0,
+      "force_limit": 60.0,
+      "position_tolerance": 0.0015,
+      "velocity_tolerance": 0.004,
+      "stable_steps": 12,
+      "scan_timeout_steps": 500,
+      "approach_timeout_steps": 900,
+      "mass": 6.0
+    },
+    "motion": {
+      "scan_pose": [
+        0.0,
+        0.65,
+        0.56,
+        -1.11
+      ],
+      "lower_pick_pitch": 0.15,
+      "upper_pick_pitch": 0.0,
+      "lower_lift": 0.012,
+      "lower_exit_corridor": [
+        [
+          0.21,
+          0.18,
+          0.0
+        ],
+        [
+          0.2,
+          0.19,
+          0.0
+        ],
+        [
+          0.195,
+          0.205,
+          0.0
+        ],
+        [
+          0.185,
+          0.245,
+          0.0
+        ],
+        [
+          0.11,
+          0.255,
+          0.0
+        ]
+      ],
+      "upper_lift": 0.025
+    },
+    "perception": {
+      "mode": "camera_frustum_raycast_pose_surrogate",
+      "marker_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "marker_size": 0.04,
+      "camera_info_source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_bringup/config/eef_usb_camera.yaml",
+      "image_size": [
+        320,
+        240
+      ],
+      "intrinsics": [
+        301.875153,
+        436.170105,
+        181.997119,
+        113.619615
+      ],
+      "lens_position": [
+        0.057,
+        0.0,
+        0.0
+      ],
+      "frame_margin_px": 3,
+      "min_marker_side_px": 12,
+      "position_noise_std": 0.001,
+      "dropout_probability": 0.01,
+      "stable_frames": 3,
+      "cache_max_age_seconds": 55.0,
+      "depth_range": [
+        0.04,
+        1.2
+      ]
+    },
+    "curriculum": {
+      "target_levels": [
+        1,
+        2
+      ],
+      "require_reachable_target": true
+    },
+    "ppo": {
+      "total_timesteps": 500000,
+      "n_envs": 4,
+      "n_steps": 512,
+      "batch_size": 256,
+      "n_epochs": 5,
+      "learning_rate": 0.0003,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.002,
+      "net_arch": [
+        128,
+        128
+      ],
+      "device": "auto",
+      "checkpoint_steps": 20000
+    }
+  },
+  "source_sha256": {
+    "configs/omx_turtlebot3_v2.yaml": "a9952dabed71ada8ff32783408cb639c66d30cd4fb71b014a97ef74c0ba7e232",
+    "assets/mjcf/omx_turtlebot3_v2/scene.xml": "2e9d245a58e28d2e6ffb94e98039932323290f2f552e82f8ea07eedeb8b0cf3d",
+    "assets/mjcf/omx_turtlebot3_v2/manifest.json": "904173ab84af474aa334399c145c3b6dfa1f88394b5a9c3757e594f3417a7725",
+    "envs/omx_turtlebot3_shelf_env.py": "22fe0ce0eb2faf969fe1e05b25babafacb20dbd99f2f8fe3902f3b55d81de9cc",
+    "envs/omx_turtlebot3_v1_env.py": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+    "envs/omx_turtlebot3_v2_env.py": "72aee5c6420f7950281fbd9aa4da2438dae2897d4a38623c95781397d4d5c9db",
+    "train/train_omx_turtlebot3.py": "5080c5f5dfade5c712ab93a6dc91dfe2f82dff44d1c3e78df3edbabf78af3d8e",
+    "scripts/build_omx_turtlebot3_v2_scene.py": "5b5169e116aab4a3d4c96e1226e063baf6eaf709d03158ffa14e08f6b958dfc0",
+    "train/train_omx_turtlebot3_v2.py": "3bb824ce1cab96d99f84738353b9ea8e5b5cf4d9e1bf077eb16a9697ad94b237"
+  },
+  "actual_timesteps": 501760,
+  "by_level": {
+    "1": {
+      "episodes": 147,
+      "successes": 147
+    },
+    "2": {
+      "episodes": 125,
+      "successes": 125
+    }
+  },
+  "finished_utc": "2026-10-20T17:35:14.466828+00:00"
+}

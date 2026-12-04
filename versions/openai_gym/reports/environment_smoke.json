@@ -1,0 +1,20 @@
+{
+  "framework": "gym",
+  "version": "0.26.2",
+  "environment": "OMXShelf-v0",
+  "class_module": "omx_gym_envs.omx_turtlebot3_v6_env",
+  "goal_object": 2,
+  "observation": [
+    69
+  ],
+  "actions": [
+    4
+  ],
+  "seed": 9000,
+  "steps": 5,
+  "seconds": 0.10000000000000007,
+  "test_action": "zero",
+  "reward": 0.3931215395096038,
+  "gym_loaded": true,
+  "gymnasium_loaded": false
+}

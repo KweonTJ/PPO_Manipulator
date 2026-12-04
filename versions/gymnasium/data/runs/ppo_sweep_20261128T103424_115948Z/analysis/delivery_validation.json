@@ -1,0 +1,90 @@
+{
+  "run_id": "ppo_sweep_20261128T103424_115948Z",
+  "verified_original_training_source_files": 15,
+  "verified_hardware_source_videos": 2,
+  "completed_models": 12,
+  "training_steps": 2408448,
+  "training_rollouts": 1176,
+  "retrained_eval_rows": 600,
+  "archive_scale_eval_rows": 150,
+  "parent_eval_rows": 50,
+  "unique_layouts": 50,
+  "common_success_layouts": 29,
+  "figure_pairs": [
+    "case_observation_age",
+    "frozen_residual_scale",
+    "layout_outcomes",
+    "model_success",
+    "paired_differences",
+    "ppo_loss_curves",
+    "training_curves"
+  ],
+  "slide_count": 16,
+  "native_chart_count": 3,
+  "editable_chart_workbooks": 3,
+  "embedded_movies": {
+    "11": {
+      "source": "video/mujoco/v6_mujoco_demo_20261128T100440_575507Z/v6_ppo_seed8000.mp4",
+      "sha256": "e06fceac9d63e4e2d183e0ce03d6daa81ecd41a8ad7b366e35c1d26630f99d0a",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "nb_frames": "764"
+          }
+        ],
+        "format": {
+          "duration": "30.560000"
+        }
+      },
+      "full_decode_passed": true
+    },
+    "13": {
+      "source": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+      "sha256": "fd49ffe794e2547230cb47c595da0c1c2e6212278aa7f2890e110a83f560dce3",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "nb_frames": "1200"
+          }
+        ],
+        "format": {
+          "duration": "48.000000"
+        }
+      },
+      "full_decode_passed": true
+    },
+    "16": {
+      "source": "video/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.mp4",
+      "sha256": "d8256f99ecc1345f572f4b382a9720e5d20dc68b8e01e8188eff5006d05d7d0f",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "nb_frames": "749"
+          }
+        ],
+        "format": {
+          "duration": "29.960000"
+        }
+      },
+      "full_decode_passed": true
+    }
+  },
+  "local_links_checked": 123,
+  "checksums": {
+    "pptx": "e59196d3cc66adadd3c0a130f3cb4b59638c6141b0c0d61c12b425983874a9c4",
+    "model_results": "f1f27648b47046d9e2227a862770aa8402cd6d4e34dbbb2f1dfe3865cd46f62c",
+    "all_evaluations": "2a7631f1d28af02d6c0107e4ca343ffc602cd7883a9b53eca478141036761840"
+  }
+}

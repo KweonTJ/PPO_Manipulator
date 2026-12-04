@@ -43,6 +43,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--full', action='store_true')
     parser.add_argument('--check-env', action='store_true')
+    parser.add_argument('--openai-gym', action='store_true',
+                        default=(ROOT/'source/omx_train_ws/OPENAI_GYM_VERSION').is_file(),
+                        help='Use the original Gym registration of the OMX v6 task')
     parser.add_argument('--resume', type=Path, help='Continue an interrupted run from its verified episode records')
     args = parser.parse_args()
     plan = json.loads((ROOT/'configs/v6_ablation.json').read_text())
@@ -51,12 +54,13 @@ def main():
     if len(set(scales)) != len(scales) or 0.0 not in scales or len(set(seeds)) != len(seeds):
         raise ValueError('Unique scales including 0.0 and unique seeds are required')
     kind = 'full' if args.full else 'smoke'
+    prefix = 'openai_gym_scale_' if args.openai_gym else 'v6_'
     if args.resume:
         out = args.resume.resolve()
-        if out.parent != ROOT/'data/runs' or not out.is_dir():
+        if out.parent != ROOT/'data/runs' or not out.is_dir() or not out.name.startswith(prefix):
             raise ValueError('Expected an existing project run directory')
     else:
-        run_id = f"v6_{kind}_"+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S_%fZ')
+        run_id = f"{prefix}{kind}_"+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S_%fZ')
         out = ROOT/'data/runs'/run_id
         out.mkdir(parents=True, exist_ok=False)
     run_id = out.name
@@ -66,7 +70,10 @@ def main():
     import yaml
     from stable_baselines3 import PPO
     from stable_baselines3.common.env_checker import check_env
-    from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env
+    if args.openai_gym:
+        from openai_gym_env import make_omx as make_env
+    else:
+        from envs.omx_turtlebot3_v6_env import OmxTurtlebot3V6Env as make_env
 
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
@@ -84,6 +91,9 @@ def main():
                       packages={n: importlib.metadata.version(n) for n in
                                 ('gymnasium', 'mujoco', 'stable-baselines3', 'torch', 'numpy', 'opencv-python', 'scipy')})
     envs = {}
+    if args.openai_gym:
+        provenance.update(backend='OpenAI Gym', env_id='OMXShelf-v0')
+        provenance['packages']['gym'] = importlib.metadata.version('gym')
     rows = []
     if args.resume:
         previous = json.loads((out/'metadata.json').read_text())
@@ -118,13 +128,17 @@ def main():
                     raise ValueError('Saved environment configuration differs')
             else:
                 config_path.write_text(yaml.safe_dump(condition, allow_unicode=True, sort_keys=False))
-            env = OmxTurtlebot3V6Env(config_path)
+            env = make_env(config_path)
             assert env.base_residual_scale == scale and env.cfg['residual_scale'] == scale
             assert env.observation_space.shape == policy.observation_space.shape == (69,)
             assert env.action_space.shape == policy.action_space.shape == (4,)
             envs[scale] = env
         if args.check_env:
-            check_env(envs[scales[-1]], warn=True, skip_render_check=True)
+            probe = envs[scales[-1]]
+            if args.openai_gym:
+                from ppo_optimizer_env import OptimizerEnv
+                probe = OptimizerEnv(probe)
+            check_env(probe, warn=True, skip_render_check=True)
         mode = 'a' if args.resume else 'x'
         with (out/'episodes.csv').open(mode, newline='') as csv_file, (out/'episodes.jsonl').open(mode) as json_file:
             writer = None

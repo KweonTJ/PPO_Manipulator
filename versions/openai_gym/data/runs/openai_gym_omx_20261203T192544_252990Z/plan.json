@@ -1,0 +1,102 @@
+{
+  "environment": "source/omx_train_ws/configs/omx_turtlebot3_v6.yaml",
+  "parent": "data/training_history/checkpoints/omx_turtlebot3_v5_400000_steps.zip",
+  "parent_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "evaluation_plan": "configs/v6_ablation.json",
+  "training_seeds": [
+    642,
+    1642,
+    2642
+  ],
+  "timesteps_per_model": 200704,
+  "n_envs": 4,
+  "common_ppo": {
+    "learning_rate": 0.00015,
+    "gamma": 0.995,
+    "ent_coef": 0.002,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 5,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "normalize_advantage": true
+  },
+  "conditions": {
+    "base": {
+      "label": "기본 설정",
+      "override": {}
+    },
+    "lr_high": {
+      "label": "학습률 2배",
+      "override": {
+        "learning_rate": 0.0003
+      }
+    },
+    "gamma_low": {
+      "label": "할인율 0.98",
+      "override": {
+        "gamma": 0.98
+      }
+    },
+    "entropy_high": {
+      "label": "엔트로피 계수 10배",
+      "override": {
+        "ent_coef": 0.02
+      }
+    }
+  },
+  "evaluation_seeds": [
+    9000,
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010,
+    9011,
+    9012,
+    9013,
+    9014,
+    9015,
+    9016,
+    9017,
+    9018,
+    9019,
+    9020,
+    9021,
+    9022,
+    9023,
+    9024,
+    9025,
+    9026,
+    9027,
+    9028,
+    9029,
+    9030,
+    9031,
+    9032,
+    9033,
+    9034,
+    9035,
+    9036,
+    9037,
+    9038,
+    9039,
+    9040,
+    9041,
+    9042,
+    9043,
+    9044,
+    9045,
+    9046,
+    9047,
+    9048,
+    9049
+  ]
+}

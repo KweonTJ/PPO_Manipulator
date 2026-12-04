@@ -1,0 +1,11 @@
+{
+  "title": "PPO 관절 보정 크기에 따른 OpenMANIPULATOR-X 픽앤플레이스 성능 분석",
+  "source_root": "source/omx_train_ws",
+  "model": "data/existing/v6_training/omx_turtlebot3_v6.zip",
+  "config": "source/omx_train_ws/configs/omx_turtlebot3_v6.yaml",
+  "scales": [0.0, 0.06, 0.12],
+  "evaluation_seeds": [9000, 9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9009, 9010, 9011, 9012, 9013, 9014, 9015, 9016, 9017, 9018, 9019, 9020, 9021, 9022, 9023, 9024, 9025, 9026, 9027, 9028, 9029, 9030, 9031, 9032, 9033, 9034, 9035, 9036, 9037, 9038, 9039, 9040, 9041, 9042, 9043, 9044, 9045, 9046, 9047, 9048, 9049],
+  "smoke_seeds": [8000, 8003],
+  "deterministic": true,
+  "device": "cpu"
+}

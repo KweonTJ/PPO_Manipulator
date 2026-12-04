@@ -1,0 +1,9 @@
+{
+  "environment": "openai_gym",
+  "sweep": "data/runs/openai_gym_omx_20261203T192544_252990Z",
+  "residual_ablation": "data/runs/openai_gym_scale_full_20261203T192903_458451Z",
+  "presentation": "ppt/OMX_OpenAI_Gym_실험결과.pptx",
+  "training": 12,
+  "evaluation_episodes": 600,
+  "residual_scale_episodes": 150
+}

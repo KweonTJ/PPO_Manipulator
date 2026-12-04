@@ -1,0 +1,107 @@
+{
+  "source_files_match_training_metadata": true,
+  "source_checks": [
+    {
+      "path": "source/omx_train_ws/configs/omx_turtlebot3_v6.yaml",
+      "expected_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+      "actual_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/assets/mjcf/omx_turtlebot3_v6/scene.xml",
+      "expected_sha256": "3910c3c935bc7849f3166708008cd4f7a14ed235832b4048f42df70d492fb43b",
+      "actual_sha256": "3910c3c935bc7849f3166708008cd4f7a14ed235832b4048f42df70d492fb43b",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/assets/mjcf/omx_turtlebot3_v6/manifest.json",
+      "expected_sha256": "824fac88fe0c88c52bf62d11d1ff3f817827a270cf6b10ffb389846f5333ab82",
+      "actual_sha256": "824fac88fe0c88c52bf62d11d1ff3f817827a270cf6b10ffb389846f5333ab82",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_shelf_env.py",
+      "expected_sha256": "22fe0ce0eb2faf969fe1e05b25babafacb20dbd99f2f8fe3902f3b55d81de9cc",
+      "actual_sha256": "22fe0ce0eb2faf969fe1e05b25babafacb20dbd99f2f8fe3902f3b55d81de9cc",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v1_env.py",
+      "expected_sha256": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+      "actual_sha256": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v2_env.py",
+      "expected_sha256": "72aee5c6420f7950281fbd9aa4da2438dae2897d4a38623c95781397d4d5c9db",
+      "actual_sha256": "72aee5c6420f7950281fbd9aa4da2438dae2897d4a38623c95781397d4d5c9db",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v3_env.py",
+      "expected_sha256": "7c52dd364983acbda1f7ebb45cdd9f3f5c83f3be7b7aa36a21b9bca84286652d",
+      "actual_sha256": "7c52dd364983acbda1f7ebb45cdd9f3f5c83f3be7b7aa36a21b9bca84286652d",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v4_env.py",
+      "expected_sha256": "3074859fbe0787e037afa50db18b699b8e15d8e8ff98b4139b058db8cba9d57a",
+      "actual_sha256": "3074859fbe0787e037afa50db18b699b8e15d8e8ff98b4139b058db8cba9d57a",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v5_env.py",
+      "expected_sha256": "ec77f16f01ca38cdcab3a024ece01c0438861b111e083639897e3081ed82daa0",
+      "actual_sha256": "ec77f16f01ca38cdcab3a024ece01c0438861b111e083639897e3081ed82daa0",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/envs/omx_turtlebot3_v6_env.py",
+      "expected_sha256": "c9b32bff138e788b6caf84a75de3de3a47fbc7f67db8d3d732da648a74b02953",
+      "actual_sha256": "c9b32bff138e788b6caf84a75de3de3a47fbc7f67db8d3d732da648a74b02953",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/train/train_omx_turtlebot3.py",
+      "expected_sha256": "5080c5f5dfade5c712ab93a6dc91dfe2f82dff44d1c3e78df3edbabf78af3d8e",
+      "actual_sha256": "5080c5f5dfade5c712ab93a6dc91dfe2f82dff44d1c3e78df3edbabf78af3d8e",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/scripts/build_omx_turtlebot3_v6_scene.py",
+      "expected_sha256": "d6eb7f9cf5c5b1099030534c8fb4589145c19de9650c8880635076f1b4f17099",
+      "actual_sha256": "d6eb7f9cf5c5b1099030534c8fb4589145c19de9650c8880635076f1b4f17099",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/assets/mjcf/omx_turtlebot3_v6/source/alignment_core.py",
+      "expected_sha256": "e47af84bd61d454b460d977967b1bba20b93b3e4bf187b7185ac22d0f35cf2bb",
+      "actual_sha256": "e47af84bd61d454b460d977967b1bba20b93b3e4bf187b7185ac22d0f35cf2bb",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/assets/mjcf/omx_turtlebot3_v3/source/alignment_core.py",
+      "expected_sha256": "e47af84bd61d454b460d977967b1bba20b93b3e4bf187b7185ac22d0f35cf2bb",
+      "actual_sha256": "e47af84bd61d454b460d977967b1bba20b93b3e4bf187b7185ac22d0f35cf2bb",
+      "match": true
+    },
+    {
+      "path": "source/omx_train_ws/train/train_omx_turtlebot3_v6.py",
+      "expected_sha256": "4a5ec76ef7186f89199d2a4258038eedda17c41ec4b0a88f24651bbbc95df996",
+      "actual_sha256": "4a5ec76ef7186f89199d2a4258038eedda17c41ec4b0a88f24651bbbc95df996",
+      "match": true
+    }
+  ],
+  "repositories": [
+    {
+      "path": "/home/ktj/omx_train_ws",
+      "commit": "9b0dc394884b14e4e24a168f5a1bff435bed6f1d",
+      "status": " M README.md\n M \"docs/08. 2\\353\\213\\250 \\354\\204\\234\\353\\236\\215 \\353\\254\\274\\355\\222\\210 \\354\\235\\270\\354\\266\\234 \\353\\260\\217 \\355\\214\\224\\353\\241\\234\\354\\233\\214 \\353\\264\\207 \\354\\240\\201\\354\\236\\254 \\352\\263\\240\\353\\217\\204\\355\\231\\224 \\352\\263\\204\\355\\232\\215.md\"\n?? assets/mjcf/omx_turtlebot3/\n?? assets/mjcf/omx_turtlebot3_v1/\n?? assets/mjcf/omx_turtlebot3_v2/\n?? assets/mjcf/omx_turtlebot3_v3/\n?? assets/mjcf/omx_turtlebot3_v4/\n?? assets/mjcf/omx_turtlebot3_v5/\n?? assets/mjcf/omx_turtlebot3_v6/\n?? configs/omx_turtlebot3.yaml\n?? configs/omx_turtlebot3_v1.yaml\n?? configs/omx_turtlebot3_v2.yaml\n?? configs/omx_turtlebot3_v3.yaml\n?? configs/omx_turtlebot3_v4.yaml\n?? configs/omx_turtlebot3_v5.yaml\n?? configs/omx_turtlebot3_v6.yaml\n?? \"docs/09. omx_turtlebot3 \\354\\240\\225\\353\\246\\254\\353\\214\\200 \\355\\224\\275\\354\\225\\244\\355\\224\\214\\353\\240\\210\\354\\235\\264\\354\\212\\244 \\354\\213\\240\\352\\267\\234 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/10. omx_turtlebot3_v1 \\354\\203\\201\\355\\214\\220 \\354\\234\\204 \\354\\240\\225\\353\\246\\254\\353\\214\\200 \\354\\226\\221\\354\\270\\265 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/11. omx_turtlebot3_v2 50cm \\352\\264\\200\\354\\270\\241 \\355\\233\\204 \\354\\247\\201\\354\\247\\204 \\354\\240\\221\\352\\267\\274 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/12. omx_turtlebot3_v3 IMU \\355\\217\\211\\355\\226\\211 \\354\\240\\225\\353\\240\\254\\352\\263\\274 \\354\\247\\201\\354\\247\\204 \\354\\240\\221\\352\\267\\274 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/13. omx_turtlebot3_v4 \\353\\254\\274\\354\\262\\264 xyz\\354\\231\\200 \\353\\206\\222\\354\\235\\264 \\353\\263\\200\\355\\231\\224 \\353\\214\\200\\354\\235\\221 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/14. omx_turtlebot3_v5 \\353\\262\\240\\354\\235\\264\\354\\212\\244 \\352\\263\\240\\354\\240\\225\\352\\263\\274 \\354\\234\\204\\354\\270\\265 \\353\\254\\274\\354\\262\\264 2\\352\\260\\234 \\354\\232\\264\\353\\260\\230 \\355\\225\\231\\354\\212\\265.md\"\n?? \"docs/15. omx_turtlebot3_v6 \\355\\214\\224 \\354\\235\\264\\353\\217\\231 \\354\\206\\215\\353\\217\\204 \\355\\226\\245\\354\\203\\201\\352\\263\\274 \\354\\240\\225\\353\\260\\200 \\352\\265\\254\\352\\260\\204 \\354\\234\\240\\354\\247\\200.md\"\n?? docs/images/\n?? envs/omx_turtlebot3_shelf_env.py\n?? envs/omx_turtlebot3_v1_env.py\n?? envs/omx_turtlebot3_v2_env.py\n?? envs/omx_turtlebot3_v3_env.py\n?? envs/omx_turtlebot3_v4_env.py\n?? envs/omx_turtlebot3_v5_env.py\n?? envs/omx_turtlebot3_v6_env.py\n?? ros_export/omx_turtlebot3_v6/\n?? scripts/build_omx_turtlebot3_scene.py\n?? scripts/build_omx_turtlebot3_v1_scene.py\n?? scripts/build_omx_turtlebot3_v2_scene.py\n?? scripts/build_omx_turtlebot3_v3_scene.py\n?? scripts/build_omx_turtlebot3_v4_scene.py\n?? scripts/build_omx_turtlebot3_v5_scene.py\n?? scripts/build_omx_turtlebot3_v6_scene.py\n?? scripts/check_omx_turtlebot3.py\n?? scripts/check_omx_turtlebot3_v2_camera.py\n?? scripts/check_omx_turtlebot3_v5_camera.py\n?? scripts/compare_omx_turtlebot3_speed.py\n?? scripts/export_omx_turtlebot3_v6.py\n?? scripts/view_omx_turtlebot3.py\n?? test/test_omx_turtlebot3_shelf_env.py\n?? test/test_omx_turtlebot3_v1_env.py\n?? test/test_omx_turtlebot3_v2_env.py\n?? test/test_omx_turtlebot3_v3_env.py\n?? test/test_omx_turtlebot3_v4_env.py\n?? test/test_omx_turtlebot3_v5_env.py\n?? test/test_omx_turtlebot3_v6_env.py\n?? train/train_omx_turtlebot3.py\n?? train/train_omx_turtlebot3_v1.py\n?? train/train_omx_turtlebot3_v2.py\n?? train/train_omx_turtlebot3_v3.py\n?? train/train_omx_turtlebot3_v4.py\n?? train/train_omx_turtlebot3_v5.py\n?? train/train_omx_turtlebot3_v6.py\n"
+    },
+    {
+      "path": "/home/ktj/omx_turtle_ws/src",
+      "commit": "6ff81e6bcadb2552a4b2b19b348c7d73447691fa",
+      "status": ""
+    }
+  ]
+}

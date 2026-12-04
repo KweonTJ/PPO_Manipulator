@@ -1,0 +1,26 @@
+{
+  "local_workspace": "/home/ktj/omx_turtle_ws",
+  "source_commit": "6ff81e6bcadb2552a4b2b19b348c7d73447691fa",
+  "frozen_control_packages": [
+    "mp_control",
+    "omx_turtlebot3_control_cpp",
+    "omx_turtlebot3_policy",
+    "omx_turtlebot3_runtime"
+  ],
+  "supplementary_workspace_sources": [
+    "DynamixelSDK",
+    "aruco_eef_tracker",
+    "omx_eef_vision",
+    "omx_leader_approach",
+    "omx_leader_monitor",
+    "omx_rl_control",
+    "omx_rl_control_cpp",
+    "turtlebot3",
+    "turtlebot3_control",
+    "turtlebot3_manipulation",
+    "turtlebot3_msgs"
+  ],
+  "hardware_evidence": "The same operator-labelled real recordings are included as reference in each release.",
+  "tracked_workspace_changes_at_capture": 0,
+  "snapshot_identity": "Local worktree files; SHA256SUMS in the release identifies the archived bytes."
+}

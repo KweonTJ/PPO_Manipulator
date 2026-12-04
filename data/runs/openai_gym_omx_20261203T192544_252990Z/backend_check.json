@@ -1,0 +1,40 @@
+{
+  "id": "OMXShelf-v0",
+  "native_class": "omx_gym_envs.omx_turtlebot3_v6_env",
+  "env_mro": [
+    "omx_gym_envs.omx_turtlebot3_v6_env.OmxTurtlebot3V6Env",
+    "omx_gym_envs.omx_turtlebot3_v5_env.OmxTurtlebot3V5Env",
+    "omx_gym_envs.omx_turtlebot3_shelf_env.OmxTurtlebot3ShelfEnv",
+    "gym.core.Env",
+    "typing.Generic",
+    "builtins.object"
+  ],
+  "gym_version": "0.26.2",
+  "engine_version": "3.10.0",
+  "observation_space": "Box(-inf, inf, (69,), float32)",
+  "action_space": "Box(-1.0, 1.0, (4,), float32)",
+  "box_type": "gym.spaces.box",
+  "reset_values": 2,
+  "step_values": 5,
+  "reference_model_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "episodes": [
+    {
+      "seed": 8000,
+      "steps": 1527,
+      "max_abs_observation": 0.0,
+      "max_abs_reward": 0.0,
+      "max_abs_qpos": 0.0,
+      "seconds": 30.539999999993952,
+      "success": true
+    },
+    {
+      "seed": 8003,
+      "steps": 1422,
+      "max_abs_observation": 0.0,
+      "max_abs_reward": 0.0,
+      "max_abs_qpos": 0.0,
+      "seconds": 28.439999999995116,
+      "success": true
+    }
+  ]
+}

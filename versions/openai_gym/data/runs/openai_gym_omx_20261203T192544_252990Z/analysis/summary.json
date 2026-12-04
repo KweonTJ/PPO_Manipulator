@@ -1,0 +1,823 @@
+{
+  "run_id": "openai_gym_omx_20261203T192544_252990Z",
+  "scale_run_id": "openai_gym_scale_full_20261203T192903_458451Z",
+  "training_seeds": [
+    642,
+    1642,
+    2642
+  ],
+  "layouts": [
+    9000,
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010,
+    9011,
+    9012,
+    9013,
+    9014,
+    9015,
+    9016,
+    9017,
+    9018,
+    9019,
+    9020,
+    9021,
+    9022,
+    9023,
+    9024,
+    9025,
+    9026,
+    9027,
+    9028,
+    9029,
+    9030,
+    9031,
+    9032,
+    9033,
+    9034,
+    9035,
+    9036,
+    9037,
+    9038,
+    9039,
+    9040,
+    9041,
+    9042,
+    9043,
+    9044,
+    9045,
+    9046,
+    9047,
+    9048,
+    9049
+  ],
+  "model_count": 12,
+  "training_steps_per_model": 200704,
+  "total_training_steps": 2408448,
+  "evaluation_episodes": 600,
+  "distinct_layouts": 50,
+  "common_layouts_all_models": [
+    9001,
+    9005,
+    9008,
+    9010,
+    9011,
+    9013,
+    9014,
+    9015,
+    9016,
+    9018,
+    9019,
+    9023,
+    9024,
+    9025,
+    9026,
+    9027,
+    9028,
+    9029,
+    9030,
+    9032,
+    9033,
+    9038,
+    9040,
+    9041,
+    9043,
+    9044,
+    9046,
+    9047,
+    9049
+  ],
+  "initial_policy_weights_sha256": "06cf9c6c87be33e56d7eaa1357907d4780f05328bea9091011669e2f7c6d00d9",
+  "distinct_trained_policies": 12,
+  "paired_initial_conditions_verified": true,
+  "bootstrap": "20,000 percentile resamples of 50 evaluation layouts, all three fitted seeds held together/fixed",
+  "archive_base_first_seed_comparison": {
+    "training_seed": 642,
+    "model_payloads": {
+      "policy.pth": {
+        "archived_sha256": "2005f127931e399062f91bb9e3a09281d8cab044dabb555324b8877509a585bf",
+        "retrained_sha256": "2005f127931e399062f91bb9e3a09281d8cab044dabb555324b8877509a585bf"
+      },
+      "policy.optimizer.pth": {
+        "archived_sha256": "84fe57081f5f961f3947ea07fc25d54be08a19c1b8828e3e9ce89fec88a7e9b3",
+        "retrained_sha256": "84fe57081f5f961f3947ea07fc25d54be08a19c1b8828e3e9ce89fec88a7e9b3"
+      }
+    },
+    "same_success_count": 50,
+    "max_reward_difference": 0.0,
+    "max_time_difference_s": 0.0
+  },
+  "stats": {
+    "base": {
+      "label": "기본 설정",
+      "n": 150,
+      "successes": 127,
+      "success_pct": 84.66666666666667,
+      "successes_by_training_seed": [
+        44,
+        47,
+        36
+      ],
+      "outcomes": {
+        "stale_rgb_target": 21,
+        "success": 127,
+        "phase_timeout": 1,
+        "wrong_object_contact": 1
+      },
+      "failure_by_phase": {
+        "REACH": 22,
+        "RECOGNIZE": 1
+      },
+      "success_by_target": {
+        "2": [
+          64,
+          78
+        ],
+        "1": [
+          63,
+          72
+        ]
+      },
+      "return_all": 186.11878580141993,
+      "return_success": 216.07003383233942,
+      "return_failure": 20.735807543733998,
+      "grasped": 127,
+      "placed": 127,
+      "common_success_seconds": 28.00551724137467,
+      "mean_abs_action": 0.7543820727498004,
+      "action_clip_fraction": 0.47308169494253066,
+      "mean_kl": 0.007306497709573741,
+      "mean_ppo_clip_fraction": 0.05877278645833334,
+      "mean_final_std": 0.7264553109804789,
+      "mean_policy_gradient_loss": -0.00615379200711946,
+      "mean_value_loss": 0.7308827376818335,
+      "mean_final_value_loss": 0.2485288843822976,
+      "mean_final_explained_variance": 0.960554838180542,
+      "training_successes": 408,
+      "training_episodes": 423,
+      "paired": {
+        "delta_success_pp": 0.0,
+        "success_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_return": 0.0,
+        "return_ci95": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "unchanged": 150,
+        "pairwise_both_success_n": 127,
+        "pairwise_both_success_delta_s": 0.0,
+        "pairwise_faster": 0,
+        "pairwise_slower": 0,
+        "pairwise_tied": 127
+      }
+    },
+    "lr_high": {
+      "label": "학습률 2배",
+      "n": 150,
+      "successes": 126,
+      "success_pct": 84.0,
+      "successes_by_training_seed": [
+        36,
+        41,
+        49
+      ],
+      "outcomes": {
+        "success": 126,
+        "phase_timeout": 2,
+        "stale_rgb_target": 21,
+        "wrong_object_contact": 1
+      },
+      "failure_by_phase": {
+        "RECOGNIZE": 2,
+        "REACH": 22
+      },
+      "success_by_target": {
+        "2": [
+          63,
+          78
+        ],
+        "1": [
+          63,
+          72
+        ]
+      },
+      "return_all": 184.44242722702265,
+      "return_success": 216.18329055261324,
+      "return_failure": 17.80289476767189,
+      "grasped": 126,
+      "placed": 126,
+      "common_success_seconds": 27.94735632183447,
+      "mean_abs_action": 0.7660341812588146,
+      "action_clip_fraction": 0.5162293811813226,
+      "mean_kl": 0.00905184937058075,
+      "mean_ppo_clip_fraction": 0.09609541082057822,
+      "mean_final_std": 0.7094114621480306,
+      "mean_policy_gradient_loss": -0.006685732182195105,
+      "mean_value_loss": 0.4927075501697671,
+      "mean_final_value_loss": 0.09896886525675654,
+      "mean_final_explained_variance": 0.995544970035553,
+      "training_successes": 412,
+      "training_episodes": 421,
+      "paired": {
+        "delta_success_pp": -0.6666666666666667,
+        "success_pp_ci95": [
+          -6.666666666666666,
+          4.666666666666668
+        ],
+        "delta_return": -1.676358574397312,
+        "return_ci95": [
+          -13.36946309353154,
+          8.960562524298853
+        ],
+        "gained": 19,
+        "lost": 20,
+        "unchanged": 111,
+        "pairwise_both_success_n": 107,
+        "pairwise_both_success_delta_s": 0.05925233644863967,
+        "pairwise_faster": 73,
+        "pairwise_slower": 30,
+        "pairwise_tied": 4
+      }
+    },
+    "gamma_low": {
+      "label": "할인율 0.98",
+      "n": 150,
+      "successes": 148,
+      "success_pct": 98.66666666666667,
+      "successes_by_training_seed": [
+        50,
+        50,
+        48
+      ],
+      "outcomes": {
+        "success": 148,
+        "stale_rgb_target": 2
+      },
+      "failure_by_phase": {
+        "REACH": 2
+      },
+      "success_by_target": {
+        "2": [
+          76,
+          78
+        ],
+        "1": [
+          72,
+          72
+        ]
+      },
+      "return_all": 214.12054290460807,
+      "return_success": 216.76343583252714,
+      "return_failure": 18.54646623859628,
+      "grasped": 148,
+      "placed": 148,
+      "common_success_seconds": 27.99977011493789,
+      "mean_abs_action": 0.7291531451230362,
+      "action_clip_fraction": 0.4972114841860173,
+      "mean_kl": 0.0070379517577352675,
+      "mean_ppo_clip_fraction": 0.054085950786564634,
+      "mean_final_std": 0.7435666720072428,
+      "mean_policy_gradient_loss": -0.005227999254249607,
+      "mean_value_loss": 0.41644864617720195,
+      "mean_final_value_loss": 0.17569773920501272,
+      "mean_final_explained_variance": 0.9932197531064352,
+      "training_successes": 416,
+      "training_episodes": 419,
+      "paired": {
+        "delta_success_pp": 14.000000000000002,
+        "success_pp_ci95": [
+          9.333333333333334,
+          19.333333333333336
+        ],
+        "delta_return": 28.0017571031881,
+        "return_ci95": [
+          18.726970921928302,
+          38.31935965050165
+        ],
+        "gained": 21,
+        "lost": 0,
+        "unchanged": 129,
+        "pairwise_both_success_n": 127,
+        "pairwise_both_success_delta_s": 0.018267716535391335,
+        "pairwise_faster": 64,
+        "pairwise_slower": 56,
+        "pairwise_tied": 7
+      }
+    },
+    "entropy_high": {
+      "label": "엔트로피 계수 10배",
+      "n": 150,
+      "successes": 122,
+      "success_pct": 81.33333333333333,
+      "successes_by_training_seed": [
+        46,
+        38,
+        38
+      ],
+      "outcomes": {
+        "success": 122,
+        "phase_timeout": 3,
+        "stale_rgb_target": 23,
+        "wrong_object_contact": 2
+      },
+      "failure_by_phase": {
+        "RECOGNIZE": 3,
+        "REACH": 25
+      },
+      "success_by_target": {
+        "2": [
+          61,
+          78
+        ],
+        "1": [
+          61,
+          72
+        ]
+      },
+      "return_all": 178.944507605898,
+      "return_success": 216.00737541501923,
+      "return_failure": 17.456297866155495,
+      "grasped": 122,
+      "placed": 122,
+      "common_success_seconds": 27.977931034478132,
+      "mean_abs_action": 0.7774507960677958,
+      "action_clip_fraction": 0.5532214406262214,
+      "mean_kl": 0.007251424872053138,
+      "mean_ppo_clip_fraction": 0.05554581207482993,
+      "mean_final_std": 0.8167802890141805,
+      "mean_policy_gradient_loss": -0.005943760236020977,
+      "mean_value_loss": 0.7596652540337092,
+      "mean_final_value_loss": 0.17405383574465913,
+      "mean_final_explained_variance": 0.9929015239079794,
+      "training_successes": 409,
+      "training_episodes": 424,
+      "paired": {
+        "delta_success_pp": -3.3333333333333335,
+        "success_pp_ci95": [
+          -10.666666666666668,
+          4.0
+        ],
+        "delta_return": -7.174278195521935,
+        "return_ci95": [
+          -21.561836347059764,
+          7.141035786430714
+        ],
+        "gained": 10,
+        "lost": 15,
+        "unchanged": 125,
+        "pairwise_both_success_n": 112,
+        "pairwise_both_success_delta_s": -0.02267857142855886,
+        "pairwise_faster": 62,
+        "pairwise_slower": 46,
+        "pairwise_tied": 4
+      }
+    }
+  },
+  "models": [
+    {
+      "condition": "base",
+      "training_seed": 642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/base/642/policy.zip",
+      "model_sha256": "1061447f125be1e5ca161fc03a5d854fdd491e4bc921a33bfcb789377a6a91f7",
+      "training_steps": 200704,
+      "training_episodes": 140,
+      "training_successes": 138,
+      "training_success_rate": 0.9857142857142858,
+      "evaluation_episodes": 50,
+      "successes": 44,
+      "success_pct": 88.0,
+      "mean_return": 192.3562610735887,
+      "mean_abs_action": 0.766760257162003,
+      "policy_approx_kl": 0.007367780737838445,
+      "policy_clip_fraction": 0.06253487723214286,
+      "average_policy_gradient_loss": -0.006495082851087113,
+      "average_value_loss": 0.3941058734279809,
+      "final_policy_std": 0.727739691734314,
+      "final_value_loss": 0.09130802042782307,
+      "final_explained_variance": 0.9963881373405457,
+      "outcomes": {
+        "stale_rgb_target": 6,
+        "success": 44
+      },
+      "common_success_seconds": 28.0275862068919
+    },
+    {
+      "condition": "base",
+      "training_seed": 1642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/base/1642/policy.zip",
+      "model_sha256": "5c52e9db16c74fd53a02d84bcaa6f1232f2d6af369c23fc2f172b66d7033c411",
+      "training_steps": 200704,
+      "training_episodes": 139,
+      "training_successes": 138,
+      "training_success_rate": 0.9928057553956835,
+      "evaluation_episodes": 50,
+      "successes": 47,
+      "success_pct": 94.0,
+      "mean_return": 203.95541365779326,
+      "mean_abs_action": 0.7630292688659601,
+      "policy_approx_kl": 0.007649470426917159,
+      "policy_clip_fraction": 0.06214624521683673,
+      "average_policy_gradient_loss": -0.006522255303778886,
+      "average_value_loss": 0.15168555354110289,
+      "final_policy_std": 0.7167071104049683,
+      "final_value_loss": 0.05794142046943307,
+      "final_explained_variance": 0.9931067228317261,
+      "outcomes": {
+        "success": 47,
+        "phase_timeout": 1,
+        "stale_rgb_target": 2
+      },
+      "common_success_seconds": 27.944137931029875
+    },
+    {
+      "condition": "base",
+      "training_seed": 2642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/base/2642/policy.zip",
+      "model_sha256": "aefef39b33439bbc72991fd065a8e19cc3fc1a2af7a018f6b7f61505ae58f720",
+      "training_steps": 200704,
+      "training_episodes": 144,
+      "training_successes": 132,
+      "training_success_rate": 0.9166666666666666,
+      "evaluation_episodes": 50,
+      "successes": 36,
+      "success_pct": 72.0,
+      "mean_return": 162.0446826728778,
+      "mean_abs_action": 0.733356692221438,
+      "policy_approx_kl": 0.006902241963965619,
+      "policy_clip_fraction": 0.0516372369260204,
+      "average_policy_gradient_loss": -0.0054440378664923844,
+      "average_value_loss": 1.6468567860764165,
+      "final_policy_std": 0.7349191308021545,
+      "final_value_loss": 0.5963372122496367,
+      "final_explained_variance": 0.8921696543693542,
+      "outcomes": {
+        "success": 36,
+        "stale_rgb_target": 13,
+        "wrong_object_contact": 1
+      },
+      "common_success_seconds": 28.04482758620223
+    },
+    {
+      "condition": "lr_high",
+      "training_seed": 642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/lr_high/642/policy.zip",
+      "model_sha256": "d621330ca314873b3be479f371e87cb805c0a6f8112c0e73744b42d40499fbfb",
+      "training_steps": 200704,
+      "training_episodes": 141,
+      "training_successes": 134,
+      "training_success_rate": 0.950354609929078,
+      "evaluation_episodes": 50,
+      "successes": 36,
+      "success_pct": 72.0,
+      "mean_return": 159.986495210265,
+      "mean_abs_action": 0.8125437628520578,
+      "policy_approx_kl": 0.009140381391832595,
+      "policy_clip_fraction": 0.09456513073979592,
+      "average_policy_gradient_loss": -0.0064630102568450955,
+      "average_value_loss": 0.9349605181078636,
+      "final_policy_std": 0.7288368940353394,
+      "final_value_loss": 0.09354421263560653,
+      "final_explained_variance": 0.994292140007019,
+      "outcomes": {
+        "success": 36,
+        "phase_timeout": 1,
+        "stale_rgb_target": 12,
+        "wrong_object_contact": 1
+      },
+      "common_success_seconds": 27.903448275857485
+    },
+    {
+      "condition": "lr_high",
+      "training_seed": 1642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/lr_high/1642/policy.zip",
+      "model_sha256": "7591ec883ad7d8dbb34e909deae533c1a86a13c84ec2b1c740c9ae2d1c735a50",
+      "training_steps": 200704,
+      "training_episodes": 140,
+      "training_successes": 138,
+      "training_success_rate": 0.9857142857142858,
+      "evaluation_episodes": 50,
+      "successes": 41,
+      "success_pct": 82.0,
+      "mean_return": 180.06744952607826,
+      "mean_abs_action": 0.7963567542580614,
+      "policy_approx_kl": 0.008702416396936433,
+      "policy_clip_fraction": 0.09489895567602041,
+      "average_policy_gradient_loss": -0.00672647861280652,
+      "average_value_loss": 0.460506661144817,
+      "final_policy_std": 0.7086846232414246,
+      "final_value_loss": 0.10211997870355845,
+      "final_explained_variance": 0.9977306723594666,
+      "outcomes": {
+        "success": 41,
+        "phase_timeout": 1,
+        "stale_rgb_target": 8
+      },
+      "common_success_seconds": 27.985517241374676
+    },
+    {
+      "condition": "lr_high",
+      "training_seed": 2642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/lr_high/2642/policy.zip",
+      "model_sha256": "aee9e25494b358842bcbf8c7e8920e9b72041bab4c7de907af4ca15cc758db41",
+      "training_steps": 200704,
+      "training_episodes": 140,
+      "training_successes": 140,
+      "training_success_rate": 1.0,
+      "evaluation_episodes": 50,
+      "successes": 49,
+      "success_pct": 98.0,
+      "mean_return": 213.27333694472466,
+      "mean_abs_action": 0.6892020266663248,
+      "policy_approx_kl": 0.009312750322973223,
+      "policy_clip_fraction": 0.09882214604591835,
+      "average_policy_gradient_loss": -0.006867707676933698,
+      "average_value_loss": 0.0826554712566205,
+      "final_policy_std": 0.6907128691673279,
+      "final_value_loss": 0.10124240443110466,
+      "final_explained_variance": 0.9946120977401733,
+      "outcomes": {
+        "success": 49,
+        "stale_rgb_target": 1
+      },
+      "common_success_seconds": 27.953103448271243
+    },
+    {
+      "condition": "gamma_low",
+      "training_seed": 642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/gamma_low/642/policy.zip",
+      "model_sha256": "645c757e8ce26f7ec0aeab7748df82b1b583fcbd7afef71d451c90ae19f12a51",
+      "training_steps": 200704,
+      "training_episodes": 140,
+      "training_successes": 138,
+      "training_success_rate": 0.9857142857142858,
+      "evaluation_episodes": 50,
+      "successes": 50,
+      "success_pct": 100.0,
+      "mean_return": 217.0174392311827,
+      "mean_abs_action": 0.7180095605847011,
+      "policy_approx_kl": 0.007017664909138206,
+      "policy_clip_fraction": 0.05229691485969389,
+      "average_policy_gradient_loss": -0.005060114692367983,
+      "average_value_loss": 0.4305651952721635,
+      "final_policy_std": 0.7574702501296997,
+      "final_value_loss": 0.1710616946220398,
+      "final_explained_variance": 0.9917634129524231,
+      "outcomes": {
+        "success": 50
+      },
+      "common_success_seconds": 27.96344827585745
+    },
+    {
+      "condition": "gamma_low",
+      "training_seed": 1642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/gamma_low/1642/policy.zip",
+      "model_sha256": "7d4069a1116fbc4d8d49f42150db15caf5907ad848ebc227523048463ecc2fcf",
+      "training_steps": 200704,
+      "training_episodes": 139,
+      "training_successes": 139,
+      "training_success_rate": 1.0,
+      "evaluation_episodes": 50,
+      "successes": 50,
+      "success_pct": 100.0,
+      "mean_return": 216.28222672665478,
+      "mean_abs_action": 0.747202878598157,
+      "policy_approx_kl": 0.006961198815393065,
+      "policy_clip_fraction": 0.056154336734693874,
+      "average_policy_gradient_loss": -0.005178403557243767,
+      "average_value_loss": 0.38380672536144145,
+      "final_policy_std": 0.7374342679977417,
+      "final_value_loss": 0.15180035093799232,
+      "final_explained_variance": 0.9967982769012451,
+      "outcomes": {
+        "success": 50
+      },
+      "common_success_seconds": 28.063448275857397
+    },
+    {
+      "condition": "gamma_low",
+      "training_seed": 2642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/gamma_low/2642/policy.zip",
+      "model_sha256": "b72ce12697e10958e12c2e0ceea20a026fe5c88a7a6c7378c127533835878300",
+      "training_steps": 200704,
+      "training_episodes": 140,
+      "training_successes": 139,
+      "training_success_rate": 0.9928571428571429,
+      "evaluation_episodes": 50,
+      "successes": 48,
+      "success_pct": 96.0,
+      "mean_return": 209.06196275598666,
+      "mean_abs_action": 0.722246996186251,
+      "policy_approx_kl": 0.0071349915486745305,
+      "policy_clip_fraction": 0.05380660076530613,
+      "average_policy_gradient_loss": -0.005445479513137072,
+      "average_value_loss": 0.4349740178980009,
+      "final_policy_std": 0.7357954978942871,
+      "final_value_loss": 0.20423117205500602,
+      "final_explained_variance": 0.9910975694656372,
+      "outcomes": {
+        "success": 48,
+        "stale_rgb_target": 2
+      },
+      "common_success_seconds": 27.97241379309882
+    },
+    {
+      "condition": "entropy_high",
+      "training_seed": 642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/entropy_high/642/policy.zip",
+      "model_sha256": "06366e92ac2918a18134f21069d27d3612d334411d1bf759d94556098bf4935b",
+      "training_steps": 200704,
+      "training_episodes": 141,
+      "training_successes": 140,
+      "training_success_rate": 0.9929078014184397,
+      "evaluation_episodes": 50,
+      "successes": 46,
+      "success_pct": 92.0,
+      "mean_return": 200.17125433509642,
+      "mean_abs_action": 0.750120967438569,
+      "policy_approx_kl": 0.007612341788505038,
+      "policy_clip_fraction": 0.06015525350765306,
+      "average_policy_gradient_loss": -0.006292032818601001,
+      "average_value_loss": 0.29357943738886744,
+      "final_policy_std": 0.8207824230194092,
+      "final_value_loss": 0.08750951401889324,
+      "final_explained_variance": 0.9963675141334534,
+      "outcomes": {
+        "success": 46,
+        "phase_timeout": 1,
+        "stale_rgb_target": 3
+      },
+      "common_success_seconds": 27.95310344827125
+    },
+    {
+      "condition": "entropy_high",
+      "training_seed": 1642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/entropy_high/1642/policy.zip",
+      "model_sha256": "63732315f609245d214e01cdb183a0fa0d820906366fa41e1e4f189e52acf589",
+      "training_steps": 200704,
+      "training_episodes": 141,
+      "training_successes": 133,
+      "training_success_rate": 0.9432624113475178,
+      "evaluation_episodes": 50,
+      "successes": 38,
+      "success_pct": 76.0,
+      "mean_return": 168.33339560296162,
+      "mean_abs_action": 0.7894550128890586,
+      "policy_approx_kl": 0.006815478336988527,
+      "policy_clip_fraction": 0.051568478954081634,
+      "average_policy_gradient_loss": -0.005588637379548104,
+      "average_value_loss": 1.0949926372023528,
+      "final_policy_std": 0.8179468512535095,
+      "final_value_loss": 0.3066428184509277,
+      "final_explained_variance": 0.9857971668243408,
+      "outcomes": {
+        "success": 38,
+        "phase_timeout": 1,
+        "stale_rgb_target": 10,
+        "wrong_object_contact": 1
+      },
+      "common_success_seconds": 27.982068965512614
+    },
+    {
+      "condition": "entropy_high",
+      "training_seed": 2642,
+      "model": "data/runs/openai_gym_omx_20261203T192544_252990Z/entropy_high/2642/policy.zip",
+      "model_sha256": "6888fe48b469b53b6a5d89ca01d4bfdc9090b568ca35a1f1af91a05a7df648bf",
+      "training_steps": 200704,
+      "training_episodes": 142,
+      "training_successes": 136,
+      "training_success_rate": 0.9577464788732394,
+      "evaluation_episodes": 50,
+      "successes": 38,
+      "success_pct": 76.0,
+      "mean_return": 168.32887287963592,
+      "mean_abs_action": 0.7927764078757598,
+      "policy_approx_kl": 0.007326454490665852,
+      "policy_clip_fraction": 0.05491370376275509,
+      "average_policy_gradient_loss": -0.005950610509913829,
+      "average_value_loss": 0.8904236875099074,
+      "final_policy_std": 0.8116115927696228,
+      "final_value_loss": 0.12800917476415635,
+      "final_explained_variance": 0.9965398907661438,
+      "outcomes": {
+        "success": 38,
+        "phase_timeout": 1,
+        "stale_rgb_target": 10,
+        "wrong_object_contact": 1
+      },
+      "common_success_seconds": 27.998620689650537
+    }
+  ],
+  "archived_scale_study": {
+    "run_id": "openai_gym_scale_full_20261203T192903_458451Z",
+    "kind": "full",
+    "conditions": [
+      {
+        "residual_scale": 0.0,
+        "episodes": 50,
+        "successes": 49,
+        "success_rate": 0.98,
+        "mean_total_reward": 222.81987810737078,
+        "outcomes": {
+          "success": 49,
+          "phase_timeout": 1
+        },
+        "common_success_mean_time_s": 27.954418604646555,
+        "common_success_mean_delta_s": 0.0
+      },
+      {
+        "residual_scale": 0.06,
+        "episodes": 50,
+        "successes": 49,
+        "success_rate": 0.98,
+        "mean_total_reward": 212.1880625489171,
+        "outcomes": {
+          "success": 49,
+          "phase_timeout": 1
+        },
+        "common_success_mean_time_s": 28.015813953483725,
+        "common_success_mean_delta_s": 0.061395348837175276
+      },
+      {
+        "residual_scale": 0.12,
+        "episodes": 50,
+        "successes": 44,
+        "success_rate": 0.88,
+        "mean_total_reward": 192.3562610735887,
+        "outcomes": {
+          "stale_rgb_target": 6,
+          "success": 44
+        },
+        "common_success_mean_time_s": 28.099534883716238,
+        "common_success_mean_delta_s": 0.14511627906968702
+      }
+    ],
+    "common_success_n": 43,
+    "common_success_seeds": [
+      9001,
+      9004,
+      9005,
+      9008,
+      9010,
+      9011,
+      9012,
+      9013,
+      9014,
+      9015,
+      9016,
+      9017,
+      9018,
+      9019,
+      9020,
+      9022,
+      9023,
+      9024,
+      9025,
+      9026,
+      9027,
+      9028,
+      9029,
+      9030,
+      9031,
+      9032,
+      9033,
+      9034,
+      9035,
+      9036,
+      9037,
+      9038,
+      9039,
+      9040,
+      9041,
+      9042,
+      9043,
+      9044,
+      9045,
+      9046,
+      9047,
+      9048,
+      9049
+    ]
+  },
+  "frozen_parent_reference": {
+    "episodes": 50,
+    "successes": 47,
+    "outcomes": {
+      "success": 47,
+      "stale_rgb_target": 3
+    },
+    "mean_return": 205.40328004939485,
+    "v6_training_steps": 0
+  }
+}

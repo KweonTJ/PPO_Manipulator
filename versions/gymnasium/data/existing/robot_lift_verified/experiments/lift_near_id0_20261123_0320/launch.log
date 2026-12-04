@@ -1,0 +1,143 @@
+[INFO] [launch]: All log files can be found below /home/a/omx_v6_cpp_ws_20261122/experiments/lift_near_id0_20261123_0320/launch_ros/2026-11-23-03-19-57-722780-ubuntu-8483
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: mp_control + C++ ONNX trial; execute=True; requires existing hardware at Stay; no serial device opened by this launch
+[INFO] [onnx_probe_cpp-1]: process started with pid [8484]
+[onnx_probe_cpp-1] {"backend":"cpp_opencv_dnn_onnx_cpu","samples":973,"max_abs_error":3.57969e-07,"mean_inference_us":14.8612,"motor_writes":0}
+[INFO] [onnx_probe_cpp-1]: process has finished cleanly [pid 8484]
+[INFO] [v4l2_camera_node-2]: process started with pid [8486]
+[INFO] [mp_control_node-3]: process started with pid [8488]
+[INFO] [ros_policy_relay_cpp-4]: process started with pid [8490]
+[INFO] [python-5]: process started with pid [8492]
+[INFO] [python-6]: process started with pid [8494]
+[ros_policy_relay_cpp-4] [INFO] [1795371598.323847215] [omx_v6_ros_policy_relay]: Original v6 ONNX: 973 parity vectors passed. execute=1; mp_control reference + bounded C++ residual; no serial ownership
+[mp_control_node-3] [INFO] [1795371598.396230393] [mp_control_node]: mp_control started: bbox=/target/tracked_bbox depth=/camera/depth/image_raw camera_info=/eef_camera/camera_info eef_bbox=/target/eef_tracked_bbox eef_camera_info=/eef_camera/camera_info twist=/servo_node/delta_twist_cmds joint_trajectory=/arm_controller/joint_trajectory_raw handoff_joint_trajectory=/omx_v6/nominal_joint_trajectory target_frame=base_link eef_frame=end_effector_link auto_start_on_bbox=false eef_refinement=true
+[v4l2_camera_node-2] [INFO] [1795371598.466949745] [v4l2_camera]: Driver: uvcvideo
+[v4l2_camera_node-2] [INFO] [1795371598.467144663] [v4l2_camera]: Version: 331668
+[v4l2_camera_node-2] [INFO] [1795371598.467159479] [v4l2_camera]: Device: USB Composite Device:     HCAM0
+[v4l2_camera_node-2] [INFO] [1795371598.467165336] [v4l2_camera]: Location: usb-3610000.usb-2.4
+[v4l2_camera_node-2] [INFO] [1795371598.467170008] [v4l2_camera]: Capabilities:
+[v4l2_camera_node-2] [INFO] [1795371598.467174744] [v4l2_camera]:   Read/write: NO
+[v4l2_camera_node-2] [INFO] [1795371598.467180024] [v4l2_camera]:   Streaming: YES
+[v4l2_camera_node-2] [INFO] [1795371598.467193432] [v4l2_camera]: Current pixel format: YUYV @ 320x240
+[v4l2_camera_node-2] [INFO] [1795371598.467282651] [v4l2_camera]: Available pixel formats: 
+[v4l2_camera_node-2] [INFO] [1795371598.467291195] [v4l2_camera]:   MJPG - Motion-JPEG
+[v4l2_camera_node-2] [INFO] [1795371598.467295739] [v4l2_camera]:   YUYV - YUYV 4:2:2
+[v4l2_camera_node-2] [INFO] [1795371598.467300316] [v4l2_camera]: Available controls: 
+[v4l2_camera_node-2] [INFO] [1795371598.467312412] [v4l2_camera]:   Brightness (1) = 0
+[v4l2_camera_node-2] [INFO] [1795371598.467319452] [v4l2_camera]:   Contrast (1) = 256
+[v4l2_camera_node-2] [INFO] [1795371598.467325596] [v4l2_camera]:   Saturation (1) = 256
+[v4l2_camera_node-2] [INFO] [1795371598.467331516] [v4l2_camera]:   Gamma (1) = 20
+[v4l2_camera_node-2] [INFO] [1795371598.467337437] [v4l2_camera]:   Gain (1) = 4
+[v4l2_camera_node-2] [INFO] [1795371598.467343293] [v4l2_camera]:   Power Line Frequency (3) = 0
+[v4l2_camera_node-2] [INFO] [1795371598.468230423] [v4l2_camera]:   White Balance Temperature (1) = 4500
+[v4l2_camera_node-2] [INFO] [1795371598.468269656] [v4l2_camera]:   Sharpness (1) = 128
+[v4l2_camera_node-2] [INFO] [1795371598.468280249] [v4l2_camera]:   Backlight Compensation (1) = 0
+[v4l2_camera_node-2] [ERROR] [1795371598.468296025] [v4l2_camera]: Failed getting value for control 10092545: Permission denied (13); returning 0!
+[v4l2_camera_node-2] [INFO] [1795371598.468399228] [v4l2_camera]:   Camera Controls (6) = 0
+[v4l2_camera_node-2] [INFO] [1795371598.468413757] [v4l2_camera]:   Auto Exposure (3) = 3
+[v4l2_camera_node-2] [INFO] [1795371598.469310871] [v4l2_camera]:   Exposure Time, Absolute (1) = 80 [inactive]
+[v4l2_camera_node-2] [WARN] [1795371598.473799453] [eef_camera.v4l2_camera]: Control type not currently supported: 6, for control: Camera Controls
+[v4l2_camera_node-2] [INFO] [1795371598.474466961] [eef_camera.v4l2_camera]: camera calibration URL: file:///home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/eef_usb_camera.yaml
+[v4l2_camera_node-2] [WARN] [1795371598.475203719] [eef_camera.v4l2_camera]: [usb_composite_device:_____hcam0] does not match eef_usb_camera in file /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/eef_usb_camera.yaml
+[v4l2_camera_node-2] [INFO] [1795371598.492065084] [v4l2_camera]: Starting camera
+[v4l2_camera_node-2] [WARN] [1795371598.559793628] [eef_camera.v4l2_camera]: Image encoding not the same as requested output, performing possibly slow conversion: yuv422_yuy2 => rgb8
+[python-6] [INFO] [1795371599.028341458] [omx_v6_trial_gate]: {"event": "WAITING_FOR_STAY", "monotonic": 2306.149893273, "execute": true, "selected_id": 0, "retract_mode": "lift"}
+[mp_control_node-3] [INFO] [1795371602.976532416] [mp_control_node]: gripper open target: fully open, position=0.0190 m
+[python-6] [INFO] [1795371602.980282863] [omx_v6_trial_gate]: {"event": "MISSION_START_SENT", "monotonic": 2310.12575827, "selected_id": 0, "resume_held": false, "retract_mode": "lift"}
+[ros_policy_relay_cpp-4] [INFO] [1795371603.047709446] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 1 action=[-0.287812,0.969454,-0.036110,1.000000] nominal=[0.069670,0.044485,-0.006136,-1.627554] command=[0.069255,0.045881,-0.006188,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.097174501] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 2 action=[-0.218556,1.000000,0.081134,1.000000] nominal=[0.069670,0.044485,-0.007670,-1.627554] command=[0.069355,0.045925,-0.007553,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.147078130] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 3 action=[-0.190160,1.000000,0.146210,1.000000] nominal=[0.069670,0.046019,-0.007670,-1.627554] command=[0.069396,0.047459,-0.007459,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.197052993] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 4 action=[-0.180329,1.000000,0.178819,1.000000] nominal=[0.069670,0.046019,-0.007670,-1.627554] command=[0.069410,0.047459,-0.007412,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.247024368] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 5 action=[-0.177992,1.000000,0.193864,1.000000] nominal=[0.069670,0.046019,-0.007670,-1.627554] command=[0.069413,0.047459,-0.007391,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.296987295] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 6 action=[-0.178331,1.000000,0.200002,1.000000] nominal=[0.069670,0.046019,-0.007670,-1.627554] command=[0.069413,0.047459,-0.007382,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.347008080] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 7 action=[-0.179109,1.000000,0.202182,1.000000] nominal=[0.068294,0.044485,-0.007670,-1.627554] command=[0.068036,0.045925,-0.007379,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.396976863] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 8 action=[-0.200941,1.000000,0.193040,1.000000] nominal=[0.068294,0.044485,-0.007670,-1.627554] command=[0.068005,0.045925,-0.007392,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.446988591] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 9 action=[-0.234241,1.000000,0.174433,1.000000] nominal=[0.068310,0.044485,-0.007670,-1.627554] command=[0.067973,0.045925,-0.007419,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.496984990] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 10 action=[-0.248484,1.000000,0.156943,1.000000] nominal=[0.065242,0.044485,-0.009204,-1.627554] command=[0.064885,0.045925,-0.008978,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.547495037] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 11 action=[-0.355212,1.000000,-0.047583,1.000000] nominal=[0.059107,0.044485,-0.007670,-1.627554] command=[0.058595,0.045925,-0.007738,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.598362215] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 12 action=[-0.382014,1.000000,-0.153661,1.000000] nominal=[0.054505,0.044485,-0.007670,-1.627554] command=[0.053955,0.045925,-0.007891,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.649017130] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 13 action=[-0.385185,1.000000,-0.199299,1.000000] nominal=[0.054505,0.044485,-0.007670,-1.627554] command=[0.053950,0.045925,-0.007957,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.698315557] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 14 action=[-0.383082,1.000000,-0.216344,1.000000] nominal=[0.051437,0.044485,-0.007670,-1.627554] command=[0.050885,0.045925,-0.007981,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.748509211] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 15 action=[-0.381134,1.000000,-0.221482,1.000000] nominal=[0.048369,0.044485,-0.007670,-1.627554] command=[0.047820,0.045925,-0.007989,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371603.798262532] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 16 action=[-0.381034,1.000000,-0.222620,1.000000] nominal=[0.046835,0.046019,-0.007670,-1.627554] command=[0.046286,0.047459,-0.007990,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.848343158] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 17 action=[-0.753382,1.000000,-0.317699,1.000000] nominal=[0.046835,0.046019,-0.007670,-1.627554] command=[0.045750,0.047459,-0.008127,-1.626114] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371603.898327237] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 18 action=[-0.901826,1.000000,-0.452171,1.000000] nominal=[0.045301,0.046019,-0.007670,-1.627554] command=[0.044002,0.047459,-0.008321,-1.626114] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371604.547470938] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 19 action=[-0.511413,1.000000,-0.440624,1.000000] nominal=[0.046019,0.155202,-0.257670,-1.697532] command=[0.045283,0.156642,-0.258304,-1.696092] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371604.998565673] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 20 action=[-0.447354,1.000000,-0.522514,1.000000] nominal=[0.044485,0.173772,-0.303689,-1.670083] command=[0.043841,0.175212,-0.304442,-1.668643] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371605.447392532] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 21 action=[-0.780719,1.000000,-0.655690,1.000000] nominal=[0.044485,0.239370,-0.446350,-1.593020] command=[0.043361,0.240810,-0.447294,-1.591580] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371605.848532437] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 22 action=[-0.868119,1.000000,-0.878086,0.951344] nominal=[0.044485,0.277695,-0.533786,-1.543908] command=[0.043235,0.279135,-0.535051,-1.542539] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371606.248818236] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 23 action=[-0.853102,1.000000,-1.000000,0.881824] nominal=[0.044485,0.329553,-0.647301,-1.482252] command=[0.043257,0.330993,-0.648741,-1.480982] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371606.698433055] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 24 action=[-0.791441,1.000000,-1.000000,0.804597] nominal=[0.044485,0.382811,-0.762350,-1.420461] command=[0.043346,0.384251,-0.763790,-1.419303] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371607.148473135] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 25 action=[-0.727079,1.000000,-1.000000,0.718240] nominal=[0.046019,0.437365,-0.877398,-1.359966] command=[0.044972,0.438805,-0.878838,-1.358932] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371607.548974172] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 26 action=[-0.665521,1.000000,-1.000000,0.645195] nominal=[0.046019,0.477041,-0.981709,-1.310672] command=[0.045061,0.478481,-0.983149,-1.309742] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371607.998258806] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 27 action=[-0.597254,1.000000,-1.000000,0.553104] nominal=[0.044485,0.535522,-1.082952,-1.252571] command=[0.043625,0.536962,-1.084392,-1.251774] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371608.398704738] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 28 action=[-0.545397,1.000000,-1.000000,0.485366] nominal=[0.046019,0.584185,-1.191864,-1.192320] command=[0.045234,0.585625,-1.193304,-1.191622] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371608.798787939] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 29 action=[-0.482343,1.000000,-1.000000,0.403836] nominal=[0.044485,0.631889,-1.286971,-1.144918] command=[0.043791,0.633329,-1.288411,-1.144337] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371609.249048537] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 30 action=[-0.416290,1.000000,-1.000000,0.317398] nominal=[0.044485,0.688665,-1.405088,-1.083578] command=[0.043886,0.690105,-1.406528,-1.083121] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371609.698573209] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 31 action=[-0.347515,1.000000,-1.000000,0.236280] nominal=[0.046019,0.735742,-1.497126,-1.038616] command=[0.045519,0.737182,-1.498566,-1.038275] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371610.148622761] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 32 action=[-0.284091,1.000000,-1.000000,0.165130] nominal=[0.044485,0.794652,-1.618311,-0.976341] command=[0.044076,0.796092,-1.619751,-0.976103] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371610.548410818] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 33 action=[-0.230590,1.000000,-1.000000,0.106502] nominal=[0.044485,0.837140,-1.707282,-0.929858] command=[0.044153,0.838580,-1.708722,-0.929705] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371610.999117893] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 34 action=[-0.175994,1.000000,-1.000000,0.039993] nominal=[0.044485,0.894157,-1.831534,-0.862623] command=[0.044232,0.895597,-1.832974,-0.862566] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371611.399392876] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 35 action=[-0.125392,1.000000,-1.000000,-0.009195] nominal=[0.044485,0.929784,-1.905165,-0.824619] command=[0.044305,0.931224,-1.906605,-0.824632] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371611.848922504] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 36 action=[-0.076898,1.000000,-1.000000,-0.069459] nominal=[0.046019,0.985374,-2.029418,-0.755956] command=[0.045909,0.986814,-2.030858,-0.756057] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371612.298866953] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 37 action=[-0.032195,1.000000,-1.000000,-0.124524] nominal=[0.044485,1.028484,-2.136796,-0.691687] command=[0.044439,1.029924,-2.138236,-0.691867] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371612.698797438] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 38 action=[0.001919,1.000000,-1.000000,-0.164425] nominal=[0.044485,1.063094,-2.221165,-0.641929] command=[0.044488,1.064534,-2.222605,-0.642166] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371613.098943547] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 39 action=[0.032905,1.000000,-1.000000,-0.207025] nominal=[0.044485,1.103318,-2.330078,-0.575573] command=[0.044533,1.104758,-2.331518,-0.575871] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371613.548947678] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 40 action=[0.068844,1.000000,-1.000000,-0.254242] nominal=[0.046019,1.141778,-2.435923,-0.506544] command=[0.046119,1.143218,-2.437363,-0.506910] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371613.998530034] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 41 action=[0.099205,1.000000,-1.000000,-0.295491] nominal=[0.046019,1.171922,-2.529495,-0.448253] command=[0.046162,1.173362,-2.530935,-0.448678] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371614.449338800] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 42 action=[0.124387,1.000000,-1.000000,-0.330189] nominal=[0.044485,1.200000,-2.650000,-0.374621] command=[0.044665,1.201440,-2.651440,-0.375097] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371614.848791510] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 43 action=[0.148371,1.000000,-1.000000,-0.355575] nominal=[0.044485,1.200000,-2.650000,-0.350000] command=[0.044699,1.201440,-2.651440,-0.350512] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371615.298708885] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 44 action=[0.163691,1.000000,-1.000000,-0.375518] nominal=[0.044485,1.200000,-2.650000,-0.350000] command=[0.044721,1.201440,-2.651440,-0.350541] executed=1
+[mp_control_node-3] [INFO] [1795371615.548058679] [mp_control_node]: gripper grasp target: object_width=0.050 m (fallback), gap=0.049 m, position=0.0024 m
+[mp_control_node-3] [WARN] [1795371615.750437138] [mp_control_node]: MoveIt Servo stop service unavailable: /servo_node/stop_servo
+[ros_policy_relay_cpp-4] [INFO] [1795371617.798931905] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 45 action=[0.532709,0.000000,0.000000,0.000000] nominal=[0.044485,0.675651,-2.615437,0.194116] command=[0.045253,0.675651,-2.615437,0.194116] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371620.048802603] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 46 action=[0.560052,0.000000,0.000000,0.000000] nominal=[0.044485,0.675651,-2.615437,0.194116] command=[0.045292,0.675651,-2.615437,0.194116] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371620.349013588] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 47 action=[0.451832,0.000000,0.000000,0.000000] nominal=[0.044485,0.675651,-2.615437,0.194116] command=[0.045136,0.675651,-2.615437,0.194116] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371620.650470534] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 48 action=[0.401474,0.000000,0.000000,0.000000] nominal=[0.044485,0.675651,-2.615437,0.194116] command=[0.045064,0.675651,-2.615437,0.194116] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371621.149846719] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 49 action=[0.013272,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.524758,0.754719,-2.603165,0.188680] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371621.399497930] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 50 action=[-0.621606,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525672,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371621.699939931] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 51 action=[-0.847340,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525997,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371621.998820119] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 52 action=[-0.623653,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525675,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371622.299078562] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 53 action=[-0.845479,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525994,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371622.548881842] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 54 action=[-0.924663,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526108,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371622.799027246] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 55 action=[-0.950822,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526146,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371623.099112690] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 56 action=[-0.956431,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526154,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371623.399396190] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 57 action=[-0.968976,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526172,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371623.699320381] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 58 action=[-0.971897,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526176,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371623.998927154] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 59 action=[-0.973470,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526179,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371624.249673762] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 60 action=[-0.969238,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526173,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371624.549077647] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 61 action=[-0.986778,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526198,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371624.799287309] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 62 action=[-0.984523,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526195,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371625.099201964] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 63 action=[-0.985558,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526196,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371625.399559866] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 64 action=[-0.989839,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.526202,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371625.698987721] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 65 action=[-0.735424,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525836,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371625.949255689] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 66 action=[-0.656241,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525722,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371626.248900158] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 67 action=[-0.627673,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525681,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371626.499253825] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 68 action=[-0.624231,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525676,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371626.749816395] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 69 action=[-0.627284,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525680,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371627.049467617] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 70 action=[-0.629983,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525684,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371627.349177177] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 71 action=[-0.632300,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525687,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371627.599213273] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 72 action=[-0.640846,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525700,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371627.899051183] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 73 action=[-0.643799,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525704,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371628.149255915] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 74 action=[-0.652451,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525716,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371628.449453837] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 75 action=[-0.656346,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525722,0.754719,-2.603165,0.188680] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371628.749138109] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 76 action=[-0.666118,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525736,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371629.049108151] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 77 action=[-0.676115,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525751,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371629.299761155] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 78 action=[-0.685994,0.000000,0.000000,0.000000] nominal=[-1.524777,0.754719,-2.603165,0.188680] command=[-1.525765,0.754719,-2.603165,0.188680] executed=0
+[ros_policy_relay_cpp-4] [INFO] [1795371629.448910069] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 79 action=[-0.696723,0.000000,0.000000,0.000000] nominal=[-1.524777,1.225651,-2.615437,-0.355884] command=[-1.525780,1.225651,-2.615437,-0.355884] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371631.849840170] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 80 action=[-0.472795,0.000000,0.000000,0.000000] nominal=[-1.524777,1.225651,-2.615437,-0.355884] command=[-1.525458,1.225651,-2.615437,-0.355884] executed=1
+[mp_control_node-3] [INFO] [1795371633.047978778] [mp_control_node]: gripper open target: fully open, position=0.0190 m
+[ros_policy_relay_cpp-4] [INFO] [1795371634.049336095] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 81 action=[-0.323038,0.724630,-0.737228,-1.000000] nominal=[0.104311,0.027612,-0.001534,-1.638291] command=[0.103846,0.028655,-0.002596,-1.639731] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371641.449881832] [omx_v6_ros_policy_relay]: POLICY_REFERENCE 82 action=[-0.548319,1.000000,-0.894193,-0.390265] nominal=[0.104311,0.027612,-0.001534,-1.638291] command=[0.103521,0.029052,-0.002822,-1.638853] executed=1
+[ros_policy_relay_cpp-4] [INFO] [1795371641.649150818] [omx_v6_ros_policy_relay]: MISSION_COMPLETED; arm remains at Stay
+[python-6] [INFO] [1795371641.656054144] [omx_v6_trial_gate]: {"event": "CONTROLLER_SEQUENCE_COMPLETE", "monotonic": 2348.799031317, "status": "cargo_loaded: placed on follower side by joint1 turn; arm reached stay pose; max_joint_err=0.047553; base hold kept", "physical_success_not_inferred": true}
+[INFO] [ros_policy_relay_cpp-4]: process has finished cleanly [pid 8490]
+[INFO] [python-6]: process has finished cleanly [pid 8494]
+[INFO] [python-5]: sending signal 'SIGINT' to process[python-5]
+[INFO] [mp_control_node-3]: sending signal 'SIGINT' to process[mp_control_node-3]
+[INFO] [v4l2_camera_node-2]: sending signal 'SIGINT' to process[v4l2_camera_node-2]
+[mp_control_node-3] [INFO] [1795371642.022013023] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[v4l2_camera_node-2] [INFO] [1795371642.023420396] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [python-5]: process has died [pid 8492, exit code -2, cmd '/home/a/omx_v6_cpp_ws_20261122/.venv_omx_cpp/bin/python -m omx_turtlebot3_runtime.ros_policy_observer --config /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/config/runtime.yaml --training /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_policy/share/omx_turtlebot3_policy/models/omx_turtlebot3_v6/training_config.yaml --scene /home/a/omx_v6_cpp_ws_20261122/install/omx_turtlebot3_runtime/share/omx_turtlebot3_runtime/assets/scene.xml --log-dir /home/a/omx_v6_cpp_ws_20261122/experiments/lift_near_id0_20261123_0320/mission/observer --selected-id 0'].
+[INFO] [mp_control_node-3]: process has finished cleanly [pid 8488]
+[INFO] [v4l2_camera_node-2]: process has finished cleanly [pid 8486]

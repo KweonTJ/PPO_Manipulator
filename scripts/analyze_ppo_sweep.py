@@ -60,7 +60,8 @@ def save_csv(path, rows):
 
 
 def mean(values):
-    return float(np.mean(values)) if len(values) else None
+    measured = [value for value in values if value is not None]
+    return float(np.mean(measured)) if measured else None
 
 
 def digest(path):
@@ -176,7 +177,15 @@ def build(run, scale_run):
                 for r in read_csv(p, monitor=True)
             ]
             n_success = sum(r["is_success"] in ("True", "1", "1.0") for r in monitor)
-            final = train["last_update_metrics"]
+            final = train.get("last_update_metrics")
+            if final is None:
+                # SB3 saves the policy after the final update, but dumps its logger before it.
+                # For runs without a final logger snapshot, only recover directly stored metrics.
+                import torch
+                with ZipFile(directory / "policy.zip") as archive, archive.open("policy.pth") as stream:
+                    final_std = float(torch.load(stream, map_location="cpu", weights_only=True)["log_std"].exp().mean())
+                final = {"train/n_updates": train["optimizer_updates_at_end"], "train/std": final_std}
+            update_keys = [k for k in progress[-1] if k.startswith("train/")]
             updates = float(final["train/n_updates"]) - train["optimizer_updates_at_start"]
             assert updates == len(steps) * train["effective_ppo"]["n_epochs"]
             # SB3 dumps its CSV immediately before training on the current rollout.
@@ -189,14 +198,16 @@ def build(run, scale_run):
                     "time/total_timesteps": int(row["time/total_timesteps"]),
                 }
                 item.update((k, v) for k, v in row.items() if k.startswith("rollout/"))
-                item.update((k, float(update[k])) for k in final)
+                item.update((k, float(update[k]) if update.get(k) is not None else None) for k in update_keys)
                 aligned.append(item)
             training_logs[cond].append(aligned)
             training_rows.extend(aligned)
 
             def update_avg(field):
-                vals = [float(r[field]) for r in progress if r.get(field)] + [float(final[field])]
-                assert len(vals) == len(steps)
+                vals = [float(r[field]) for r in progress if r.get(field)]
+                if field in final:
+                    vals.append(float(final[field]))
+                assert len(vals) == len(steps) - (field not in final)
                 return mean(vals)
 
             totals = Counter(r["failure_reason"] or "success" for r in runs)
@@ -220,8 +231,8 @@ def build(run, scale_run):
                     average_policy_gradient_loss=update_avg("train/policy_gradient_loss"),
                     average_value_loss=update_avg("train/value_loss"),
                     final_policy_std=float(final["train/std"]),
-                    final_value_loss=float(final["train/value_loss"]),
-                    final_explained_variance=float(final["train/explained_variance"]),
+                    final_value_loss=final.get("train/value_loss"),
+                    final_explained_variance=final.get("train/explained_variance"),
                     outcomes=dict(totals),
                 )
             )
@@ -407,6 +418,8 @@ def figures(info, group, training_logs):
     def frame(title, subtitle, size=(12.4, 6.1)):
         f = plt.figure(figsize=size, layout=None)
         f.text(0.075, 0.945, title, fontsize=21, weight="bold", color=INK, va="top")
+        if info["run_id"].startswith("openai_gym_omx_"):
+            f.text(0.965, 0.98, "OpenAI Gym 0.26.2", fontsize=9, color=MUTED, va="top", ha="right")
         f.text(0.075, 0.867, subtitle, fontsize=11, color=MUTED, va="top")
         return f
 

@@ -1,0 +1,5 @@
+[INFO] [1795371102.810583740] [mp_control_node]: mp_control started: bbox=/target/tracked_bbox depth=/camera/depth/image_raw camera_info=/eef_camera/camera_info eef_bbox=/target/eef_tracked_bbox eef_camera_info=/eef_camera/camera_info twist=/servo_node/delta_twist_cmds joint_trajectory=/arm_controller/joint_trajectory_raw handoff_joint_trajectory=/omx_v6/nominal_joint_trajectory target_frame=base_link eef_frame=end_effector_link auto_start_on_bbox=false eef_refinement=true
+[INFO] [1795371106.458277658] [mp_control_node]: gripper open target: fully open, position=0.0190 m
+[INFO] [1795371119.113821936] [mp_control_node]: gripper grasp target: object_width=0.050 m (fallback), gap=0.049 m, position=0.0024 m
+[WARN] [1795371119.317197121] [mp_control_node]: MoveIt Servo stop service unavailable: /servo_node/stop_servo
+[INFO] [1795371418.046192620] [rclcpp]: signal_handler(SIGINT/SIGTERM)

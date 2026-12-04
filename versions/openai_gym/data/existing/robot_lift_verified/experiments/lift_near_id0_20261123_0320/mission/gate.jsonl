@@ -1,0 +1,3 @@
+{"event": "WAITING_FOR_STAY", "monotonic": 2306.149893273, "execute": true, "selected_id": 0, "retract_mode": "lift"}
+{"event": "MISSION_START_SENT", "monotonic": 2310.12575827, "selected_id": 0, "resume_held": false, "retract_mode": "lift"}
+{"event": "CONTROLLER_SEQUENCE_COMPLETE", "monotonic": 2348.799031317, "status": "cargo_loaded: placed on follower side by joint1 turn; arm reached stay pose; max_joint_err=0.047553; base hold kept", "physical_success_not_inferred": true}

@@ -1,0 +1,76 @@
+{
+  "backend": "OpenAI Gym 0.26.2",
+  "training_seed": 642,
+  "eval_seed": 9000,
+  "conditions": [
+    "base",
+    "lr_high"
+  ],
+  "selection": "first by training seed, evaluation seed, condition order among paired success vs stale_rgb_target changes",
+  "simulation_only": true,
+  "same_initial_condition_sha256": "f89bb8b4863984e271d465163774118975d4d1e5c393a5050207b5476ce1f090",
+  "model_sha256": {
+    "base": "1061447f125be1e5ca161fc03a5d854fdd491e4bc921a33bfcb789377a6a91f7",
+    "lr_high": "d621330ca314873b3be479f371e87cb805c0a6f8112c0e73744b42d40499fbfb"
+  },
+  "matched_stored_success_time_return": true,
+  "outcomes": {
+    "base": {
+      "first_post_reach_s": null,
+      "reach_duration_s": 15.219999999999335,
+      "success": false,
+      "reason": "stale_rgb_target",
+      "terminal_phase": "REACH",
+      "time_s": 21.71999999999884,
+      "return_sum": 20.253373878190686,
+      "last_recorded_age_s": 15.019999999999357,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.499999999999506,
+      "age_gate_s": 15.0
+    },
+    "lr_high": {
+      "first_post_reach_s": 9.859999999999962,
+      "reach_duration_s": 3.460000000000445,
+      "success": true,
+      "reason": "",
+      "terminal_phase": "RETURN_STAY",
+      "time_s": 28.91999999999485,
+      "return_sum": 217.54398285180304,
+      "last_recorded_age_s": 22.299999999995364,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.399999999999517,
+      "age_gate_s": 15.0
+    }
+  },
+  "fps": 25,
+  "frames": 749,
+  "final_hold_s": 1,
+  "camera": {
+    "lookat": [
+      0.02,
+      -0.08,
+      0.22
+    ],
+    "distance": 1.05,
+    "azimuth": 45,
+    "elevation": -26
+  },
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "749"
+      }
+    ],
+    "format": {
+      "duration": "29.960000"
+    }
+  },
+  "video": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/ppo_setting_case.mp4",
+  "video_sha256": "4c9ac855d71738d372d42846887745daa13f57ad167882da77eb0a6fa3ab0bab",
+  "poster": "image/mujoco/openai_gym_omx_20261203T192544_252990Z/ppo_setting_case.png",
+  "poster_sha256": "9ad0e3224599d6bbd99740daba8e0dd6bb4cdd9ac4395a7a18e215b21e252f98"
+}

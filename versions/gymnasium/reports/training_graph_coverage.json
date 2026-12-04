@@ -1,0 +1,11 @@
+{
+  "runs": 8,
+  "lineage_steps": 600704,
+  "parent_curve_last_step": 399360.0,
+  "adaptation_curve_last_step": 600704.0,
+  "parent_run_full_steps": 1001472,
+  "adaptation_steps": 200704,
+  "csv_points": 864,
+  "missing_rows_interpolated": false,
+  "separate_stages_connected": false
+}

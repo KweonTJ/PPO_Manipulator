@@ -1,0 +1,577 @@
+stage,metric,aggregate_lineage_steps,value
+v5 from scratch,rollout/ep_rew_mean,8192,205.73014275
+v5 from scratch,rollout/success_rate,8192,1.0
+v5 from scratch,rollout/ep_rew_mean,10240,205.73014275
+v5 from scratch,rollout/success_rate,10240,1.0
+v5 from scratch,rollout/ep_rew_mean,12288,205.73014275
+v5 from scratch,rollout/success_rate,12288,1.0
+v5 from scratch,rollout/ep_rew_mean,14336,203.54177887499998
+v5 from scratch,rollout/success_rate,14336,1.0
+v5 from scratch,rollout/ep_rew_mean,16384,203.54177887499998
+v5 from scratch,rollout/success_rate,16384,1.0
+v5 from scratch,rollout/ep_rew_mean,18432,180.58596099999997
+v5 from scratch,rollout/success_rate,18432,0.8888888888888888
+v5 from scratch,rollout/ep_rew_mean,20480,184.73597409090905
+v5 from scratch,rollout/success_rate,20480,0.9090909090909091
+v5 from scratch,rollout/ep_rew_mean,22528,186.94100041666664
+v5 from scratch,rollout/success_rate,22528,0.9166666666666666
+v5 from scratch,rollout/ep_rew_mean,24576,186.94100041666664
+v5 from scratch,rollout/success_rate,24576,0.9166666666666666
+v5 from scratch,rollout/ep_rew_mean,26624,189.6904962142857
+v5 from scratch,rollout/success_rate,26624,0.9285714285714286
+v5 from scratch,rollout/ep_rew_mean,28672,192.343115625
+v5 from scratch,rollout/success_rate,28672,0.9375
+v5 from scratch,rollout/ep_rew_mean,30720,192.343115625
+v5 from scratch,rollout/success_rate,30720,0.9375
+v5 from scratch,rollout/ep_rew_mean,32768,194.06411433333332
+v5 from scratch,rollout/success_rate,32768,0.9444444444444444
+v5 from scratch,rollout/ep_rew_mean,34816,194.6759714210526
+v5 from scratch,rollout/success_rate,34816,0.9473684210526315
+v5 from scratch,rollout/ep_rew_mean,36864,194.96194679999996
+v5 from scratch,rollout/success_rate,36864,0.95
+v5 from scratch,rollout/ep_rew_mean,38912,195.47813895454544
+v5 from scratch,rollout/success_rate,38912,0.9545454545454546
+v5 from scratch,rollout/ep_rew_mean,40960,195.71124804347824
+v5 from scratch,rollout/success_rate,40960,0.9565217391304348
+v5 from scratch,rollout/ep_rew_mean,43008,195.89942208333332
+v5 from scratch,rollout/success_rate,43008,0.9583333333333334
+v5 from scratch,rollout/ep_rew_mean,45056,196.09794623999997
+v5 from scratch,rollout/success_rate,45056,0.96
+v5 from scratch,rollout/ep_rew_mean,47104,196.5331761111111
+v5 from scratch,rollout/success_rate,47104,0.9629629629629629
+v5 from scratch,rollout/ep_rew_mean,49152,196.74239774999998
+v5 from scratch,rollout/success_rate,49152,0.9642857142857143
+v5 from scratch,rollout/ep_rew_mean,51200,196.74239774999998
+v5 from scratch,rollout/success_rate,51200,0.9642857142857143
+v5 from scratch,rollout/ep_rew_mean,53248,197.72374129032255
+v5 from scratch,rollout/success_rate,53248,0.967741935483871
+v5 from scratch,rollout/ep_rew_mean,55296,198.03562434375
+v5 from scratch,rollout/success_rate,55296,0.96875
+v5 from scratch,rollout/ep_rew_mean,57344,198.03562434375
+v5 from scratch,rollout/success_rate,57344,0.96875
+v5 from scratch,rollout/ep_rew_mean,59392,198.05332427272728
+v5 from scratch,rollout/success_rate,59392,0.9696969696969697
+v5 from scratch,rollout/ep_rew_mean,61440,198.91381847222223
+v5 from scratch,rollout/success_rate,61440,0.9722222222222222
+v5 from scratch,rollout/ep_rew_mean,63488,198.91381847222223
+v5 from scratch,rollout/success_rate,63488,0.9722222222222222
+v5 from scratch,rollout/ep_rew_mean,65536,198.91381847222223
+v5 from scratch,rollout/success_rate,65536,0.9722222222222222
+v5 from scratch,rollout/ep_rew_mean,67584,199.32032725641025
+v5 from scratch,rollout/success_rate,67584,0.9743589743589743
+v5 from scratch,rollout/ep_rew_mean,69632,199.4686894
+v5 from scratch,rollout/success_rate,69632,0.975
+v5 from scratch,rollout/ep_rew_mean,71680,199.4686894
+v5 from scratch,rollout/success_rate,71680,0.975
+v5 from scratch,rollout/ep_rew_mean,73728,199.76833034883722
+v5 from scratch,rollout/success_rate,73728,0.9767441860465116
+v5 from scratch,rollout/ep_rew_mean,75776,199.80021015909094
+v5 from scratch,rollout/success_rate,75776,0.9772727272727273
+v5 from scratch,rollout/ep_rew_mean,77824,199.80021015909094
+v5 from scratch,rollout/success_rate,77824,0.9772727272727273
+v5 from scratch,rollout/ep_rew_mean,79872,200.3809129361702
+v5 from scratch,rollout/success_rate,79872,0.9787234042553191
+v5 from scratch,rollout/ep_rew_mean,81920,200.598401375
+v5 from scratch,rollout/success_rate,81920,0.9791666666666666
+v5 from scratch,rollout/ep_rew_mean,83968,200.598401375
+v5 from scratch,rollout/success_rate,83968,0.9791666666666666
+v5 from scratch,rollout/ep_rew_mean,86016,200.66484400000004
+v5 from scratch,rollout/success_rate,86016,0.9795918367346939
+v5 from scratch,rollout/ep_rew_mean,88064,200.83538545098043
+v5 from scratch,rollout/success_rate,88064,0.9803921568627451
+v5 from scratch,rollout/ep_rew_mean,90112,200.90612359615386
+v5 from scratch,rollout/success_rate,90112,0.9807692307692307
+v5 from scratch,rollout/ep_rew_mean,92160,200.87172232075477
+v5 from scratch,rollout/success_rate,92160,0.9811320754716981
+v5 from scratch,rollout/ep_rew_mean,94208,201.1031293818182
+v5 from scratch,rollout/success_rate,94208,0.9818181818181818
+v5 from scratch,rollout/ep_rew_mean,96256,201.3747231607143
+v5 from scratch,rollout/success_rate,96256,0.9821428571428571
+v5 from scratch,rollout/ep_rew_mean,98304,201.3323315789474
+v5 from scratch,rollout/success_rate,98304,0.9824561403508771
+v5 from scratch,rollout/ep_rew_mean,100352,201.36289266101699
+v5 from scratch,rollout/success_rate,100352,0.9830508474576272
+v5 from scratch,rollout/ep_rew_mean,102400,201.36289266101699
+v5 from scratch,rollout/success_rate,102400,0.9830508474576272
+v5 from scratch,rollout/ep_rew_mean,104448,201.3978051666667
+v5 from scratch,rollout/success_rate,104448,0.9833333333333333
+v5 from scratch,rollout/ep_rew_mean,106496,201.4282401451613
+v5 from scratch,rollout/success_rate,106496,0.9838709677419355
+v5 from scratch,rollout/ep_rew_mean,108544,201.51036930158733
+v5 from scratch,rollout/success_rate,108544,0.9841269841269841
+v5 from scratch,rollout/ep_rew_mean,110592,201.65170882812498
+v5 from scratch,rollout/success_rate,110592,0.984375
+v5 from scratch,rollout/ep_rew_mean,112640,201.67264738461537
+v5 from scratch,rollout/success_rate,112640,0.9846153846153847
+v5 from scratch,rollout/ep_rew_mean,114688,201.73395929850747
+v5 from scratch,rollout/success_rate,114688,0.9850746268656716
+v5 from scratch,rollout/ep_rew_mean,116736,201.74791813235296
+v5 from scratch,rollout/success_rate,116736,0.9852941176470589
+v5 from scratch,rollout/ep_rew_mean,118784,201.71956844927536
+v5 from scratch,rollout/success_rate,118784,0.9855072463768116
+v5 from scratch,rollout/ep_rew_mean,120832,201.89684383098592
+v5 from scratch,rollout/success_rate,120832,0.9859154929577465
+v5 from scratch,rollout/ep_rew_mean,122880,201.89684383098592
+v5 from scratch,rollout/success_rate,122880,0.9859154929577465
+v5 from scratch,rollout/ep_rew_mean,124928,202.0082229726027
+v5 from scratch,rollout/success_rate,124928,0.9863013698630136
+v5 from scratch,rollout/ep_rew_mean,126976,201.98797395945942
+v5 from scratch,rollout/success_rate,126976,0.9864864864864865
+v5 from scratch,rollout/ep_rew_mean,129024,202.08285202666664
+v5 from scratch,rollout/success_rate,129024,0.9866666666666667
+v5 from scratch,rollout/ep_rew_mean,131072,202.17569788311687
+v5 from scratch,rollout/success_rate,131072,0.987012987012987
+v5 from scratch,rollout/ep_rew_mean,133120,202.17879399999998
+v5 from scratch,rollout/success_rate,133120,0.9871794871794872
+v5 from scratch,rollout/ep_rew_mean,135168,202.19378439240506
+v5 from scratch,rollout/success_rate,135168,0.9873417721518988
+v5 from scratch,rollout/ep_rew_mean,137216,202.27496433750002
+v5 from scratch,rollout/success_rate,137216,0.9875
+v5 from scratch,rollout/ep_rew_mean,139264,202.2646520853659
+v5 from scratch,rollout/success_rate,139264,0.9878048780487805
+v5 from scratch,rollout/ep_rew_mean,141312,202.2359997590362
+v5 from scratch,rollout/success_rate,141312,0.9879518072289156
+v5 from scratch,rollout/ep_rew_mean,143360,202.22072830952385
+v5 from scratch,rollout/success_rate,143360,0.9880952380952381
+v5 from scratch,rollout/ep_rew_mean,145408,202.3543805882353
+v5 from scratch,rollout/success_rate,145408,0.9882352941176471
+v5 from scratch,rollout/ep_rew_mean,147456,202.39810303448277
+v5 from scratch,rollout/success_rate,147456,0.9885057471264368
+v5 from scratch,rollout/ep_rew_mean,149504,202.38642312499996
+v5 from scratch,rollout/success_rate,149504,0.9886363636363636
+v5 from scratch,rollout/ep_rew_mean,151552,202.4703781685393
+v5 from scratch,rollout/success_rate,151552,0.9887640449438202
+v5 from scratch,rollout/ep_rew_mean,153600,202.5313025164835
+v5 from scratch,rollout/success_rate,153600,0.989010989010989
+v5 from scratch,rollout/ep_rew_mean,155648,202.5313025164835
+v5 from scratch,rollout/success_rate,155648,0.989010989010989
+v5 from scratch,rollout/ep_rew_mean,157696,202.5316678586956
+v5 from scratch,rollout/success_rate,157696,0.9891304347826086
+v5 from scratch,rollout/ep_rew_mean,159744,202.78238967368418
+v5 from scratch,rollout/success_rate,159744,0.9894736842105263
+v5 from scratch,rollout/ep_rew_mean,161792,200.77794507291665
+v5 from scratch,rollout/success_rate,161792,0.9791666666666666
+v5 from scratch,rollout/ep_rew_mean,163840,200.83471764948453
+v5 from scratch,rollout/success_rate,163840,0.979381443298969
+v5 from scratch,rollout/ep_rew_mean,165888,200.8210255959596
+v5 from scratch,rollout/success_rate,165888,0.9797979797979798
+v5 from scratch,rollout/ep_rew_mean,167936,200.87894237
+v5 from scratch,rollout/success_rate,167936,0.98
+v5 from scratch,rollout/ep_rew_mean,169984,200.95605632
+v5 from scratch,rollout/success_rate,169984,0.98
+v5 from scratch,rollout/ep_rew_mean,172032,201.02100354999996
+v5 from scratch,rollout/success_rate,172032,0.98
+v5 from scratch,rollout/ep_rew_mean,174080,200.96253699999997
+v5 from scratch,rollout/success_rate,174080,0.98
+v5 from scratch,rollout/ep_rew_mean,176128,200.89472724999996
+v5 from scratch,rollout/success_rate,176128,0.98
+v5 from scratch,rollout/ep_rew_mean,178176,201.14296745999997
+v5 from scratch,rollout/success_rate,178176,0.98
+v5 from scratch,rollout/ep_rew_mean,180224,201.16937483999993
+v5 from scratch,rollout/success_rate,180224,0.98
+v5 from scratch,rollout/ep_rew_mean,182272,201.25467723999998
+v5 from scratch,rollout/success_rate,182272,0.98
+v5 from scratch,rollout/ep_rew_mean,184320,203.30306889
+v5 from scratch,rollout/success_rate,184320,0.99
+v5 from scratch,rollout/ep_rew_mean,186368,203.41055178
+v5 from scratch,rollout/success_rate,186368,0.99
+v5 from scratch,rollout/ep_rew_mean,188416,203.39052284999997
+v5 from scratch,rollout/success_rate,188416,0.99
+v5 from scratch,rollout/ep_rew_mean,190464,203.31270990000002
+v5 from scratch,rollout/success_rate,190464,0.99
+v5 from scratch,rollout/ep_rew_mean,192512,203.32234893999998
+v5 from scratch,rollout/success_rate,192512,0.99
+v5 from scratch,rollout/ep_rew_mean,194560,203.32073579
+v5 from scratch,rollout/success_rate,194560,0.99
+v5 from scratch,rollout/ep_rew_mean,196608,203.26841007
+v5 from scratch,rollout/success_rate,196608,0.99
+v5 from scratch,rollout/ep_rew_mean,198656,203.24994428
+v5 from scratch,rollout/success_rate,198656,0.99
+v5 from scratch,rollout/ep_rew_mean,200704,203.26580624
+v5 from scratch,rollout/success_rate,200704,0.99
+v5 from scratch,rollout/ep_rew_mean,202752,203.45066125000002
+v5 from scratch,rollout/success_rate,202752,0.99
+v5 from scratch,rollout/ep_rew_mean,204800,203.45087079
+v5 from scratch,rollout/success_rate,204800,0.99
+v5 from scratch,rollout/ep_rew_mean,206848,203.51457134
+v5 from scratch,rollout/success_rate,206848,0.99
+v5 from scratch,rollout/ep_rew_mean,208896,203.51457134
+v5 from scratch,rollout/success_rate,208896,0.99
+v5 from scratch,rollout/ep_rew_mean,210944,203.80110806000002
+v5 from scratch,rollout/success_rate,210944,0.99
+v5 from scratch,rollout/ep_rew_mean,212992,203.83394865999995
+v5 from scratch,rollout/success_rate,212992,0.99
+v5 from scratch,rollout/ep_rew_mean,215040,203.83394865999995
+v5 from scratch,rollout/success_rate,215040,0.99
+v5 from scratch,rollout/ep_rew_mean,217088,203.96873666
+v5 from scratch,rollout/success_rate,217088,0.99
+v5 from scratch,rollout/ep_rew_mean,219136,203.87618188999997
+v5 from scratch,rollout/success_rate,219136,0.99
+v5 from scratch,rollout/ep_rew_mean,221184,203.87618188999997
+v5 from scratch,rollout/success_rate,221184,0.99
+v5 from scratch,rollout/ep_rew_mean,223232,204.00717917999995
+v5 from scratch,rollout/success_rate,223232,0.99
+v5 from scratch,rollout/ep_rew_mean,225280,203.89489296999997
+v5 from scratch,rollout/success_rate,225280,0.99
+v5 from scratch,rollout/ep_rew_mean,227328,203.89489296999997
+v5 from scratch,rollout/success_rate,227328,0.99
+v5 from scratch,rollout/ep_rew_mean,229376,204.03972073999998
+v5 from scratch,rollout/success_rate,229376,0.99
+v5 from scratch,rollout/ep_rew_mean,231424,203.97302558999996
+v5 from scratch,rollout/success_rate,231424,0.99
+v5 from scratch,rollout/ep_rew_mean,233472,203.97302558999996
+v5 from scratch,rollout/success_rate,233472,0.99
+v5 from scratch,rollout/ep_rew_mean,235520,204.02625124999997
+v5 from scratch,rollout/success_rate,235520,0.99
+v5 from scratch,rollout/ep_rew_mean,237568,204.12107236
+v5 from scratch,rollout/success_rate,237568,0.99
+v5 from scratch,rollout/ep_rew_mean,239616,204.12107236
+v5 from scratch,rollout/success_rate,239616,0.99
+v5 from scratch,rollout/ep_rew_mean,241664,204.12107236
+v5 from scratch,rollout/success_rate,241664,0.99
+v5 from scratch,rollout/ep_rew_mean,243712,204.10192366000004
+v5 from scratch,rollout/success_rate,243712,0.99
+v5 from scratch,rollout/ep_rew_mean,245760,204.10192366000004
+v5 from scratch,rollout/success_rate,245760,0.99
+v5 from scratch,rollout/ep_rew_mean,247808,204.10192366000004
+v5 from scratch,rollout/success_rate,247808,0.99
+v5 from scratch,rollout/ep_rew_mean,249856,204.14020059000003
+v5 from scratch,rollout/success_rate,249856,0.99
+v5 from scratch,rollout/ep_rew_mean,251904,204.18249057999998
+v5 from scratch,rollout/success_rate,251904,0.99
+v5 from scratch,rollout/ep_rew_mean,253952,204.18249057999998
+v5 from scratch,rollout/success_rate,253952,0.99
+v5 from scratch,rollout/ep_rew_mean,256000,204.25967412999998
+v5 from scratch,rollout/success_rate,256000,0.99
+v5 from scratch,rollout/ep_rew_mean,258048,204.39501420999994
+v5 from scratch,rollout/success_rate,258048,0.99
+v5 from scratch,rollout/ep_rew_mean,260096,204.39501420999994
+v5 from scratch,rollout/success_rate,260096,0.99
+v5 from scratch,rollout/ep_rew_mean,262144,204.40401562999995
+v5 from scratch,rollout/success_rate,262144,0.99
+v5 from scratch,rollout/ep_rew_mean,264192,204.53702527
+v5 from scratch,rollout/success_rate,264192,0.99
+v5 from scratch,rollout/ep_rew_mean,266240,204.53702527
+v5 from scratch,rollout/success_rate,266240,0.99
+v5 from scratch,rollout/ep_rew_mean,268288,204.53677197000002
+v5 from scratch,rollout/success_rate,268288,0.99
+v5 from scratch,rollout/ep_rew_mean,270336,204.56780523999996
+v5 from scratch,rollout/success_rate,270336,0.99
+v5 from scratch,rollout/ep_rew_mean,272384,204.56780523999996
+v5 from scratch,rollout/success_rate,272384,0.99
+v5 from scratch,rollout/ep_rew_mean,274432,204.55159620999996
+v5 from scratch,rollout/success_rate,274432,0.99
+v5 from scratch,rollout/ep_rew_mean,276480,204.61868647999995
+v5 from scratch,rollout/success_rate,276480,0.99
+v5 from scratch,rollout/ep_rew_mean,278528,204.74248551999997
+v5 from scratch,rollout/success_rate,278528,0.99
+v5 from scratch,rollout/ep_rew_mean,280576,204.74248551999997
+v5 from scratch,rollout/success_rate,280576,0.99
+v5 from scratch,rollout/ep_rew_mean,282624,204.93688574
+v5 from scratch,rollout/success_rate,282624,0.99
+v5 from scratch,rollout/ep_rew_mean,284672,205.01880525
+v5 from scratch,rollout/success_rate,284672,0.99
+v5 from scratch,rollout/ep_rew_mean,286720,205.01880525
+v5 from scratch,rollout/success_rate,286720,0.99
+v5 from scratch,rollout/ep_rew_mean,288768,205.07252624
+v5 from scratch,rollout/success_rate,288768,0.99
+v5 from scratch,rollout/ep_rew_mean,290816,205.28032202999998
+v5 from scratch,rollout/success_rate,290816,0.99
+v5 from scratch,rollout/ep_rew_mean,292864,205.28032202999998
+v5 from scratch,rollout/success_rate,292864,0.99
+v5 from scratch,rollout/ep_rew_mean,294912,205.33391603999996
+v5 from scratch,rollout/success_rate,294912,0.99
+v5 from scratch,rollout/ep_rew_mean,296960,205.33682678999995
+v5 from scratch,rollout/success_rate,296960,0.99
+v5 from scratch,rollout/ep_rew_mean,299008,205.38432329999995
+v5 from scratch,rollout/success_rate,299008,0.99
+v5 from scratch,rollout/ep_rew_mean,301056,205.33655729999998
+v5 from scratch,rollout/success_rate,301056,0.99
+v5 from scratch,rollout/ep_rew_mean,303104,205.4527566
+v5 from scratch,rollout/success_rate,303104,0.99
+v5 from scratch,rollout/ep_rew_mean,305152,205.48284141999997
+v5 from scratch,rollout/success_rate,305152,0.99
+v5 from scratch,rollout/ep_rew_mean,307200,205.49807061999996
+v5 from scratch,rollout/success_rate,307200,0.99
+v5 from scratch,rollout/ep_rew_mean,309248,205.61114073999997
+v5 from scratch,rollout/success_rate,309248,0.99
+v5 from scratch,rollout/ep_rew_mean,311296,205.71021470999997
+v5 from scratch,rollout/success_rate,311296,0.99
+v5 from scratch,rollout/ep_rew_mean,313344,205.74288521999998
+v5 from scratch,rollout/success_rate,313344,0.99
+v5 from scratch,rollout/ep_rew_mean,315392,205.74288521999998
+v5 from scratch,rollout/success_rate,315392,0.99
+v5 from scratch,rollout/ep_rew_mean,317440,205.7935685
+v5 from scratch,rollout/success_rate,317440,0.99
+v5 from scratch,rollout/ep_rew_mean,319488,205.94799779999994
+v5 from scratch,rollout/success_rate,319488,0.99
+v5 from scratch,rollout/ep_rew_mean,321536,206.06490674999998
+v5 from scratch,rollout/success_rate,321536,0.99
+v5 from scratch,rollout/ep_rew_mean,323584,205.95817335999996
+v5 from scratch,rollout/success_rate,323584,0.99
+v5 from scratch,rollout/ep_rew_mean,325632,205.89304065
+v5 from scratch,rollout/success_rate,325632,0.99
+v5 from scratch,rollout/ep_rew_mean,327680,207.95772525
+v5 from scratch,rollout/success_rate,327680,1.0
+v5 from scratch,rollout/ep_rew_mean,329728,208.08500294
+v5 from scratch,rollout/success_rate,329728,1.0
+v5 from scratch,rollout/ep_rew_mean,331776,208.14627801999998
+v5 from scratch,rollout/success_rate,331776,1.0
+v5 from scratch,rollout/ep_rew_mean,333824,208.16186037
+v5 from scratch,rollout/success_rate,333824,1.0
+v5 from scratch,rollout/ep_rew_mean,335872,208.2033868
+v5 from scratch,rollout/success_rate,335872,1.0
+v5 from scratch,rollout/ep_rew_mean,337920,208.24109201
+v5 from scratch,rollout/success_rate,337920,1.0
+v5 from scratch,rollout/ep_rew_mean,339968,208.24109201
+v5 from scratch,rollout/success_rate,339968,1.0
+v5 from scratch,rollout/ep_rew_mean,342016,208.35505996
+v5 from scratch,rollout/success_rate,342016,1.0
+v5 from scratch,rollout/ep_rew_mean,344064,208.32837863
+v5 from scratch,rollout/success_rate,344064,1.0
+v5 from scratch,rollout/ep_rew_mean,346112,208.32837863
+v5 from scratch,rollout/success_rate,346112,1.0
+v5 from scratch,rollout/ep_rew_mean,348160,208.31656424000002
+v5 from scratch,rollout/success_rate,348160,1.0
+v5 from scratch,rollout/ep_rew_mean,350208,208.51555133999997
+v5 from scratch,rollout/success_rate,350208,1.0
+v5 from scratch,rollout/ep_rew_mean,352256,208.51555133999997
+v5 from scratch,rollout/success_rate,352256,1.0
+v5 from scratch,rollout/ep_rew_mean,354304,208.51555133999997
+v5 from scratch,rollout/success_rate,354304,1.0
+v5 from scratch,rollout/ep_rew_mean,356352,208.75093307
+v5 from scratch,rollout/success_rate,356352,1.0
+v5 from scratch,rollout/ep_rew_mean,358400,208.75093307
+v5 from scratch,rollout/success_rate,358400,1.0
+v5 from scratch,rollout/ep_rew_mean,360448,208.75093307
+v5 from scratch,rollout/success_rate,360448,1.0
+v5 from scratch,rollout/ep_rew_mean,362496,208.73582093000005
+v5 from scratch,rollout/success_rate,362496,1.0
+v5 from scratch,rollout/ep_rew_mean,364544,208.84064701
+v5 from scratch,rollout/success_rate,364544,1.0
+v5 from scratch,rollout/ep_rew_mean,366592,208.84064701
+v5 from scratch,rollout/success_rate,366592,1.0
+v5 from scratch,rollout/ep_rew_mean,368640,208.87110321000003
+v5 from scratch,rollout/success_rate,368640,1.0
+v5 from scratch,rollout/ep_rew_mean,370688,208.88361831999998
+v5 from scratch,rollout/success_rate,370688,1.0
+v5 from scratch,rollout/ep_rew_mean,372736,208.88361831999998
+v5 from scratch,rollout/success_rate,372736,1.0
+v5 from scratch,rollout/ep_rew_mean,374784,208.80888113
+v5 from scratch,rollout/success_rate,374784,1.0
+v5 from scratch,rollout/ep_rew_mean,376832,208.80888113
+v5 from scratch,rollout/success_rate,376832,1.0
+v5 from scratch,rollout/ep_rew_mean,378880,208.96054664000002
+v5 from scratch,rollout/success_rate,378880,1.0
+v5 from scratch,rollout/ep_rew_mean,380928,208.92327073000004
+v5 from scratch,rollout/success_rate,380928,1.0
+v5 from scratch,rollout/ep_rew_mean,382976,208.95615565000003
+v5 from scratch,rollout/success_rate,382976,1.0
+v5 from scratch,rollout/ep_rew_mean,385024,209.07217240999998
+v5 from scratch,rollout/success_rate,385024,1.0
+v5 from scratch,rollout/ep_rew_mean,387072,209.02659777
+v5 from scratch,rollout/success_rate,387072,1.0
+v5 from scratch,rollout/ep_rew_mean,389120,209.04841498000002
+v5 from scratch,rollout/success_rate,389120,1.0
+v5 from scratch,rollout/ep_rew_mean,391168,209.09844332000003
+v5 from scratch,rollout/success_rate,391168,1.0
+v5 from scratch,rollout/ep_rew_mean,393216,209.10876072000008
+v5 from scratch,rollout/success_rate,393216,1.0
+v5 from scratch,rollout/ep_rew_mean,395264,209.15388170000003
+v5 from scratch,rollout/success_rate,395264,1.0
+v5 from scratch,rollout/ep_rew_mean,397312,209.15388170000003
+v5 from scratch,rollout/success_rate,397312,1.0
+v5 from scratch,rollout/ep_rew_mean,399360,209.27875335000004
+v5 from scratch,rollout/success_rate,399360,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,406144,210.6395425
+OpenAI Gym v6 PPO,rollout/success_rate,406144,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,408192,210.6395425
+OpenAI Gym v6 PPO,rollout/success_rate,408192,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,410240,210.6395425
+OpenAI Gym v6 PPO,rollout/success_rate,410240,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,412288,213.469918625
+OpenAI Gym v6 PPO,rollout/success_rate,412288,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,414336,213.469918625
+OpenAI Gym v6 PPO,rollout/success_rate,414336,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,416384,213.469918625
+OpenAI Gym v6 PPO,rollout/success_rate,416384,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,418432,213.1372620833333
+OpenAI Gym v6 PPO,rollout/success_rate,418432,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,420480,213.1372620833333
+OpenAI Gym v6 PPO,rollout/success_rate,420480,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,422528,213.45292192307687
+OpenAI Gym v6 PPO,rollout/success_rate,422528,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,424576,214.46434393750002
+OpenAI Gym v6 PPO,rollout/success_rate,424576,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,426624,214.46434393750002
+OpenAI Gym v6 PPO,rollout/success_rate,426624,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,428672,214.20294594444445
+OpenAI Gym v6 PPO,rollout/success_rate,428672,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,430720,214.17029205000003
+OpenAI Gym v6 PPO,rollout/success_rate,430720,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,432768,214.17029205000003
+OpenAI Gym v6 PPO,rollout/success_rate,432768,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,434816,214.45229995652176
+OpenAI Gym v6 PPO,rollout/success_rate,434816,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,436864,214.67970308333335
+OpenAI Gym v6 PPO,rollout/success_rate,436864,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,438912,214.67970308333335
+OpenAI Gym v6 PPO,rollout/success_rate,438912,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,440960,214.39797696296299
+OpenAI Gym v6 PPO,rollout/success_rate,440960,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,443008,214.27265625
+OpenAI Gym v6 PPO,rollout/success_rate,443008,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,445056,214.27265625
+OpenAI Gym v6 PPO,rollout/success_rate,445056,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,447104,214.43153951612905
+OpenAI Gym v6 PPO,rollout/success_rate,447104,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,449152,214.43551284375
+OpenAI Gym v6 PPO,rollout/success_rate,449152,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,451200,214.43551284375
+OpenAI Gym v6 PPO,rollout/success_rate,451200,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,453248,214.76572614285712
+OpenAI Gym v6 PPO,rollout/success_rate,453248,1.0
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,455296,209.971176027027
+OpenAI Gym v6 PPO,rollout/success_rate,455296,0.972972972972973
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,457344,210.0358394210526
+OpenAI Gym v6 PPO,rollout/success_rate,457344,0.9736842105263158
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,459392,210.06187477499998
+OpenAI Gym v6 PPO,rollout/success_rate,459392,0.975
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,461440,210.05066524390244
+OpenAI Gym v6 PPO,rollout/success_rate,461440,0.975609756097561
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,463488,210.1117001627907
+OpenAI Gym v6 PPO,rollout/success_rate,463488,0.9767441860465116
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,465536,210.21146320454545
+OpenAI Gym v6 PPO,rollout/success_rate,465536,0.9772727272727273
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,467584,210.50977822222222
+OpenAI Gym v6 PPO,rollout/success_rate,467584,0.9777777777777777
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,469632,210.5657385106383
+OpenAI Gym v6 PPO,rollout/success_rate,469632,0.9787234042553191
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,471680,210.80145859183673
+OpenAI Gym v6 PPO,rollout/success_rate,471680,0.9795918367346939
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,473728,210.70949238
+OpenAI Gym v6 PPO,rollout/success_rate,473728,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,475776,210.66688760784314
+OpenAI Gym v6 PPO,rollout/success_rate,475776,0.9803921568627451
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,477824,211.03609064150942
+OpenAI Gym v6 PPO,rollout/success_rate,477824,0.9811320754716981
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,479872,211.05338018518518
+OpenAI Gym v6 PPO,rollout/success_rate,479872,0.9814814814814815
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,481920,211.12039236363634
+OpenAI Gym v6 PPO,rollout/success_rate,481920,0.9818181818181818
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,483968,210.9794599122807
+OpenAI Gym v6 PPO,rollout/success_rate,483968,0.9824561403508771
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,486016,211.11671120338983
+OpenAI Gym v6 PPO,rollout/success_rate,486016,0.9830508474576272
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,488064,211.17359281666668
+OpenAI Gym v6 PPO,rollout/success_rate,488064,0.9833333333333333
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,490112,211.09746685483873
+OpenAI Gym v6 PPO,rollout/success_rate,490112,0.9838709677419355
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,492160,211.13580863492066
+OpenAI Gym v6 PPO,rollout/success_rate,492160,0.9841269841269841
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,494208,211.1176066923077
+OpenAI Gym v6 PPO,rollout/success_rate,494208,0.9846153846153847
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,496256,211.22355525757575
+OpenAI Gym v6 PPO,rollout/success_rate,496256,0.9848484848484849
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,498304,211.1763127761194
+OpenAI Gym v6 PPO,rollout/success_rate,498304,0.9850746268656716
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,500352,211.07990508695653
+OpenAI Gym v6 PPO,rollout/success_rate,500352,0.9855072463768116
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,502400,210.99798035211268
+OpenAI Gym v6 PPO,rollout/success_rate,502400,0.9859154929577465
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,504448,210.98115755555557
+OpenAI Gym v6 PPO,rollout/success_rate,504448,0.9861111111111112
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,506496,210.97711038356164
+OpenAI Gym v6 PPO,rollout/success_rate,506496,0.9863013698630136
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,508544,211.01208734666668
+OpenAI Gym v6 PPO,rollout/success_rate,508544,0.9866666666666667
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,510592,211.1082190909091
+OpenAI Gym v6 PPO,rollout/success_rate,510592,0.987012987012987
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,512640,211.08399257692307
+OpenAI Gym v6 PPO,rollout/success_rate,512640,0.9871794871794872
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,514688,211.13013687341774
+OpenAI Gym v6 PPO,rollout/success_rate,514688,0.9873417721518988
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,516736,208.7806905853659
+OpenAI Gym v6 PPO,rollout/success_rate,516736,0.975609756097561
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,518784,208.7806905853659
+OpenAI Gym v6 PPO,rollout/success_rate,518784,0.975609756097561
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,520832,208.73600279518078
+OpenAI Gym v6 PPO,rollout/success_rate,520832,0.9759036144578314
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,522880,208.81626110465126
+OpenAI Gym v6 PPO,rollout/success_rate,522880,0.9767441860465116
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,524928,208.81626110465126
+OpenAI Gym v6 PPO,rollout/success_rate,524928,0.9767441860465116
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,526976,209.09331941573032
+OpenAI Gym v6 PPO,rollout/success_rate,526976,0.9775280898876404
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,529024,209.11782564444442
+OpenAI Gym v6 PPO,rollout/success_rate,529024,0.9777777777777777
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,531072,209.11782564444442
+OpenAI Gym v6 PPO,rollout/success_rate,531072,0.9777777777777777
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,533120,209.20111295744678
+OpenAI Gym v6 PPO,rollout/success_rate,533120,0.9787234042553191
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,535168,209.20111295744678
+OpenAI Gym v6 PPO,rollout/success_rate,535168,0.9787234042553191
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,537216,209.20111295744678
+OpenAI Gym v6 PPO,rollout/success_rate,537216,0.9787234042553191
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,539264,209.39086353061228
+OpenAI Gym v6 PPO,rollout/success_rate,539264,0.9795918367346939
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,541312,209.39086353061228
+OpenAI Gym v6 PPO,rollout/success_rate,541312,0.9795918367346939
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,543360,209.39913366000005
+OpenAI Gym v6 PPO,rollout/success_rate,543360,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,545408,209.61645113000003
+OpenAI Gym v6 PPO,rollout/success_rate,545408,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,547456,209.61645113000003
+OpenAI Gym v6 PPO,rollout/success_rate,547456,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,549504,209.4811772
+OpenAI Gym v6 PPO,rollout/success_rate,549504,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,551552,209.41306040999999
+OpenAI Gym v6 PPO,rollout/success_rate,551552,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,553600,209.41306040999999
+OpenAI Gym v6 PPO,rollout/success_rate,553600,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,555648,209.17098232
+OpenAI Gym v6 PPO,rollout/success_rate,555648,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,557696,209.17098232
+OpenAI Gym v6 PPO,rollout/success_rate,557696,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,559744,209.11931878000004
+OpenAI Gym v6 PPO,rollout/success_rate,559744,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,561792,209.3221642
+OpenAI Gym v6 PPO,rollout/success_rate,561792,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,563840,209.3221642
+OpenAI Gym v6 PPO,rollout/success_rate,563840,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,565888,209.01530043
+OpenAI Gym v6 PPO,rollout/success_rate,565888,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,567936,209.14262336
+OpenAI Gym v6 PPO,rollout/success_rate,567936,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,569984,209.14262336
+OpenAI Gym v6 PPO,rollout/success_rate,569984,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,572032,209.21416127999998
+OpenAI Gym v6 PPO,rollout/success_rate,572032,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,574080,209.22378166999997
+OpenAI Gym v6 PPO,rollout/success_rate,574080,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,576128,209.09969410999997
+OpenAI Gym v6 PPO,rollout/success_rate,576128,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,578176,208.99893227
+OpenAI Gym v6 PPO,rollout/success_rate,578176,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,580224,209.07513676000002
+OpenAI Gym v6 PPO,rollout/success_rate,580224,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,582272,209.02961468
+OpenAI Gym v6 PPO,rollout/success_rate,582272,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,584320,209.02961468
+OpenAI Gym v6 PPO,rollout/success_rate,584320,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,586368,209.18092844000003
+OpenAI Gym v6 PPO,rollout/success_rate,586368,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,588416,208.98671270000003
+OpenAI Gym v6 PPO,rollout/success_rate,588416,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,590464,208.77071498
+OpenAI Gym v6 PPO,rollout/success_rate,590464,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,592512,208.73910653000002
+OpenAI Gym v6 PPO,rollout/success_rate,592512,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,594560,208.64029689000003
+OpenAI Gym v6 PPO,rollout/success_rate,594560,0.98
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,596608,210.45068941000002
+OpenAI Gym v6 PPO,rollout/success_rate,596608,0.99
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,598656,210.49122087
+OpenAI Gym v6 PPO,rollout/success_rate,598656,0.99
+OpenAI Gym v6 PPO,rollout/ep_rew_mean,600704,210.60646336999997
+OpenAI Gym v6 PPO,rollout/success_rate,600704,0.99

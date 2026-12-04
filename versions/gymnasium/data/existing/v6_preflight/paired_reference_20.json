@@ -1,0 +1,4137 @@
+{
+  "episodes": 20,
+  "seed": 4000,
+  "controller": "reference",
+  "baseline_successes": 20,
+  "faster_successes": 20,
+  "paired_successes": 20,
+  "baseline_mean_seconds": 32.14699999999435,
+  "faster_mean_seconds": 28.01899999999535,
+  "elapsed_time_reduction_percent": 12.841011602948093,
+  "max_rotation_height_error_m": 0.003333582745863539,
+  "failure_reasons": {
+    "success": 20
+  },
+  "results": [
+    {
+      "seed": 4000,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1614,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002541137456403601,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23560551710594624,
+            0.04728799191559977,
+            0.33942040924223416
+          ],
+          [
+            0.21944806718025983,
+            -0.039893190738841115,
+            0.3119672619708574
+          ]
+        ],
+        "object_yaws": [
+          -0.12121665596651315,
+          0.12984095301406556
+        ],
+        "support_heights": [
+          0.030120409242234074,
+          0.0026672619708573244
+        ],
+        "target_x": 0.21944806718025983,
+        "target_y": -0.039893190738841115,
+        "target_z": 0.3119672619708574,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 30,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3378991618812982,
+        "rotation_end_height": 0.336207223908958,
+        "planned_transport_height": 0.342564706153333,
+        "max_rotation_object_height_error": 0.0017168584910436935,
+        "max_rotation_eef_height_error": 9.78200635300408e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 32.279999999993485,
+        "phase_steps": {
+          "RECOGNIZE": 377,
+          "OPEN": 13,
+          "REACH": 185,
+          "GRIP": 12,
+          "RETRACT": 173,
+          "ROTATE_RIGHT": 138,
+          "EXTEND_LOWER": 220,
+          "PLACE": 20,
+          "RETURN_STAY": 476
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1401,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002553781346659715,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23560551710594624,
+            0.04728799191559977,
+            0.33942040924223416
+          ],
+          [
+            0.21944806718025983,
+            -0.039893190738841115,
+            0.3119672619708574
+          ]
+        ],
+        "object_yaws": [
+          -0.12121665596651315,
+          0.12984095301406556
+        ],
+        "support_heights": [
+          0.030120409242234074,
+          0.0026672619708573244
+        ],
+        "target_x": 0.21944806718025983,
+        "target_y": -0.039893190738841115,
+        "target_z": 0.3119672619708574,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 26,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3386702541381712,
+        "rotation_end_height": 0.337920756747068,
+        "planned_transport_height": 0.3426427049814031,
+        "max_rotation_object_height_error": 0.0007921815156975986,
+        "max_rotation_eef_height_error": 8.085244938677016e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1139,
+        "precision_steps": 262,
+        "simulated_seconds": 28.01999999999535,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 322,
+          "OPEN": 13,
+          "REACH": 165,
+          "GRIP": 12,
+          "RETRACT": 147,
+          "ROTATE_RIGHT": 118,
+          "EXTEND_LOWER": 199,
+          "PLACE": 20,
+          "RETURN_STAY": 405
+        }
+      }
+    },
+    {
+      "seed": 4001,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1558,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024014150617781525,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22656633029970513,
+            0.05289008879280435,
+            0.31153798089602913
+          ],
+          [
+            0.22389893673948133,
+            -0.03789250597088597,
+            0.3152469973015938
+          ]
+        ],
+        "object_yaws": [
+          -0.20851384421669836,
+          0.04718792089401604
+        ],
+        "support_heights": [
+          0.002237980896029037,
+          0.005946997301593684
+        ],
+        "target_x": 0.22389893673948133,
+        "target_y": -0.03789250597088597,
+        "target_z": 0.3152469973015938,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 24,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3415360369472033,
+        "rotation_end_height": 0.3414504632643691,
+        "planned_transport_height": 0.3455000620877908,
+        "max_rotation_object_height_error": 8.965368738655943e-05,
+        "max_rotation_eef_height_error": 9.039075741623659e-06,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.15999999999361,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 221,
+          "GRIP": 12,
+          "RETRACT": 180,
+          "ROTATE_RIGHT": 137,
+          "EXTEND_LOWER": 220,
+          "PLACE": 20,
+          "RETURN_STAY": 478
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1355,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002468509984222746,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22656633029970513,
+            0.05289008879280435,
+            0.31153798089602913
+          ],
+          [
+            0.22389893673948133,
+            -0.03789250597088597,
+            0.3152469973015938
+          ]
+        ],
+        "object_yaws": [
+          -0.20851384421669836,
+          0.04718792089401604
+        ],
+        "support_heights": [
+          0.002237980896029037,
+          0.005946997301593684
+        ],
+        "target_x": 0.22389893673948133,
+        "target_y": -0.03789250597088597,
+        "target_z": 0.3152469973015938,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3416593533505801,
+        "rotation_end_height": 0.34155712495995827,
+        "planned_transport_height": 0.34604365877160886,
+        "max_rotation_object_height_error": 0.00010249703588732784,
+        "max_rotation_eef_height_error": 7.640652515683577e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1089,
+        "precision_steps": 266,
+        "simulated_seconds": 27.09999999999586,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 194,
+          "GRIP": 12,
+          "RETRACT": 153,
+          "ROTATE_RIGHT": 117,
+          "EXTEND_LOWER": 200,
+          "PLACE": 20,
+          "RETURN_STAY": 409
+        }
+      }
+    },
+    {
+      "seed": 4002,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1564,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002527461049386552,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23221944772222003,
+            0.040931288774221405,
+            0.31917498362975666
+          ],
+          [
+            0.21793209427850616,
+            -0.0456078877291538,
+            0.3389462693292599
+          ]
+        ],
+        "object_yaws": [
+          -0.1942088359573961,
+          0.05516778302459698
+        ],
+        "support_heights": [
+          0.00987498362975658,
+          0.029646269329259827
+        ],
+        "target_x": 0.23221944772222003,
+        "target_y": 0.040931288774221405,
+        "target_z": 0.31917498362975666,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3454696125715649,
+        "rotation_end_height": 0.34395015756221103,
+        "planned_transport_height": 0.34980224768146206,
+        "max_rotation_object_height_error": 0.0015195830649172293,
+        "max_rotation_eef_height_error": 2.6749462931408008e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.279999999993542,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 191,
+          "GRIP": 12,
+          "RETRACT": 191,
+          "ROTATE_RIGHT": 156,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 483
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1360,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025485865324614957,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23221944772222003,
+            0.040931288774221405,
+            0.31917498362975666
+          ],
+          [
+            0.21793209427850616,
+            -0.0456078877291538,
+            0.3389462693292599
+          ]
+        ],
+        "object_yaws": [
+          -0.1942088359573961,
+          0.05516778302459698
+        ],
+        "support_heights": [
+          0.00987498362975658,
+          0.029646269329259827
+        ],
+        "target_x": 0.23221944772222003,
+        "target_y": 0.040931288774221405,
+        "target_z": 0.31917498362975666,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 19,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3457287382662503,
+        "rotation_end_height": 0.3429602837408907,
+        "planned_transport_height": 0.34997845440053255,
+        "max_rotation_object_height_error": 0.0027687666353118923,
+        "max_rotation_eef_height_error": 9.389059717745951e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1087,
+        "precision_steps": 273,
+        "simulated_seconds": 27.199999999995804,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 171,
+          "GRIP": 12,
+          "RETRACT": 163,
+          "ROTATE_RIGHT": 133,
+          "EXTEND_LOWER": 200,
+          "PLACE": 20,
+          "RETURN_STAY": 411
+        }
+      }
+    },
+    {
+      "seed": 4003,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1509,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024727535682777897,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.21782414210673598,
+            -0.05433813459240669,
+            0.33104500844167567
+          ],
+          [
+            0.22444584166195244,
+            0.0862330081414569,
+            0.32765792698867563
+          ]
+        ],
+        "object_yaws": [
+          0.06790334709372017,
+          0.16895827351537668
+        ],
+        "support_heights": [
+          0.021745008441675612,
+          0.018357926988675572
+        ],
+        "target_x": 0.21782414210673598,
+        "target_y": -0.05433813459240669,
+        "target_z": 0.33104500844167567,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 22,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35728966373342674,
+        "rotation_end_height": 0.356609491936792,
+        "planned_transport_height": 0.36139374149237025,
+        "max_rotation_object_height_error": 0.0007000220957450454,
+        "max_rotation_eef_height_error": 4.3974608986308006e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.179999999994152,
+        "phase_steps": {
+          "RECOGNIZE": 307,
+          "OPEN": 13,
+          "REACH": 137,
+          "GRIP": 12,
+          "RETRACT": 173,
+          "ROTATE_RIGHT": 133,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 492
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1320,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025405309915582787,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.21782414210673598,
+            -0.05433813459240669,
+            0.33104500844167567
+          ],
+          [
+            0.22444584166195244,
+            0.0862330081414569,
+            0.32765792698867563
+          ]
+        ],
+        "object_yaws": [
+          0.06790334709372017,
+          0.16895827351537668
+        ],
+        "support_heights": [
+          0.021745008441675612,
+          0.018357926988675572
+        ],
+        "target_x": 0.21782414210673598,
+        "target_y": -0.05433813459240669,
+        "target_z": 0.33104500844167567,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 20,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35786755853659696,
+        "rotation_end_height": 0.3575618696755491,
+        "planned_transport_height": 0.3614400716593199,
+        "max_rotation_object_height_error": 0.0003435129610997456,
+        "max_rotation_eef_height_error": 4.571341594133971e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1051,
+        "precision_steps": 269,
+        "simulated_seconds": 26.399999999996247,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 267,
+          "OPEN": 13,
+          "REACH": 126,
+          "GRIP": 12,
+          "RETRACT": 148,
+          "ROTATE_RIGHT": 115,
+          "EXTEND_LOWER": 201,
+          "PLACE": 19,
+          "RETURN_STAY": 419
+        }
+      }
+    },
+    {
+      "seed": 4004,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1597,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002546267886502193,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23041124316326556,
+            0.07048675788696024,
+            0.3156342219662053
+          ],
+          [
+            0.22431499871101662,
+            -0.037782793088329075,
+            0.34607707329868775
+          ]
+        ],
+        "object_yaws": [
+          -0.1574243945106149,
+          0.07195506436404638
+        ],
+        "support_heights": [
+          0.006334221966205176,
+          0.03677707329868767
+        ],
+        "target_x": 0.22431499871101662,
+        "target_y": -0.037782793088329075,
+        "target_z": 0.34607707329868775,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 31,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3725402798901473,
+        "rotation_end_height": 0.3724850246602084,
+        "planned_transport_height": 0.37662935311602364,
+        "max_rotation_object_height_error": 7.048606593101914e-05,
+        "max_rotation_eef_height_error": 2.9435993353588152e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.939999999993177,
+        "phase_steps": {
+          "RECOGNIZE": 332,
+          "OPEN": 13,
+          "REACH": 183,
+          "GRIP": 12,
+          "RETRACT": 178,
+          "ROTATE_RIGHT": 137,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 501
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1396,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025520643173810365,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23041124316326556,
+            0.07048675788696024,
+            0.3156342219662053
+          ],
+          [
+            0.22431499871101662,
+            -0.037782793088329075,
+            0.34607707329868775
+          ]
+        ],
+        "object_yaws": [
+          -0.1574243945106149,
+          0.07195506436404638
+        ],
+        "support_heights": [
+          0.006334221966205176,
+          0.03677707329868767
+        ],
+        "target_x": 0.22431499871101662,
+        "target_y": -0.037782793088329075,
+        "target_z": 0.34607707329868775,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 28,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3721878345163499,
+        "rotation_end_height": 0.37216646707405493,
+        "planned_transport_height": 0.3764949320550324,
+        "max_rotation_object_height_error": 4.72832206692142e-05,
+        "max_rotation_eef_height_error": 2.548469498903083e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1116,
+        "precision_steps": 280,
+        "simulated_seconds": 27.919999999995404,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 287,
+          "OPEN": 13,
+          "REACH": 166,
+          "GRIP": 12,
+          "RETRACT": 154,
+          "ROTATE_RIGHT": 117,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 426
+        }
+      }
+    },
+    {
+      "seed": 4005,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1589,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002547635819001738,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.21986880711503068,
+            0.07018255832604389,
+            0.3388457377297387
+          ],
+          [
+            0.21886692202850944,
+            -0.04852587787558877,
+            0.3491189034978827
+          ]
+        ],
+        "object_yaws": [
+          0.12972456175780386,
+          0.20256534612479465
+        ],
+        "support_heights": [
+          0.029545737729738612,
+          0.03981890349788264
+        ],
+        "target_x": 0.21886692202850944,
+        "target_y": -0.04852587787558877,
+        "target_z": 0.3491189034978827,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 31,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.37500577479538133,
+        "rotation_end_height": 0.37414248547057427,
+        "planned_transport_height": 0.3798428904281594,
+        "max_rotation_object_height_error": 0.0008649698716108878,
+        "max_rotation_eef_height_error": 2.990715997563953e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.779999999993265,
+        "phase_steps": {
+          "RECOGNIZE": 332,
+          "OPEN": 13,
+          "REACH": 179,
+          "GRIP": 12,
+          "RETRACT": 173,
+          "ROTATE_RIGHT": 136,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 503
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1385,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025083303841186818,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.21986880711503068,
+            0.07018255832604389,
+            0.3388457377297387
+          ],
+          [
+            0.21886692202850944,
+            -0.04852587787558877,
+            0.3491189034978827
+          ]
+        ],
+        "object_yaws": [
+          0.12972456175780386,
+          0.20256534612479465
+        ],
+        "support_heights": [
+          0.029545737729738612,
+          0.03981890349788264
+        ],
+        "target_x": 0.21886692202850944,
+        "target_y": -0.04852587787558877,
+        "target_z": 0.3491189034978827,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 28,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.37564726808277293,
+        "rotation_end_height": 0.37253789676030513,
+        "planned_transport_height": 0.37980946880907523,
+        "max_rotation_object_height_error": 0.0031849010027154012,
+        "max_rotation_eef_height_error": 0.00011211123527421485,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1108,
+        "precision_steps": 277,
+        "simulated_seconds": 27.699999999995526,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 287,
+          "OPEN": 13,
+          "REACH": 161,
+          "GRIP": 12,
+          "RETRACT": 148,
+          "ROTATE_RIGHT": 116,
+          "EXTEND_LOWER": 200,
+          "PLACE": 20,
+          "RETURN_STAY": 428
+        }
+      }
+    },
+    {
+      "seed": 4006,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1568,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025372226504330273,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.2296651018501166,
+            0.05826781579102176,
+            0.3195588048087799
+          ],
+          [
+            0.22664739164526806,
+            -0.05889285654940733,
+            0.33823516441631035
+          ]
+        ],
+        "object_yaws": [
+          0.1848014645142678,
+          0.1712946197359413
+        ],
+        "support_heights": [
+          0.010258804808779848,
+          0.028935164416310277
+        ],
+        "target_x": 0.2296651018501166,
+        "target_y": 0.05826781579102176,
+        "target_z": 0.3195588048087799,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 22,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3457583747526752,
+        "rotation_end_height": 0.3457418550018816,
+        "planned_transport_height": 0.3499149738417011,
+        "max_rotation_object_height_error": 1.6883022732894215e-05,
+        "max_rotation_eef_height_error": 1.284986780258901e-06,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.359999999993498,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 189,
+          "GRIP": 12,
+          "RETRACT": 192,
+          "ROTATE_RIGHT": 161,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 483
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1361,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025737159278525846,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.2296651018501166,
+            0.05826781579102176,
+            0.3195588048087799
+          ],
+          [
+            0.22664739164526806,
+            -0.05889285654940733,
+            0.33823516441631035
+          ]
+        ],
+        "object_yaws": [
+          0.1848014645142678,
+          0.1712946197359413
+        ],
+        "support_heights": [
+          0.010258804808779848,
+          0.028935164416310277
+        ],
+        "target_x": 0.2296651018501166,
+        "target_y": 0.05826781579102176,
+        "target_z": 0.3195588048087799,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 19,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.34585768207633727,
+        "rotation_end_height": 0.3457891281048977,
+        "planned_transport_height": 0.3502695600997043,
+        "max_rotation_object_height_error": 6.901388528174346e-05,
+        "max_rotation_eef_height_error": 4.4189505616354374e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1088,
+        "precision_steps": 273,
+        "simulated_seconds": 27.219999999995792,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 169,
+          "GRIP": 12,
+          "RETRACT": 163,
+          "ROTATE_RIGHT": 136,
+          "EXTEND_LOWER": 200,
+          "PLACE": 20,
+          "RETURN_STAY": 411
+        }
+      }
+    },
+    {
+      "seed": 4007,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1507,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025285652466440324,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.2333115964692196,
+            0.08548012585670622,
+            0.3139407374936844
+          ],
+          [
+            0.2187142281468139,
+            -0.06016083232920638,
+            0.325893275853601
+          ]
+        ],
+        "object_yaws": [
+          -0.12977945080151512,
+          0.11907029920609874
+        ],
+        "support_heights": [
+          0.004640737493684344,
+          0.01659327585360095
+        ],
+        "target_x": 0.2187142281468139,
+        "target_y": -0.06016083232920638,
+        "target_z": 0.325893275853601,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35193966924206915,
+        "rotation_end_height": 0.34967044640868505,
+        "planned_transport_height": 0.3565212060900151,
+        "max_rotation_object_height_error": 0.002303528373950703,
+        "max_rotation_eef_height_error": 5.385857757195245e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.139999999994174,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 167,
+          "GRIP": 12,
+          "RETRACT": 174,
+          "ROTATE_RIGHT": 133,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 489
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1312,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025785539925713666,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.2333115964692196,
+            0.08548012585670622,
+            0.3139407374936844
+          ],
+          [
+            0.2187142281468139,
+            -0.06016083232920638,
+            0.325893275853601
+          ]
+        ],
+        "object_yaws": [
+          -0.12977945080151512,
+          0.11907029920609874
+        ],
+        "support_heights": [
+          0.004640737493684344,
+          0.01659327585360095
+        ],
+        "target_x": 0.2187142281468139,
+        "target_y": -0.06016083232920638,
+        "target_z": 0.325893275853601,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 18,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35243577863705505,
+        "rotation_end_height": 0.35015198809800135,
+        "planned_transport_height": 0.356784684183325,
+        "max_rotation_object_height_error": 0.0022845352254381446,
+        "max_rotation_eef_height_error": 0.000109878295166288,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1045,
+        "precision_steps": 267,
+        "simulated_seconds": 26.239999999996336,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 150,
+          "GRIP": 12,
+          "RETRACT": 149,
+          "ROTATE_RIGHT": 114,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 416
+        }
+      }
+    },
+    {
+      "seed": 4008,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1538,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002352492661898196,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.22823946675874937,
+            0.070645292391425,
+            0.33431993357186723
+          ],
+          [
+            0.21459438741316775,
+            -0.04064653787623064,
+            0.3452946676223667
+          ]
+        ],
+        "object_yaws": [
+          0.10002919565082116,
+          0.07893972607450783
+        ],
+        "support_heights": [
+          0.02501993357186717,
+          0.03599466762236665
+        ],
+        "target_x": 0.21459438741316775,
+        "target_y": -0.04064653787623064,
+        "target_z": 0.3452946676223667,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 24,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3712858939868203,
+        "rotation_end_height": 0.3712236135247363,
+        "planned_transport_height": 0.37582916490217316,
+        "max_rotation_object_height_error": 6.346931491074681e-05,
+        "max_rotation_eef_height_error": 3.2401077930066524e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.75999999999383,
+        "phase_steps": {
+          "RECOGNIZE": 322,
+          "OPEN": 13,
+          "REACH": 152,
+          "GRIP": 12,
+          "RETRACT": 163,
+          "ROTATE_RIGHT": 136,
+          "EXTEND_LOWER": 221,
+          "PLACE": 19,
+          "RETURN_STAY": 500
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1353,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025019042354705616,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.22823946675874937,
+            0.070645292391425,
+            0.33431993357186723
+          ],
+          [
+            0.21459438741316775,
+            -0.04064653787623064,
+            0.3452946676223667
+          ]
+        ],
+        "object_yaws": [
+          0.10002919565082116,
+          0.07893972607450783
+        ],
+        "support_heights": [
+          0.02501993357186717,
+          0.03599466762236665
+        ],
+        "target_x": 0.21459438741316775,
+        "target_y": -0.04064653787623064,
+        "target_z": 0.3452946676223667,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.37092706156342375,
+        "rotation_end_height": 0.37090486948893836,
+        "planned_transport_height": 0.3757556091814905,
+        "max_rotation_object_height_error": 3.6808943146948714e-05,
+        "max_rotation_eef_height_error": 8.153624296014517e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1081,
+        "precision_steps": 272,
+        "simulated_seconds": 27.05999999999588,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 287,
+          "OPEN": 13,
+          "REACH": 138,
+          "GRIP": 12,
+          "RETRACT": 140,
+          "ROTATE_RIGHT": 116,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 426
+        }
+      }
+    },
+    {
+      "seed": 4009,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1528,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002376050165868291,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 6,
+        "initial_object_positions": [
+          [
+            0.22220390047612962,
+            0.037498911511227626,
+            0.32762318306109056
+          ],
+          [
+            0.22859374965728377,
+            -0.06906428372494176,
+            0.32682589638735693
+          ]
+        ],
+        "object_yaws": [
+          0.08433303170370995,
+          0.005816395866042942
+        ],
+        "support_heights": [
+          0.018323183061090483,
+          0.01752589638735686
+        ],
+        "target_x": 0.22859374965728377,
+        "target_y": -0.06906428372494176,
+        "target_z": 0.32682589638735693,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 22,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 5
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3533588795910868,
+        "rotation_end_height": 0.353277596325026,
+        "planned_transport_height": 0.35745841506460174,
+        "max_rotation_object_height_error": 8.224852905980296e-05,
+        "max_rotation_eef_height_error": 1.569001577306217e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.55999999999394,
+        "phase_steps": {
+          "RECOGNIZE": 292,
+          "OPEN": 13,
+          "REACH": 156,
+          "GRIP": 12,
+          "RETRACT": 194,
+          "ROTATE_RIGHT": 130,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 489
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1335,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024917979039994383,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 6,
+        "initial_object_positions": [
+          [
+            0.22220390047612962,
+            0.037498911511227626,
+            0.32762318306109056
+          ],
+          [
+            0.22859374965728377,
+            -0.06906428372494176,
+            0.32682589638735693
+          ]
+        ],
+        "object_yaws": [
+          0.08433303170370995,
+          0.005816395866042942
+        ],
+        "support_heights": [
+          0.018323183061090483,
+          0.01752589638735686
+        ],
+        "target_x": 0.22859374965728377,
+        "target_y": -0.06906428372494176,
+        "target_z": 0.32682589638735693,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 20,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 5
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35295401787722497,
+        "rotation_end_height": 0.35295013962260785,
+        "planned_transport_height": 0.3573834221531495,
+        "max_rotation_object_height_error": 3.574511455534113e-05,
+        "max_rotation_eef_height_error": 6.784100476442401e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1057,
+        "precision_steps": 278,
+        "simulated_seconds": 26.69999999999608,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 252,
+          "OPEN": 13,
+          "REACH": 143,
+          "GRIP": 12,
+          "RETRACT": 166,
+          "ROTATE_RIGHT": 111,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 417
+        }
+      }
+    },
+    {
+      "seed": 4010,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1771,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.00239799534753734,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.21865631957535878,
+            0.07609067447272194,
+            0.3419017331055974
+          ],
+          [
+            0.22055403706231924,
+            -0.057490395748378706,
+            0.3403717705509246
+          ]
+        ],
+        "object_yaws": [
+          -0.16570832853050202,
+          0.1861953875664933
+        ],
+        "support_heights": [
+          0.03260173310559734,
+          0.03107177055092453
+        ],
+        "target_x": 0.21865631957535878,
+        "target_y": 0.07609067447272194,
+        "target_z": 0.3419017331055974,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 53,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.367955614904941,
+        "rotation_end_height": 0.36631640902691764,
+        "planned_transport_height": 0.37240727934746565,
+        "max_rotation_object_height_error": 0.0016400383773224059,
+        "max_rotation_eef_height_error": 3.0704055764774196e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 35.41999999999732,
+        "phase_steps": {
+          "RECOGNIZE": 412,
+          "OPEN": 13,
+          "REACH": 251,
+          "GRIP": 12,
+          "RETRACT": 179,
+          "ROTATE_RIGHT": 165,
+          "EXTEND_LOWER": 221,
+          "PLACE": 19,
+          "RETURN_STAY": 499
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1539,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025372398603439954,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.21865631957535878,
+            0.07609067447272194,
+            0.3419017331055974
+          ],
+          [
+            0.22055403706231924,
+            -0.057490395748378706,
+            0.3403717705509246
+          ]
+        ],
+        "object_yaws": [
+          -0.16570832853050202,
+          0.1861953875664933
+        ],
+        "support_heights": [
+          0.03260173310559734,
+          0.03107177055092453
+        ],
+        "target_x": 0.21865631957535878,
+        "target_y": 0.07609067447272194,
+        "target_z": 0.3419017331055974,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 46,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.36846319876944233,
+        "rotation_end_height": 0.36513081318289653,
+        "planned_transport_height": 0.3723967762343635,
+        "max_rotation_object_height_error": 0.003333582745863539,
+        "max_rotation_eef_height_error": 9.502326413657336e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1262,
+        "precision_steps": 277,
+        "simulated_seconds": 30.77999999999382,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 352,
+          "OPEN": 13,
+          "REACH": 222,
+          "GRIP": 12,
+          "RETRACT": 154,
+          "ROTATE_RIGHT": 140,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 425
+        }
+      }
+    },
+    {
+      "seed": 4011,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1789,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002512728751217018,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.2342340043948531,
+            0.06221736144761199,
+            0.3358661631038741
+          ],
+          [
+            0.2225001525039509,
+            -0.04543071595411534,
+            0.3481943687869101
+          ]
+        ],
+        "object_yaws": [
+          0.09145718983281886,
+          -0.10254045871586011
+        ],
+        "support_heights": [
+          0.026566163103874055,
+          0.03889436878691003
+        ],
+        "target_x": 0.2342340043948531,
+        "target_y": 0.06221736144761199,
+        "target_z": 0.3358661631038741,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 48,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.36190393138186594,
+        "rotation_end_height": 0.3618318899876008,
+        "planned_transport_height": 0.3665325069503695,
+        "max_rotation_object_height_error": 7.287483284873497e-05,
+        "max_rotation_eef_height_error": 1.169861847027942e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 35.77999999999776,
+        "phase_steps": {
+          "RECOGNIZE": 397,
+          "OPEN": 13,
+          "REACH": 260,
+          "GRIP": 12,
+          "RETRACT": 208,
+          "ROTATE_RIGHT": 161,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 496
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1544,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025003077704124042,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.2342340043948531,
+            0.06221736144761199,
+            0.3358661631038741
+          ],
+          [
+            0.2225001525039509,
+            -0.04543071595411534,
+            0.3481943687869101
+          ]
+        ],
+        "object_yaws": [
+          0.09145718983281886,
+          -0.10254045871586011
+        ],
+        "support_heights": [
+          0.026566163103874055,
+          0.03889436878691003
+        ],
+        "target_x": 0.2342340043948531,
+        "target_y": 0.06221736144761199,
+        "target_z": 0.3358661631038741,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 41,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3621221043981245,
+        "rotation_end_height": 0.36207180254382065,
+        "planned_transport_height": 0.365874545700713,
+        "max_rotation_object_height_error": 5.154375639365716e-05,
+        "max_rotation_eef_height_error": 1.5826565381626967e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1254,
+        "precision_steps": 290,
+        "simulated_seconds": 30.879999999993764,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 337,
+          "OPEN": 13,
+          "REACH": 228,
+          "GRIP": 12,
+          "RETRACT": 176,
+          "ROTATE_RIGHT": 137,
+          "EXTEND_LOWER": 201,
+          "PLACE": 19,
+          "RETURN_STAY": 421
+        }
+      }
+    },
+    {
+      "seed": 4012,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1550,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025112075015525834,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22149773037801015,
+            -0.04285448950444486,
+            0.3135026433486982
+          ],
+          [
+            0.22489064309406395,
+            0.057276118755148396,
+            0.32032228277296476
+          ]
+        ],
+        "object_yaws": [
+          0.10547888657570474,
+          0.1483916123332148
+        ],
+        "support_heights": [
+          0.004202643348698105,
+          0.01102228277296467
+        ],
+        "target_x": 0.22489064309406395,
+        "target_y": 0.057276118755148396,
+        "target_z": 0.32032228277296476,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.34641453667078276,
+        "rotation_end_height": 0.34638302967635093,
+        "planned_transport_height": 0.35091327049722876,
+        "max_rotation_object_height_error": 3.1821247166496924e-05,
+        "max_rotation_eef_height_error": 2.3884462284629038e-06,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.999999999993697,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 180,
+          "GRIP": 12,
+          "RETRACT": 184,
+          "ROTATE_RIGHT": 159,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 484
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1350,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002506276389016867,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22149773037801015,
+            -0.04285448950444486,
+            0.3135026433486982
+          ],
+          [
+            0.22489064309406395,
+            0.057276118755148396,
+            0.32032228277296476
+          ]
+        ],
+        "object_yaws": [
+          0.10547888657570474,
+          0.1483916123332148
+        ],
+        "support_heights": [
+          0.004202643348698105,
+          0.01102228277296467
+        ],
+        "target_x": 0.22489064309406395,
+        "target_y": 0.057276118755148396,
+        "target_z": 0.32032228277296476,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 19,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.34642698414699225,
+        "rotation_end_height": 0.3463784936123793,
+        "planned_transport_height": 0.35104781326614665,
+        "max_rotation_object_height_error": 4.891886601432471e-05,
+        "max_rotation_eef_height_error": 7.064257719457956e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1080,
+        "precision_steps": 270,
+        "simulated_seconds": 26.999999999995914,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 162,
+          "GRIP": 12,
+          "RETRACT": 157,
+          "ROTATE_RIGHT": 136,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 412
+        }
+      }
+    },
+    {
+      "seed": 4013,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1630,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002525720752650273,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22688466053135237,
+            -0.06977644077054691,
+            0.33151588802802723
+          ],
+          [
+            0.21351708864297908,
+            0.0767297595406498,
+            0.32095758543035124
+          ]
+        ],
+        "object_yaws": [
+          -0.10240147265519771,
+          0.11145645714421043
+        ],
+        "support_heights": [
+          0.022215888028027177,
+          0.011657585430351145
+        ],
+        "target_x": 0.22688466053135237,
+        "target_y": -0.06977644077054691,
+        "target_z": 0.33151588802802723,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 36,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3576502434085079,
+        "rotation_end_height": 0.3575797870197944,
+        "planned_transport_height": 0.36221085710476164,
+        "max_rotation_object_height_error": 7.115451152550634e-05,
+        "max_rotation_eef_height_error": 1.079470166692742e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 32.59999999999388,
+        "phase_steps": {
+          "RECOGNIZE": 352,
+          "OPEN": 13,
+          "REACH": 194,
+          "GRIP": 12,
+          "RETRACT": 193,
+          "ROTATE_RIGHT": 131,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 493
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1414,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024812022652029365,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22688466053135237,
+            -0.06977644077054691,
+            0.33151588802802723
+          ],
+          [
+            0.21351708864297908,
+            0.0767297595406498,
+            0.32095758543035124
+          ]
+        ],
+        "object_yaws": [
+          -0.10240147265519771,
+          0.11145645714421043
+        ],
+        "support_heights": [
+          0.022215888028027177,
+          0.011657585430351145
+        ],
+        "target_x": 0.22688466053135237,
+        "target_y": -0.06977644077054691,
+        "target_z": 0.33151588802802723,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 31,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3576661544039191,
+        "rotation_end_height": 0.35760267963128534,
+        "planned_transport_height": 0.36242522596600507,
+        "max_rotation_object_height_error": 6.751533468174475e-05,
+        "max_rotation_eef_height_error": 1.0607018272990043e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1134,
+        "precision_steps": 280,
+        "simulated_seconds": 28.279999999995205,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 297,
+          "OPEN": 13,
+          "REACH": 175,
+          "GRIP": 12,
+          "RETRACT": 164,
+          "ROTATE_RIGHT": 112,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 420
+        }
+      }
+    },
+    {
+      "seed": 4014,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1686,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025340618064108077,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 4,
+        "initial_object_positions": [
+          [
+            0.22883005577423762,
+            0.0826251069899343,
+            0.31213029129013586
+          ],
+          [
+            0.22425949133731063,
+            -0.041228654716351974,
+            0.3306035496990465
+          ]
+        ],
+        "object_yaws": [
+          -0.0199829762464951,
+          -0.18558354164608257
+        ],
+        "support_heights": [
+          0.0028302912901358025,
+          0.021303549699046385
+        ],
+        "target_x": 0.22883005577423762,
+        "target_y": 0.0826251069899343,
+        "target_z": 0.31213029129013586,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 40,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1,
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3386423566672953,
+        "rotation_end_height": 0.337160717848083,
+        "planned_transport_height": 0.34248946210622877,
+        "max_rotation_object_height_error": 0.0014820315561628328,
+        "max_rotation_eef_height_error": 4.477324831253515e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 33.719999999995245,
+        "phase_steps": {
+          "RECOGNIZE": 377,
+          "OPEN": 13,
+          "REACH": 202,
+          "GRIP": 12,
+          "RETRACT": 200,
+          "ROTATE_RIGHT": 166,
+          "EXTEND_LOWER": 220,
+          "PLACE": 20,
+          "RETURN_STAY": 476
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1495,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002539380035754598,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 4,
+        "initial_object_positions": [
+          [
+            0.22883005577423762,
+            0.0826251069899343,
+            0.31213029129013586
+          ],
+          [
+            0.22425949133731063,
+            -0.041228654716351974,
+            0.3306035496990465
+          ]
+        ],
+        "object_yaws": [
+          -0.0199829762464951,
+          -0.18558354164608257
+        ],
+        "support_heights": [
+          0.0028302912901358025,
+          0.021303549699046385
+        ],
+        "target_x": 0.22883005577423762,
+        "target_y": 0.0826251069899343,
+        "target_z": 0.31213029129013586,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 41,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1,
+          "overview_occlusion_or_fov": 2
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.33877377718967233,
+        "rotation_end_height": 0.3387282905751173,
+        "planned_transport_height": 0.3424894620963664,
+        "max_rotation_object_height_error": 4.560626191491002e-05,
+        "max_rotation_eef_height_error": 1.1132295671012482e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1222,
+        "precision_steps": 273,
+        "simulated_seconds": 29.899999999994307,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 352,
+          "OPEN": 13,
+          "REACH": 182,
+          "GRIP": 12,
+          "RETRACT": 171,
+          "ROTATE_RIGHT": 141,
+          "EXTEND_LOWER": 199,
+          "PLACE": 20,
+          "RETURN_STAY": 405
+        }
+      }
+    },
+    {
+      "seed": 4015,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1765,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025447618579210853,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.2220649730110827,
+            0.043870114275339,
+            0.34261445206966734
+          ],
+          [
+            0.22603314489816909,
+            -0.03749294373557752,
+            0.3205771246796962
+          ]
+        ],
+        "object_yaws": [
+          -0.1544663635529218,
+          -0.030178614141048443
+        ],
+        "support_heights": [
+          0.03331445206966725,
+          0.01127712467969609
+        ],
+        "target_x": 0.2220649730110827,
+        "target_y": 0.043870114275339,
+        "target_z": 0.34261445206966734,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 51,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1,
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.36874542029166885,
+        "rotation_end_height": 0.3673366483300593,
+        "planned_transport_height": 0.37324306268809454,
+        "max_rotation_object_height_error": 0.0014096918238687417,
+        "max_rotation_eef_height_error": 3.811657464070084e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 35.299999999997176,
+        "phase_steps": {
+          "RECOGNIZE": 412,
+          "OPEN": 13,
+          "REACH": 255,
+          "GRIP": 12,
+          "RETRACT": 175,
+          "ROTATE_RIGHT": 157,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 500
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 1,
+        "target_level": 2,
+        "steps": 1533,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025217033936525937,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 3,
+        "initial_object_positions": [
+          [
+            0.2220649730110827,
+            0.043870114275339,
+            0.34261445206966734
+          ],
+          [
+            0.22603314489816909,
+            -0.03749294373557752,
+            0.3205771246796962
+          ]
+        ],
+        "object_yaws": [
+          -0.1544663635529218,
+          -0.030178614141048443
+        ],
+        "support_heights": [
+          0.03331445206966725,
+          0.01127712467969609
+        ],
+        "target_x": 0.2220649730110827,
+        "target_y": 0.043870114275339,
+        "target_z": 0.34261445206966734,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 44,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1,
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.36923717727407324,
+        "rotation_end_height": 0.36806441492980335,
+        "planned_transport_height": 0.37328795380480534,
+        "max_rotation_object_height_error": 0.001174345850844305,
+        "max_rotation_eef_height_error": 0.00012355788216555919,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1256,
+        "precision_steps": 277,
+        "simulated_seconds": 30.659999999993886,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 352,
+          "OPEN": 13,
+          "REACH": 225,
+          "GRIP": 12,
+          "RETRACT": 150,
+          "ROTATE_RIGHT": 135,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 425
+        }
+      }
+    },
+    {
+      "seed": 4016,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1548,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002395518681478673,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22534364450237188,
+            0.054909457928563554,
+            0.3307709944747692
+          ],
+          [
+            0.21959567551242545,
+            -0.03876082916309026,
+            0.317234094179751
+          ]
+        ],
+        "object_yaws": [
+          -0.007486818565332514,
+          0.05462048565086765
+        ],
+        "support_heights": [
+          0.02147099447476913,
+          0.007934094179750955
+        ],
+        "target_x": 0.21959567551242545,
+        "target_y": -0.03876082916309026,
+        "target_z": 0.317234094179751,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 23,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3435027560655825,
+        "rotation_end_height": 0.3434088778083428,
+        "planned_transport_height": 0.3480171314589061,
+        "max_rotation_object_height_error": 9.915234191554267e-05,
+        "max_rotation_eef_height_error": 6.974306564822008e-06,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 30.95999999999372,
+        "phase_steps": {
+          "RECOGNIZE": 277,
+          "OPEN": 13,
+          "REACH": 214,
+          "GRIP": 12,
+          "RETRACT": 173,
+          "ROTATE_RIGHT": 137,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 481
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1347,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024834982673625325,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.22534364450237188,
+            0.054909457928563554,
+            0.3307709944747692
+          ],
+          [
+            0.21959567551242545,
+            -0.03876082916309026,
+            0.317234094179751
+          ]
+        ],
+        "object_yaws": [
+          -0.007486818565332514,
+          0.05462048565086765
+        ],
+        "support_heights": [
+          0.02147099447476913,
+          0.007934094179750955
+        ],
+        "target_x": 0.21959567551242545,
+        "target_y": -0.03876082916309026,
+        "target_z": 0.317234094179751,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 20,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "unreachable": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3434385079253061,
+        "rotation_end_height": 0.3433372184274901,
+        "planned_transport_height": 0.34770491614142807,
+        "max_rotation_object_height_error": 0.0001016300482784005,
+        "max_rotation_eef_height_error": 4.58227530375499e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1082,
+        "precision_steps": 265,
+        "simulated_seconds": 26.939999999995948,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 237,
+          "OPEN": 13,
+          "REACH": 190,
+          "GRIP": 12,
+          "RETRACT": 148,
+          "ROTATE_RIGHT": 118,
+          "EXTEND_LOWER": 200,
+          "PLACE": 19,
+          "RETURN_STAY": 410
+        }
+      }
+    },
+    {
+      "seed": 4017,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1592,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0025166029267854793,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 5,
+        "initial_object_positions": [
+          [
+            0.21914771253175896,
+            0.06188563071472519,
+            0.3282645728562534
+          ],
+          [
+            0.22150026426574565,
+            -0.06323992350489112,
+            0.31632476597549636
+          ]
+        ],
+        "object_yaws": [
+          0.19701191855809613,
+          -0.18681642746346694
+        ],
+        "support_heights": [
+          0.018964572856253328,
+          0.007024765975496256
+        ],
+        "target_x": 0.22150026426574565,
+        "target_y": -0.06323992350489112,
+        "target_z": 0.31632476597549636,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 21,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 4
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.34218577347621526,
+        "rotation_end_height": 0.34217735095090474,
+        "planned_transport_height": 0.34713894807532836,
+        "max_rotation_object_height_error": 1.1551648551655358e-05,
+        "max_rotation_eef_height_error": 1.1695912089104699e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.839999999993232,
+        "phase_steps": {
+          "RECOGNIZE": 357,
+          "OPEN": 13,
+          "REACH": 176,
+          "GRIP": 12,
+          "RETRACT": 181,
+          "ROTATE_RIGHT": 131,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 481
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1387,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002504552214859222,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 5,
+        "initial_object_positions": [
+          [
+            0.21914771253175896,
+            0.06188563071472519,
+            0.3282645728562534
+          ],
+          [
+            0.22150026426574565,
+            -0.06323992350489112,
+            0.31632476597549636
+          ]
+        ],
+        "object_yaws": [
+          0.19701191855809613,
+          -0.18681642746346694
+        ],
+        "support_heights": [
+          0.018964572856253328,
+          0.007024765975496256
+        ],
+        "target_x": 0.22150026426574565,
+        "target_y": -0.06323992350489112,
+        "target_z": 0.31632476597549636,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 19,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 4
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3425800917708813,
+        "rotation_end_height": 0.34255396841198027,
+        "planned_transport_height": 0.34644358078802007,
+        "max_rotation_object_height_error": 2.6386954299628673e-05,
+        "max_rotation_eef_height_error": 9.445155458698284e-06,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1120,
+        "precision_steps": 267,
+        "simulated_seconds": 27.739999999995504,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 307,
+          "OPEN": 13,
+          "REACH": 158,
+          "GRIP": 12,
+          "RETRACT": 156,
+          "ROTATE_RIGHT": 112,
+          "EXTEND_LOWER": 200,
+          "PLACE": 20,
+          "RETURN_STAY": 409
+        }
+      }
+    },
+    {
+      "seed": 4018,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1673,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0023483963235766104,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.23168094642726006,
+            0.06844980551201396,
+            0.31003877179371464
+          ],
+          [
+            0.23664609968141848,
+            -0.05184867220568249,
+            0.33108238506164905
+          ]
+        ],
+        "object_yaws": [
+          0.14357786448935297,
+          -0.14157737038359366
+        ],
+        "support_heights": [
+          0.0007387717937145811,
+          0.021782385061648996
+        ],
+        "target_x": 0.23664609968141848,
+        "target_y": -0.05184867220568249,
+        "target_z": 0.33108238506164905,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 37,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35730819642579864,
+        "rotation_end_height": 0.3573019541357647,
+        "planned_transport_height": 0.3618810987205058,
+        "max_rotation_object_height_error": 6.968583675548423e-06,
+        "max_rotation_eef_height_error": 7.1094651638570205e-06,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 33.45999999999493,
+        "phase_steps": {
+          "RECOGNIZE": 362,
+          "OPEN": 13,
+          "REACH": 212,
+          "GRIP": 12,
+          "RETRACT": 206,
+          "ROTATE_RIGHT": 134,
+          "EXTEND_LOWER": 222,
+          "PLACE": 20,
+          "RETURN_STAY": 492
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1461,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.0024909279848984683,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 2,
+        "initial_object_positions": [
+          [
+            0.23168094642726006,
+            0.06844980551201396,
+            0.31003877179371464
+          ],
+          [
+            0.23664609968141848,
+            -0.05184867220568249,
+            0.33108238506164905
+          ]
+        ],
+        "object_yaws": [
+          0.14357786448935297,
+          -0.14157737038359366
+        ],
+        "support_heights": [
+          0.0007387717937145811,
+          0.021782385061648996
+        ],
+        "target_x": 0.23664609968141848,
+        "target_y": -0.05184867220568249,
+        "target_z": 0.33108238506164905,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 31,
+        "live_rgb_replans": 0,
+        "layout_rejections": {
+          "overview_occlusion_or_fov": 1
+        },
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.35734131602533853,
+        "rotation_end_height": 0.3573398158539675,
+        "planned_transport_height": 0.3607977827419266,
+        "max_rotation_object_height_error": 2.1690303875609995e-05,
+        "max_rotation_eef_height_error": 1.035570398627561e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1171,
+        "precision_steps": 290,
+        "simulated_seconds": 29.219999999994684,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 312,
+          "OPEN": 13,
+          "REACH": 191,
+          "GRIP": 12,
+          "RETRACT": 177,
+          "ROTATE_RIGHT": 116,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 419
+        }
+      }
+    },
+    {
+      "seed": 4019,
+      "baseline": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1571,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002324663280180006,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v5",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23374114031522794,
+            -0.03663406743733625,
+            0.3462040128285569
+          ],
+          [
+            0.22270903017573937,
+            0.056369198663806463,
+            0.3437659453991429
+          ]
+        ],
+        "object_yaws": [
+          0.0703593371671612,
+          0.20019463265203002
+        ],
+        "support_heights": [
+          0.03690401282855682,
+          0.034465945399142814
+        ],
+        "target_x": 0.22270903017573937,
+        "target_y": 0.056369198663806463,
+        "target_z": 0.3437659453991429,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 24,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.3699151605609297,
+        "rotation_end_height": 0.3698610363256899,
+        "planned_transport_height": 0.37432613078323407,
+        "max_rotation_object_height_error": 6.382940529120473e-05,
+        "max_rotation_eef_height_error": 2.0197723733794692e-05,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "simulated_seconds": 31.419999999993465,
+        "phase_steps": {
+          "RECOGNIZE": 302,
+          "OPEN": 13,
+          "REACH": 163,
+          "GRIP": 12,
+          "RETRACT": 181,
+          "ROTATE_RIGHT": 160,
+          "EXTEND_LOWER": 221,
+          "PLACE": 20,
+          "RETURN_STAY": 499
+        }
+      },
+      "faster": {
+        "is_success": true,
+        "phase": "RETURN_STAY",
+        "phase_index": 8,
+        "max_phase": 8,
+        "waypoint": 4,
+        "target_id": 2,
+        "target_level": 2,
+        "steps": 1371,
+        "failure_reason": "",
+        "bilateral_contact": false,
+        "deck_contact": true,
+        "collision_depth": 0.0,
+        "grasped": true,
+        "placed": true,
+        "stay_error": 0.002540714657114531,
+        "phase_history": [
+          "RECOGNIZE",
+          "OPEN",
+          "REACH",
+          "GRIP",
+          "RETRACT",
+          "ROTATE_RIGHT",
+          "EXTEND_LOWER",
+          "PLACE",
+          "RETURN_STAY"
+        ],
+        "perception_mode": "rgb_corner_pnp_pose_surrogate",
+        "model_version": "omx_turtlebot3_v6",
+        "base_fixed": true,
+        "object_count": 2,
+        "active_shelf_level": 2,
+        "marker_ids": [
+          1,
+          2
+        ],
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layout_attempts": 1,
+        "initial_object_positions": [
+          [
+            0.23374114031522794,
+            -0.03663406743733625,
+            0.3462040128285569
+          ],
+          [
+            0.22270903017573937,
+            0.056369198663806463,
+            0.3437659453991429
+          ]
+        ],
+        "object_yaws": [
+          0.0703593371671612,
+          0.20019463265203002
+        ],
+        "support_heights": [
+          0.03690401282855682,
+          0.034465945399142814
+        ],
+        "target_x": 0.22270903017573937,
+        "target_y": 0.056369198663806463,
+        "target_z": 0.3437659453991429,
+        "overview_confirmed": true,
+        "distinct_overview_frames": 3,
+        "target_view_frames": 5,
+        "recognition_stage": "TARGET",
+        "close_range_target_rgb_updates": 20,
+        "live_rgb_replans": 0,
+        "layout_rejections": {},
+        "mission_history": [
+          "RECOGNIZE_BOTH",
+          "REOBSERVE_TARGET",
+          "MANIPULATE"
+        ],
+        "rotation_complete": true,
+        "rotation_start_height": 0.36973547212582447,
+        "rotation_end_height": 0.36962576479516546,
+        "planned_transport_height": 0.3743727888179319,
+        "max_rotation_object_height_error": 0.00011120617030380142,
+        "max_rotation_eef_height_error": 1.7951842013919084e-05,
+        "speed_multiplier": 1.2,
+        "commanded_joint_step": 0.0144,
+        "accelerated_steps": 1091,
+        "precision_steps": 280,
+        "simulated_seconds": 27.41999999999568,
+        "phase_changed": false,
+        "waypoint_changed": false,
+        "phase_steps": {
+          "RECOGNIZE": 257,
+          "OPEN": 13,
+          "REACH": 151,
+          "GRIP": 12,
+          "RETRACT": 155,
+          "ROTATE_RIGHT": 136,
+          "EXTEND_LOWER": 201,
+          "PLACE": 20,
+          "RETURN_STAY": 426
+        }
+      }
+    }
+  ]
+}

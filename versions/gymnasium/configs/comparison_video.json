@@ -1,0 +1,65 @@
+{
+  "comparison": {
+    "status": "edited_from_operator_identified_hardware_footage",
+    "output_directory": "video/comparison",
+    "left": {
+      "controller_id": "mp_control_rule_based",
+      "label": "Rule-based: mp_control",
+      "implementation": "mp_control/mp_control_node",
+      "learned_policy_enabled": false,
+      "source": "video/original/KakaoTalk_20260616_151305719.mp4",
+      "youtube": "https://youtu.be/wjoOCyJBLjs"
+    },
+    "right": {
+      "controller_id": "mp_control_v6_ppo_residual",
+      "label": "RL: mp_control + PPO v6",
+      "implementation": "mp_control/mp_control_node + omx_turtlebot3_control_cpp/ros_policy_relay_cpp",
+      "learned_policy_enabled": true,
+      "actor": "data/existing/v6_export/actor.onnx",
+      "sources": [
+        "video/original/KakaoTalk_20261124_053926695.mp4",
+        "video/original/KakaoTalk_20261124_102736920.mp4"
+      ]
+    },
+    "timing": "Original playback speed. Visually aligned at object lift. Freeze ended excerpts.",
+    "existing_clip_pairing_verified": false,
+    "mujoco_zero_action_is_actual_mp_control": false,
+    "controller_identity_verified_by_operator": true,
+    "matched_initial_conditions_verified": false,
+    "edit_config": "configs/physical_video_edit.json",
+    "hardware_video": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+    "command_replay": "video/comparison/mp_control_vs_ppo_robot_commands.mp4",
+    "desired_controlled_experiment_conditions": [
+      "environment and robot geometry",
+      "initial arm pose and object poses",
+      "selected object ID",
+      "camera calibration and perception input",
+      "mp_control trajectory profile and speed limits",
+      "start and completion definitions",
+      "camera view and video playback rate"
+    ]
+  },
+  "mujoco_demo": {
+    "source_root": "source/omx_train_ws",
+    "model": "data/existing/v6_training/omx_turtlebot3_v6.zip",
+    "config": "source/omx_train_ws/configs/omx_turtlebot3_v6.yaml",
+    "seed": 8000,
+    "deterministic": true,
+    "video_directory": "video/mujoco",
+    "image_directory": "image/mujoco",
+    "data_directory": "data/runs",
+    "fps": 25,
+    "viewer_camera": {
+      "lookat": [
+        0.02,
+        -0.08,
+        0.22
+      ],
+      "distance": 1.05,
+      "azimuth": 45,
+      "elevation": -26
+    },
+    "label": "MuJoCo simulation: PPO v6",
+    "episode_selection": "Previously observed successful seed, selected for demonstration; not a success-rate estimate"
+  }
+}

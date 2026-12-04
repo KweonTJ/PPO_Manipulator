@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-03T19:25:56.402259+00:00",
+  "environment": "OMXShelf-v0",
+  "model_count": 12,
+  "total_new_steps": 2408448,
+  "source_sha256": {
+    "omx_turtlebot3_shelf_env.py": "22fe0ce0eb2faf969fe1e05b25babafacb20dbd99f2f8fe3902f3b55d81de9cc",
+    "omx_turtlebot3_v1_env.py": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+    "omx_turtlebot3_v2_env.py": "72aee5c6420f7950281fbd9aa4da2438dae2897d4a38623c95781397d4d5c9db",
+    "omx_turtlebot3_v3_env.py": "7c52dd364983acbda1f7ebb45cdd9f3f5c83f3be7b7aa36a21b9bca84286652d",
+    "omx_turtlebot3_v4_env.py": "3074859fbe0787e037afa50db18b699b8e15d8e8ff98b4139b058db8cba9d57a",
+    "omx_turtlebot3_v5_env.py": "ec77f16f01ca38cdcab3a024ece01c0438861b111e083639897e3081ed82daa0",
+    "omx_turtlebot3_v6_env.py": "c9b32bff138e788b6caf84a75de3de3a47fbc7f67db8d3d732da648a74b02953"
+  },
+  "scene_sha256": "3910c3c935bc7849f3166708008cd4f7a14ed235832b4048f42df70d492fb43b",
+  "config_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+  "workers": 8,
+  "packages": {
+    "gym": "0.26.2",
+    "gymnasium": "1.3.0",
+    "mujoco": "3.10.0",
+    "stable-baselines3": "2.9.0",
+    "torch": "2.13.0",
+    "numpy": "2.4.6",
+    "opencv-python": "5.0.0.93"
+  },
+  "restarts_utc": [
+    "2026-12-03T19:41:47.234829+00:00"
+  ],
+  "finished_utc": "2026-12-03T19:54:12.962493+00:00"
+}

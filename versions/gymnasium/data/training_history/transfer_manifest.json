@@ -1,0 +1,809 @@
+{
+  "created_utc": "2026-11-28T10:13:02.292509+00:00",
+  "verification": "source_destination_file_list_bytes_sha256_match",
+  "files": 89,
+  "bytes": 5129255,
+  "records": [
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/config.yaml",
+      "source_bytes": 1797,
+      "destination_bytes": 1797,
+      "source_sha256": "e5b6c3461a49366208daf8dc34b44cec9e3ba508a8394b048142cd9ae676ffe6",
+      "destination_sha256": "e5b6c3461a49366208daf8dc34b44cec9e3ba508a8394b048142cd9ae676ffe6",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/env_0.monitor.csv",
+      "source_bytes": 4010,
+      "destination_bytes": 4010,
+      "source_sha256": "ed4a966bde5e75bd1e76dcfd3a825a2ccb6da6f5b6fd03556601aab65627ba32",
+      "destination_sha256": "ed4a966bde5e75bd1e76dcfd3a825a2ccb6da6f5b6fd03556601aab65627ba32",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/env_1.monitor.csv",
+      "source_bytes": 4050,
+      "destination_bytes": 4050,
+      "source_sha256": "8ce64def70c370faad10ed4838aaf3749c37b03ba9d71105b84678be24a6dbdd",
+      "destination_sha256": "8ce64def70c370faad10ed4838aaf3749c37b03ba9d71105b84678be24a6dbdd",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/env_2.monitor.csv",
+      "source_bytes": 4006,
+      "destination_bytes": 4006,
+      "source_sha256": "9ff446ab05070065b40bd9d3e0c0c0fcd12f5c8ee55d776b9331811420af28fc",
+      "destination_sha256": "9ff446ab05070065b40bd9d3e0c0c0fcd12f5c8ee55d776b9331811420af28fc",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/env_3.monitor.csv",
+      "source_bytes": 4006,
+      "destination_bytes": 4006,
+      "source_sha256": "dd97eacbedb6761746e0998e2f8961e02b1466b43fed0b609b968cf43460eb25",
+      "destination_sha256": "dd97eacbedb6761746e0998e2f8961e02b1466b43fed0b609b968cf43460eb25",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/launcher.json",
+      "source_bytes": 525,
+      "destination_bytes": 525,
+      "source_sha256": "ea1da62da729a21d4a08ed7482cec7215351ab7b7c68cd4be7b1eaa2735ed62b",
+      "destination_sha256": "ea1da62da729a21d4a08ed7482cec7215351ab7b7c68cd4be7b1eaa2735ed62b",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/metadata.json",
+      "source_bytes": 3841,
+      "destination_bytes": 3841,
+      "source_sha256": "88a6f1a8bf2a47b6242285dbe64383e926b45bd5f1b1008f472edb5b782c4333",
+      "destination_sha256": "88a6f1a8bf2a47b6242285dbe64383e926b45bd5f1b1008f472edb5b782c4333",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/metrics/events.out.tfevents.1791942298.ktj.294131.0",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/metrics/events.out.tfevents.1791942298.ktj.294131.0",
+      "source_bytes": 194588,
+      "destination_bytes": 194588,
+      "source_sha256": "9d5060111589af3035c7de42611d770894093400f46109a9e4cc5273315fd46e",
+      "destination_sha256": "9d5060111589af3035c7de42611d770894093400f46109a9e4cc5273315fd46e",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/metrics/progress.csv",
+      "source_bytes": 51266,
+      "destination_bytes": 51266,
+      "source_sha256": "717ed936bdfd26bd74cb6195e67c1573d46ff72e71177ae3b9eb1e12f491f83e",
+      "destination_sha256": "717ed936bdfd26bd74cb6195e67c1573d46ff72e71177ae3b9eb1e12f491f83e",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/status.json",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/status.json",
+      "source_bytes": 308,
+      "destination_bytes": 308,
+      "source_sha256": "900f4f99a13a24f967d2afe98aed09912f3b3a1a0c893152d854fdcc4c24bea0",
+      "destination_sha256": "900f4f99a13a24f967d2afe98aed09912f3b3a1a0c893152d854fdcc4c24bea0",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3/20261014_104453_658121/training.log",
+      "destination": "data/training_history/omx_turtlebot3/20261014_104453_658121/training.log",
+      "source_bytes": 237113,
+      "destination_bytes": 237113,
+      "source_sha256": "a90034826731850928d0b0802944b7782aff8812bc548016b7d921947859d709",
+      "destination_sha256": "a90034826731850928d0b0802944b7782aff8812bc548016b7d921947859d709",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/config.yaml",
+      "source_bytes": 1943,
+      "destination_bytes": 1943,
+      "source_sha256": "b863bc2b515ab4c96025196474d75d99e5c623e1d365ef75b8409f136c3a059d",
+      "destination_sha256": "b863bc2b515ab4c96025196474d75d99e5c623e1d365ef75b8409f136c3a059d",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/env_0.monitor.csv",
+      "source_bytes": 3444,
+      "destination_bytes": 3444,
+      "source_sha256": "863ca666ed2d50f15fb81081fdc00fb5b051e7d2484a96c29642860512c034e4",
+      "destination_sha256": "863ca666ed2d50f15fb81081fdc00fb5b051e7d2484a96c29642860512c034e4",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/env_1.monitor.csv",
+      "source_bytes": 3490,
+      "destination_bytes": 3490,
+      "source_sha256": "3f82ddfb1d3af88275a636e1476d25b97c3346ac44d0489c58f20acf033b3db4",
+      "destination_sha256": "3f82ddfb1d3af88275a636e1476d25b97c3346ac44d0489c58f20acf033b3db4",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/env_2.monitor.csv",
+      "source_bytes": 3508,
+      "destination_bytes": 3508,
+      "source_sha256": "e13b7196d7602c8eeafb22d6f077abea196aa375818f8c25b833d377d29353d0",
+      "destination_sha256": "e13b7196d7602c8eeafb22d6f077abea196aa375818f8c25b833d377d29353d0",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/env_3.monitor.csv",
+      "source_bytes": 3494,
+      "destination_bytes": 3494,
+      "source_sha256": "6eb663e7f203ce0894abd60a99fbd67992864bb2aa01261a7bdeef77f33459f3",
+      "destination_sha256": "6eb663e7f203ce0894abd60a99fbd67992864bb2aa01261a7bdeef77f33459f3",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/launcher.json",
+      "source_bytes": 479,
+      "destination_bytes": 479,
+      "source_sha256": "54fbd5a1d47add0ed24890f139c3dd93768b0597089f105b7b4c2cfa4e3bc7b1",
+      "destination_sha256": "54fbd5a1d47add0ed24890f139c3dd93768b0597089f105b7b4c2cfa4e3bc7b1",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/metadata.json",
+      "source_bytes": 4943,
+      "destination_bytes": 4943,
+      "source_sha256": "950fc3b3700c3b435ad5188b8d67076e0a3366b1a5691238edd8ce0d1ec4a48d",
+      "destination_sha256": "950fc3b3700c3b435ad5188b8d67076e0a3366b1a5691238edd8ce0d1ec4a48d",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/metrics/events.out.tfevents.1791946109.ktj.350841.0",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/metrics/events.out.tfevents.1791946109.ktj.350841.0",
+      "source_bytes": 194588,
+      "destination_bytes": 194588,
+      "source_sha256": "2b75a40b26547ef8ce880af1df49d903dfed4b3bb02a176a171dc9ba44a559e9",
+      "destination_sha256": "2b75a40b26547ef8ce880af1df49d903dfed4b3bb02a176a171dc9ba44a559e9",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/metrics/progress.csv",
+      "source_bytes": 52005,
+      "destination_bytes": 52005,
+      "source_sha256": "42e105f798b15d049a9e611819dc9477059652c6179d8f36837a16296843577c",
+      "destination_sha256": "42e105f798b15d049a9e611819dc9477059652c6179d8f36837a16296843577c",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/status.json",
+      "source_bytes": 624,
+      "destination_bytes": 624,
+      "source_sha256": "79569f5df2b0677b3bf25f568b7ee13a3086707d481487728402e8346060f8b4",
+      "destination_sha256": "79569f5df2b0677b3bf25f568b7ee13a3086707d481487728402e8346060f8b4",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v1/20261014_114824_316953/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v1/20261014_114824_316953/training.log",
+      "source_bytes": 237369,
+      "destination_bytes": 237369,
+      "source_sha256": "a53406f5bc4d6e89bb138038b58fd03b62d0ea238a633c90dfbc65048c769062",
+      "destination_sha256": "a53406f5bc4d6e89bb138038b58fd03b62d0ea238a633c90dfbc65048c769062",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/config.yaml",
+      "source_bytes": 2532,
+      "destination_bytes": 2532,
+      "source_sha256": "a9952dabed71ada8ff32783408cb639c66d30cd4fb71b014a97ef74c0ba7e232",
+      "destination_sha256": "a9952dabed71ada8ff32783408cb639c66d30cd4fb71b014a97ef74c0ba7e232",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/env_0.monitor.csv",
+      "source_bytes": 339,
+      "destination_bytes": 339,
+      "source_sha256": "4704b55c4c1e5c86f5691e8a8883073ead8a2cba224e6bdc395a8ce59abe71ff",
+      "destination_sha256": "4704b55c4c1e5c86f5691e8a8883073ead8a2cba224e6bdc395a8ce59abe71ff",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/env_1.monitor.csv",
+      "source_bytes": 339,
+      "destination_bytes": 339,
+      "source_sha256": "d3deda42b74f009184aeeae7eddd43c13e638237f484e893d0e82fe230236e12",
+      "destination_sha256": "d3deda42b74f009184aeeae7eddd43c13e638237f484e893d0e82fe230236e12",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/env_2.monitor.csv",
+      "source_bytes": 339,
+      "destination_bytes": 339,
+      "source_sha256": "b42128c2b3db54f5fc4242d5515e796812ded1a0fdd9cf6689614737fc8b6cb1",
+      "destination_sha256": "b42128c2b3db54f5fc4242d5515e796812ded1a0fdd9cf6689614737fc8b6cb1",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/env_3.monitor.csv",
+      "source_bytes": 338,
+      "destination_bytes": 338,
+      "source_sha256": "03f8552049951a7ddbe0133b6d690b1e27b003ce1d6cd0c7cccb2a632f0cb83b",
+      "destination_sha256": "03f8552049951a7ddbe0133b6d690b1e27b003ce1d6cd0c7cccb2a632f0cb83b",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/launcher.json",
+      "source_bytes": 536,
+      "destination_bytes": 536,
+      "source_sha256": "37b4d7d099510ef5e9eed9557be201bff2ed8610154cc70a2feeb2dd5e73b250",
+      "destination_sha256": "37b4d7d099510ef5e9eed9557be201bff2ed8610154cc70a2feeb2dd5e73b250",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/metadata.json",
+      "source_bytes": 6091,
+      "destination_bytes": 6091,
+      "source_sha256": "c5f4cacc98448330a8d4e88e861696c091c16767721f9917f169880862eb6e94",
+      "destination_sha256": "c5f4cacc98448330a8d4e88e861696c091c16767721f9917f169880862eb6e94",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/metrics/events.out.tfevents.1792516750.ktj.13429.0",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/metrics/events.out.tfevents.1792516750.ktj.13429.0",
+      "source_bytes": 9277,
+      "destination_bytes": 9277,
+      "source_sha256": "84c0fd2c723cab1cafe1b1587fac893660a3dc435615549022afdec122741cb8",
+      "destination_sha256": "84c0fd2c723cab1cafe1b1587fac893660a3dc435615549022afdec122741cb8",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/metrics/progress.csv",
+      "source_bytes": 2696,
+      "destination_bytes": 2696,
+      "source_sha256": "a30b207c5d967981a201ee73990afd20fda37c5ff93eeb22b66ba42120b4bcc2",
+      "destination_sha256": "a30b207c5d967981a201ee73990afd20fda37c5ff93eeb22b66ba42120b4bcc2",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/status.json",
+      "source_bytes": 543,
+      "destination_bytes": 543,
+      "source_sha256": "8c29fc095c1c4fc5b749502a000159c9eb7a34b520c316c213b5372c35449012",
+      "destination_sha256": "8c29fc095c1c4fc5b749502a000159c9eb7a34b520c316c213b5372c35449012",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_021906_452970/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_021906_452970/training.log",
+      "source_bytes": 14673,
+      "destination_bytes": 14673,
+      "source_sha256": "2cf15c0d7d90fa6161473691e6e7e06b84f3f0f79a5c1e5018a179a3ec776b89",
+      "destination_sha256": "2cf15c0d7d90fa6161473691e6e7e06b84f3f0f79a5c1e5018a179a3ec776b89",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/config.yaml",
+      "source_bytes": 2532,
+      "destination_bytes": 2532,
+      "source_sha256": "a9952dabed71ada8ff32783408cb639c66d30cd4fb71b014a97ef74c0ba7e232",
+      "destination_sha256": "a9952dabed71ada8ff32783408cb639c66d30cd4fb71b014a97ef74c0ba7e232",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/env_0.monitor.csv",
+      "source_bytes": 4508,
+      "destination_bytes": 4508,
+      "source_sha256": "c9f9757d3dc5523674affc2adff462f48a7ce70c300e29c8d459e56f5b298013",
+      "destination_sha256": "c9f9757d3dc5523674affc2adff462f48a7ce70c300e29c8d459e56f5b298013",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/env_1.monitor.csv",
+      "source_bytes": 4493,
+      "destination_bytes": 4493,
+      "source_sha256": "a1609173ae5195cf851e5151124e16b98ec47a321ef5788bcb61caa8abe967fd",
+      "destination_sha256": "a1609173ae5195cf851e5151124e16b98ec47a321ef5788bcb61caa8abe967fd",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/env_2.monitor.csv",
+      "source_bytes": 4497,
+      "destination_bytes": 4497,
+      "source_sha256": "daa09392ca215ec3c2b4f71eb4a24473e3e9a87d5a7e03d0a87b1c7d03b10df4",
+      "destination_sha256": "daa09392ca215ec3c2b4f71eb4a24473e3e9a87d5a7e03d0a87b1c7d03b10df4",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/env_3.monitor.csv",
+      "source_bytes": 4501,
+      "destination_bytes": 4501,
+      "source_sha256": "7484c5e698903483feddc6ffeb3a5795f9596f44679c3b974448e0c1953b9667",
+      "destination_sha256": "7484c5e698903483feddc6ffeb3a5795f9596f44679c3b974448e0c1953b9667",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/launcher.json",
+      "source_bytes": 536,
+      "destination_bytes": 536,
+      "source_sha256": "75abb7e12f4cff779c7bd59f2e19729d96e410ec7f0e6090714da0601115f514",
+      "destination_sha256": "75abb7e12f4cff779c7bd59f2e19729d96e410ec7f0e6090714da0601115f514",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/metadata.json",
+      "source_bytes": 6321,
+      "destination_bytes": 6321,
+      "source_sha256": "d0761ef0c9d0fcdad8e2685b0dc2556d89dfe66a9fa7969c9583e84e64c36896",
+      "destination_sha256": "d0761ef0c9d0fcdad8e2685b0dc2556d89dfe66a9fa7969c9583e84e64c36896",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/metrics/events.out.tfevents.1792516895.ktj.15093.0",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/metrics/events.out.tfevents.1792516895.ktj.15093.0",
+      "source_bytes": 194413,
+      "destination_bytes": 194413,
+      "source_sha256": "97e072ab352f6c40a246f4bf37eba7a4c368b0eb552b18d6b4910f6088f5148c",
+      "destination_sha256": "97e072ab352f6c40a246f4bf37eba7a4c368b0eb552b18d6b4910f6088f5148c",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/metrics/progress.csv",
+      "source_bytes": 51117,
+      "destination_bytes": 51117,
+      "source_sha256": "6c1cd34e6dc4be26088b2d90241ce5bc6e3b4b0a840a133467e41b8923f64e9a",
+      "destination_sha256": "6c1cd34e6dc4be26088b2d90241ce5bc6e3b4b0a840a133467e41b8923f64e9a",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/status.json",
+      "source_bytes": 544,
+      "destination_bytes": 544,
+      "source_sha256": "d3c1445f1a521f2a8da6cc6127326eca8b9032e3513ad14ae6534dbefd342b79",
+      "destination_sha256": "d3c1445f1a521f2a8da6cc6127326eca8b9032e3513ad14ae6534dbefd342b79",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v2/20261021_022131_368911/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v2/20261021_022131_368911/training.log",
+      "source_bytes": 237159,
+      "destination_bytes": 237159,
+      "source_sha256": "bcec7b7ae176db30ecda7e1576a0296110495f16225a83c8309b16642f1dcade",
+      "destination_sha256": "bcec7b7ae176db30ecda7e1576a0296110495f16225a83c8309b16642f1dcade",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/config.yaml",
+      "source_bytes": 2987,
+      "destination_bytes": 2987,
+      "source_sha256": "275358f6860d45bf5fc7aa8f006369c0e3b876a03b2b787fd1820071063102b6",
+      "destination_sha256": "275358f6860d45bf5fc7aa8f006369c0e3b876a03b2b787fd1820071063102b6",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/env_0.monitor.csv",
+      "source_bytes": 4719,
+      "destination_bytes": 4719,
+      "source_sha256": "a73ea8d49bc2507a8885edbb060a2779134fcf5c2dc2f65c36e2af340ff04b2a",
+      "destination_sha256": "a73ea8d49bc2507a8885edbb060a2779134fcf5c2dc2f65c36e2af340ff04b2a",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/env_1.monitor.csv",
+      "source_bytes": 4717,
+      "destination_bytes": 4717,
+      "source_sha256": "3df20add00d056310c2eb51907d9daf1a273d1e17cd84e91c68f7c1d4790366c",
+      "destination_sha256": "3df20add00d056310c2eb51907d9daf1a273d1e17cd84e91c68f7c1d4790366c",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/env_2.monitor.csv",
+      "source_bytes": 4713,
+      "destination_bytes": 4713,
+      "source_sha256": "d0769b1076b9157fc9c2dc7513a166adbf734ff7c5d162cf688ce7223901a5ef",
+      "destination_sha256": "d0769b1076b9157fc9c2dc7513a166adbf734ff7c5d162cf688ce7223901a5ef",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/env_3.monitor.csv",
+      "source_bytes": 4740,
+      "destination_bytes": 4740,
+      "source_sha256": "3229657c93d49412fa8b827e83017625377f8c0d7fa7bcf2ebd1a296ed5af479",
+      "destination_sha256": "3229657c93d49412fa8b827e83017625377f8c0d7fa7bcf2ebd1a296ed5af479",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/launcher.json",
+      "source_bytes": 536,
+      "destination_bytes": 536,
+      "source_sha256": "b27c4c11f07077ce5279315465a0be1df5e073a6d2daf968293821d3f186a1a0",
+      "destination_sha256": "b27c4c11f07077ce5279315465a0be1df5e073a6d2daf968293821d3f186a1a0",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/metadata.json",
+      "source_bytes": 7339,
+      "destination_bytes": 7339,
+      "source_sha256": "9929c2d26040440586f3b064adefb3a32662cfff096e919a376c5b6b2c7c4829",
+      "destination_sha256": "9929c2d26040440586f3b064adefb3a32662cfff096e919a376c5b6b2c7c4829",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/metrics/events.out.tfevents.1792518611.ktj.26495.0",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/metrics/events.out.tfevents.1792518611.ktj.26495.0",
+      "source_bytes": 194413,
+      "destination_bytes": 194413,
+      "source_sha256": "211154a4e9b8108ca8c85b83466ac0f0f0c1fde9d28423db80597aa08102309a",
+      "destination_sha256": "211154a4e9b8108ca8c85b83466ac0f0f0c1fde9d28423db80597aa08102309a",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/metrics/progress.csv",
+      "source_bytes": 51230,
+      "destination_bytes": 51230,
+      "source_sha256": "6dc0ddedf8adc5c845490c689e8a2470117e4a8488c26754cc52d3346fba1ac7",
+      "destination_sha256": "6dc0ddedf8adc5c845490c689e8a2470117e4a8488c26754cc52d3346fba1ac7",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/status.json",
+      "source_bytes": 599,
+      "destination_bytes": 599,
+      "source_sha256": "c9cc1f2b5407aa5b41540878fcbf373774b157ee88b18d5e370f0f3c9d9f6b31",
+      "destination_sha256": "c9cc1f2b5407aa5b41540878fcbf373774b157ee88b18d5e370f0f3c9d9f6b31",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v3/20261021_025007_304562/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v3/20261021_025007_304562/training.log",
+      "source_bytes": 236906,
+      "destination_bytes": 236906,
+      "source_sha256": "1060098bd0d4f2ffbedc982fdd2e9e2ca395a2de0f505a179c75896280939c80",
+      "destination_sha256": "1060098bd0d4f2ffbedc982fdd2e9e2ca395a2de0f505a179c75896280939c80",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/config.yaml",
+      "source_bytes": 3607,
+      "destination_bytes": 3607,
+      "source_sha256": "f01b40ad2dc7473a350386aa6286a5949455ec26447523406023a28146733c34",
+      "destination_sha256": "f01b40ad2dc7473a350386aa6286a5949455ec26447523406023a28146733c34",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/env_0.monitor.csv",
+      "source_bytes": 17235,
+      "destination_bytes": 17235,
+      "source_sha256": "4d4dc49194e1453f60ad9b2daba1c4b01d918e482f87d358592dff1868e29755",
+      "destination_sha256": "4d4dc49194e1453f60ad9b2daba1c4b01d918e482f87d358592dff1868e29755",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/env_1.monitor.csv",
+      "source_bytes": 16941,
+      "destination_bytes": 16941,
+      "source_sha256": "8d3eeb93d6dcd76659f92d1ab09535d7c21432a6852a300a295f634645ca5732",
+      "destination_sha256": "8d3eeb93d6dcd76659f92d1ab09535d7c21432a6852a300a295f634645ca5732",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/env_2.monitor.csv",
+      "source_bytes": 16933,
+      "destination_bytes": 16933,
+      "source_sha256": "6a0de5f3637a90cda1ce9415356d97e4e5f9b1c654e8df5c27164428e7f2e7f8",
+      "destination_sha256": "6a0de5f3637a90cda1ce9415356d97e4e5f9b1c654e8df5c27164428e7f2e7f8",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/env_3.monitor.csv",
+      "source_bytes": 16957,
+      "destination_bytes": 16957,
+      "source_sha256": "ab4cfe77c811bfa7b9abae8147a530c9bd64be3c96387a44870fde8c72d5582e",
+      "destination_sha256": "ab4cfe77c811bfa7b9abae8147a530c9bd64be3c96387a44870fde8c72d5582e",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/launcher.json",
+      "source_bytes": 537,
+      "destination_bytes": 537,
+      "source_sha256": "4344773c4083a2508344da12097e80bf85f4476e469ab66929456d27896f9cab",
+      "destination_sha256": "4344773c4083a2508344da12097e80bf85f4476e469ab66929456d27896f9cab",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/metadata.json",
+      "source_bytes": 8835,
+      "destination_bytes": 8835,
+      "source_sha256": "76844b140e59e81489e93863dd1940f3bed4fea294564a12dcbfe562dec2faa4",
+      "destination_sha256": "76844b140e59e81489e93863dd1940f3bed4fea294564a12dcbfe562dec2faa4",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/metrics/events.out.tfevents.1792520214.ktj.47171.0",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/metrics/events.out.tfevents.1792520214.ktj.47171.0",
+      "source_bytes": 389125,
+      "destination_bytes": 389125,
+      "source_sha256": "009ce3128b619a0329cbd4b5370ed30597b35199a1e99e3754f5b85140b57b92",
+      "destination_sha256": "009ce3128b619a0329cbd4b5370ed30597b35199a1e99e3754f5b85140b57b92",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/metrics/progress.csv",
+      "source_bytes": 104036,
+      "destination_bytes": 104036,
+      "source_sha256": "73c20838878dc648889c53a1831ce31331a352330406a7fca2a1433bee07cb66",
+      "destination_sha256": "73c20838878dc648889c53a1831ce31331a352330406a7fca2a1433bee07cb66",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/status.json",
+      "source_bytes": 999,
+      "destination_bytes": 999,
+      "source_sha256": "6dca5f9074f9abb84950af1e0fafe6bd4415eaf54b8a0867ecd48ba2fd7dbc43",
+      "destination_sha256": "6dca5f9074f9abb84950af1e0fafe6bd4415eaf54b8a0867ecd48ba2fd7dbc43",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v4/20261021_031649_945887/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v4/20261021_031649_945887/training.log",
+      "source_bytes": 472932,
+      "destination_bytes": 472932,
+      "source_sha256": "a04a16e7f20e7409f1b5633fb3bfeacf09ef3024724adc6dabcf49b63b970c50",
+      "destination_sha256": "a04a16e7f20e7409f1b5633fb3bfeacf09ef3024724adc6dabcf49b63b970c50",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/config.yaml",
+      "source_bytes": 2625,
+      "destination_bytes": 2625,
+      "source_sha256": "a01227d73acb3f41db4363aea02e39493d87e88fa4e5d7b96a8ca6d2559623d7",
+      "destination_sha256": "a01227d73acb3f41db4363aea02e39493d87e88fa4e5d7b96a8ca6d2559623d7",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/env_0.monitor.csv",
+      "source_bytes": 24752,
+      "destination_bytes": 24752,
+      "source_sha256": "1c52584ef4e66908855becc2a9a7e5f2e68fe7e732b934bd979c7a6c04e1728e",
+      "destination_sha256": "1c52584ef4e66908855becc2a9a7e5f2e68fe7e732b934bd979c7a6c04e1728e",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/env_1.monitor.csv",
+      "source_bytes": 24774,
+      "destination_bytes": 24774,
+      "source_sha256": "6835e36076470b1186d35edaed98b86a763a046c9a66577d411375f563c64114",
+      "destination_sha256": "6835e36076470b1186d35edaed98b86a763a046c9a66577d411375f563c64114",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/env_2.monitor.csv",
+      "source_bytes": 24911,
+      "destination_bytes": 24911,
+      "source_sha256": "fddb3adc316386ad339277dba4d02b72fedb86970d739fac50ec9edb2a68dbbb",
+      "destination_sha256": "fddb3adc316386ad339277dba4d02b72fedb86970d739fac50ec9edb2a68dbbb",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/env_3.monitor.csv",
+      "source_bytes": 24720,
+      "destination_bytes": 24720,
+      "source_sha256": "38e346923bc327a47358199504c04b449be27cb6a64fab80b014b4918c7cfd2a",
+      "destination_sha256": "38e346923bc327a47358199504c04b449be27cb6a64fab80b014b4918c7cfd2a",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/launcher.json",
+      "source_bytes": 536,
+      "destination_bytes": 536,
+      "source_sha256": "14fe4b13cd6998fd90450fa7a97f9a8f853778261a6e06e21c2b1f81adca4ac5",
+      "destination_sha256": "14fe4b13cd6998fd90450fa7a97f9a8f853778261a6e06e21c2b1f81adca4ac5",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/metadata.json",
+      "source_bytes": 7317,
+      "destination_bytes": 7317,
+      "source_sha256": "3be5e2e29e8fb0a8fda4f9f70e62cbd0761d454744dd86e05267bd17a3dcaa42",
+      "destination_sha256": "3be5e2e29e8fb0a8fda4f9f70e62cbd0761d454744dd86e05267bd17a3dcaa42",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/metrics/events.out.tfevents.1795176353.ktj.20159.0",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/metrics/events.out.tfevents.1795176353.ktj.20159.0",
+      "source_bytes": 389125,
+      "destination_bytes": 389125,
+      "source_sha256": "0663656926e218d3e9f83821c5bc62b26a667c449e336d36148ff572bf81fc2b",
+      "destination_sha256": "0663656926e218d3e9f83821c5bc62b26a667c449e336d36148ff572bf81fc2b",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/metrics/progress.csv",
+      "source_bytes": 103939,
+      "destination_bytes": 103939,
+      "source_sha256": "d52344302075b6db2ddc84be8ab028ddfc19ed4fcc3e55ee5defa2c391f5df29",
+      "destination_sha256": "d52344302075b6db2ddc84be8ab028ddfc19ed4fcc3e55ee5defa2c391f5df29",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/status.json",
+      "source_bytes": 1034,
+      "destination_bytes": 1034,
+      "source_sha256": "f2ad533bde856eaf2c080d2232dade754a8e25113f55536188115a29a671abc1",
+      "destination_sha256": "f2ad533bde856eaf2c080d2232dade754a8e25113f55536188115a29a671abc1",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v5/20261120_210549_836746/training.log",
+      "source_bytes": 473445,
+      "destination_bytes": 473445,
+      "source_sha256": "4ff1fc487afe96b20ad98219cbfbdafa28d8bb4c809d681a5da0328ed6118414",
+      "destination_sha256": "4ff1fc487afe96b20ad98219cbfbdafa28d8bb4c809d681a5da0328ed6118414",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/config.yaml",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/config.yaml",
+      "source_bytes": 2767,
+      "destination_bytes": 2767,
+      "source_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+      "destination_sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/env_0.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/env_0.monitor.csv",
+      "source_bytes": 5905,
+      "destination_bytes": 5905,
+      "source_sha256": "6562614a6094ea8cf923322e61402c3aa441414a45ec98ade5b85d22216f1b4a",
+      "destination_sha256": "6562614a6094ea8cf923322e61402c3aa441414a45ec98ade5b85d22216f1b4a",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/env_1.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/env_1.monitor.csv",
+      "source_bytes": 6070,
+      "destination_bytes": 6070,
+      "source_sha256": "1cc05af1e31a1b43b6b24545b3137a07adbe8a68fb731cfc86d8b580e123664f",
+      "destination_sha256": "1cc05af1e31a1b43b6b24545b3137a07adbe8a68fb731cfc86d8b580e123664f",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/env_2.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/env_2.monitor.csv",
+      "source_bytes": 5935,
+      "destination_bytes": 5935,
+      "source_sha256": "5dd640bc6f8f2b4998b70997088797cee6d7b56c5f2e1bec9b773bd9a5054585",
+      "destination_sha256": "5dd640bc6f8f2b4998b70997088797cee6d7b56c5f2e1bec9b773bd9a5054585",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/env_3.monitor.csv",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/env_3.monitor.csv",
+      "source_bytes": 5753,
+      "destination_bytes": 5753,
+      "source_sha256": "18160fd9cdf6d34956bc8d4066e2e1cabd6b7e01bd94a32007a4ffc6bf4e3284",
+      "destination_sha256": "18160fd9cdf6d34956bc8d4066e2e1cabd6b7e01bd94a32007a4ffc6bf4e3284",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/launcher.json",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/launcher.json",
+      "source_bytes": 677,
+      "destination_bytes": 677,
+      "source_sha256": "77f5ac69c292ba90f9bcbb39261c1a23eff632738270f860807008710eafe218",
+      "destination_sha256": "77f5ac69c292ba90f9bcbb39261c1a23eff632738270f860807008710eafe218",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/metadata.json",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/metadata.json",
+      "source_bytes": 8060,
+      "destination_bytes": 8060,
+      "source_sha256": "b0b3157516b95a88330785e0bc10b772987459d66a2804de84b007b4d918843f",
+      "destination_sha256": "b0b3157516b95a88330785e0bc10b772987459d66a2804de84b007b4d918843f",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/metrics/events.out.tfevents.1795177247.ktj.26645.0",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/metrics/events.out.tfevents.1795177247.ktj.26645.0",
+      "source_bytes": 77282,
+      "destination_bytes": 77282,
+      "source_sha256": "bd284d67d934397d5668977d36fb00a36dbac36b389d071d8c5c12b9eefcf082",
+      "destination_sha256": "bd284d67d934397d5668977d36fb00a36dbac36b389d071d8c5c12b9eefcf082",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/metrics/progress.csv",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/metrics/progress.csv",
+      "source_bytes": 21703,
+      "destination_bytes": 21703,
+      "source_sha256": "2dcf2bfc9dc733139fc8a5e7cb00c8ff25c3a201a4602811b04503711b701693",
+      "destination_sha256": "2dcf2bfc9dc733139fc8a5e7cb00c8ff25c3a201a4602811b04503711b701693",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/status.json",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/status.json",
+      "source_bytes": 998,
+      "destination_bytes": 998,
+      "source_sha256": "c381485096749549ce3f737a944ef4c467e1be4f9567d135f5325ffaaa1e2f63",
+      "destination_sha256": "c381485096749549ce3f737a944ef4c467e1be4f9567d135f5325ffaaa1e2f63",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v6/20261120_212042_442649/training.log",
+      "destination": "data/training_history/omx_turtlebot3_v6/20261120_212042_442649/training.log",
+      "source_bytes": 94671,
+      "destination_bytes": 94671,
+      "source_sha256": "9ca67964764d146b57cdca40bedc86fc1299a9840b1eda8bf00495daf992d797",
+      "destination_sha256": "9ca67964764d146b57cdca40bedc86fc1299a9840b1eda8bf00495daf992d797",
+      "verified": true
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/policies/latest/omx_turtlebot3_v5/20261120_210549_836746/omx_turtlebot3_v5_400000_steps.zip",
+      "destination": "data/training_history/checkpoints/omx_turtlebot3_v5_400000_steps.zip",
+      "source_bytes": 701499,
+      "destination_bytes": 701499,
+      "source_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+      "destination_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+      "verified": true
+    }
+  ]
+}

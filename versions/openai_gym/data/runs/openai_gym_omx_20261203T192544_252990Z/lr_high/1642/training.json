@@ -1,0 +1,43 @@
+{
+  "condition": "lr_high",
+  "training_seed": 1642,
+  "parent_sha256": "a4727118721ffa4dc5eda2e9e54cb18eec8f4927a1b6d85153afe5e3d589af95",
+  "parent_steps": 400000,
+  "initial_weights_sha256": "06cf9c6c87be33e56d7eaa1357907d4780f05328bea9091011669e2f7c6d00d9",
+  "effective_ppo": {
+    "learning_rate": 0.0003,
+    "gamma": 0.995,
+    "ent_coef": 0.002,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 5,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "normalize_advantage": true
+  },
+  "n_envs": 4,
+  "backend": "OMXShelf-v0",
+  "optimizer_updates_at_start": 975,
+  "started_utc": "2026-12-03T19:25:57.397669+00:00",
+  "steps": 200704,
+  "optimizer_updates_at_end": 1465,
+  "weights_sha256": "0ff2221889a61536d7066920d7479a839cfb336d4c23e2a3bc019101ca140f35",
+  "policy_zip_sha256": "7591ec883ad7d8dbb34e909deae533c1a86a13c84ec2b1c740c9ae2d1c735a50",
+  "finished_utc": "2026-12-03T19:34:56.339913+00:00",
+  "last_update_metrics": {
+    "train/learning_rate": 0.0003,
+    "train/entropy_loss": -4.297072350978851,
+    "train/policy_gradient_loss": -0.0051324398140423,
+    "train/value_loss": 0.10211997870355845,
+    "train/approx_kl": 0.010129908099770546,
+    "train/clip_fraction": 0.08076171875,
+    "train/loss": 0.014846764504909515,
+    "train/explained_variance": 0.9977306723594666,
+    "train/std": 0.7086846232414246,
+    "train/n_updates": 1465.0,
+    "train/clip_range": 0.2
+  },
+  "final_update_metrics_source": "optimizer_replay/lr_high/1642/verified.json"
+}

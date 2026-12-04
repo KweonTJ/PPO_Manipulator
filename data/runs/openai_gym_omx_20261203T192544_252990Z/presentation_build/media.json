@@ -1,0 +1,17 @@
+[
+  {
+    "slide": 11,
+    "path": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/openai_gym_omx.mp4",
+    "name": "mujoco_ppo.mp4"
+  },
+  {
+    "slide": 13,
+    "path": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+    "name": "robot_comparison.mp4"
+  },
+  {
+    "slide": 16,
+    "path": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/ppo_setting_case.mp4",
+    "name": "paired_ppo_case.mp4"
+  }
+]

@@ -1,0 +1,3 @@
+[INFO] [1795371102.953662975] [omx_v6_trial_gate]: {"event": "WAITING_FOR_STAY", "monotonic": 1810.068618117, "execute": true, "selected_id": 0, "retract_mode": "lift"}
+[INFO] [1795371106.461395246] [omx_v6_trial_gate]: {"event": "MISSION_START_SENT", "monotonic": 1813.607524698, "selected_id": 0, "resume_held": false, "retract_mode": "lift"}
+[INFO] [1795371417.511370440] [omx_v6_trial_gate]: {"event": "MISSION_STOPPED", "monotonic": 2124.643054378, "reason": "C++ policy input or relay expired", "gripper_not_released": true}

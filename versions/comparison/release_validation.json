@@ -1,0 +1,43 @@
+{
+  "identical_asset_files": 31,
+  "identical_robot_files": 2217,
+  "shared_robot_packages": 31,
+  "native_modules_with_api_import_changes": [
+    "omx_turtlebot3_shelf_env.py",
+    "omx_turtlebot3_v2_env.py",
+    "omx_turtlebot3_v3_env.py",
+    "omx_turtlebot3_v5_env.py"
+  ],
+  "versions": {
+    "gym": {
+      "version": "0.26.2",
+      "models": 12,
+      "rollouts": 1176,
+      "paired_evaluations": 600,
+      "models_with_final_update": 12,
+      "ablation_episodes": 150,
+      "starting_policy_episodes": 50,
+      "deck_slides": 16,
+      "matched_embedded_videos": {
+        "11": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/openai_gym_omx.mp4",
+        "13": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+        "16": "video/mujoco/openai_gym_omx_20261203T192544_252990Z/ppo_setting_case.mp4"
+      }
+    },
+    "gymnasium": {
+      "version": "1.3.0",
+      "models": 12,
+      "rollouts": 1176,
+      "paired_evaluations": 600,
+      "models_with_final_update": 12,
+      "ablation_episodes": 150,
+      "starting_policy_episodes": 50,
+      "deck_slides": 16,
+      "matched_embedded_videos": {
+        "11": "video/mujoco/v6_mujoco_demo_20261128T100440_575507Z/v6_ppo_seed8000.mp4",
+        "13": "video/comparison/mp_control_vs_ppo_hardware.mp4",
+        "16": "video/mujoco/ppo_sweep_20261128T103424_115948Z/ppo_setting_case.mp4"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "training_seed": 642,
+  "eval_seed": 9000,
+  "condition": "lr_high",
+  "selection": "first by training seed, evaluation seed, condition order among paired success vs stale_rgb_target changes",
+  "matched_stored_outcomes_and_returns": true,
+  "traces": {
+    "base": {
+      "first_post_reach_s": null,
+      "reach_duration_s": 15.219999999999335,
+      "success": false,
+      "reason": "stale_rgb_target",
+      "terminal_phase": "REACH",
+      "time_s": 21.71999999999884,
+      "return_sum": 20.253373878190686,
+      "last_recorded_age_s": 15.019999999999357,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.499999999999506,
+      "age_gate_s": 15.0
+    },
+    "lr_high": {
+      "first_post_reach_s": 9.859999999999962,
+      "reach_duration_s": 3.460000000000445,
+      "success": true,
+      "reason": "",
+      "terminal_phase": "RETURN_STAY",
+      "time_s": 28.91999999999485,
+      "return_sum": 217.54398285180304,
+      "last_recorded_age_s": 22.299999999995364,
+      "last_recorded_cache_valid": true,
+      "first_reach_s": 6.399999999999517,
+      "age_gate_s": 15.0
+    }
+  },
+  "trace_sha256": "c3357640e34fa1eaf8d37dca6873409812b5bf8178e12cb3836f330b981b27ea"
+}

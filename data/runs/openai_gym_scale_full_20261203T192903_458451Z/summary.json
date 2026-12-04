@@ -1,0 +1,91 @@
+{
+  "run_id": "openai_gym_scale_full_20261203T192903_458451Z",
+  "kind": "full",
+  "conditions": [
+    {
+      "residual_scale": 0.0,
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98,
+      "mean_total_reward": 222.81987810737078,
+      "outcomes": {
+        "success": 49,
+        "phase_timeout": 1
+      },
+      "common_success_mean_time_s": 27.954418604646555,
+      "common_success_mean_delta_s": 0.0
+    },
+    {
+      "residual_scale": 0.06,
+      "episodes": 50,
+      "successes": 49,
+      "success_rate": 0.98,
+      "mean_total_reward": 212.1880625489171,
+      "outcomes": {
+        "success": 49,
+        "phase_timeout": 1
+      },
+      "common_success_mean_time_s": 28.015813953483725,
+      "common_success_mean_delta_s": 0.061395348837175276
+    },
+    {
+      "residual_scale": 0.12,
+      "episodes": 50,
+      "successes": 44,
+      "success_rate": 0.88,
+      "mean_total_reward": 192.3562610735887,
+      "outcomes": {
+        "stale_rgb_target": 6,
+        "success": 44
+      },
+      "common_success_mean_time_s": 28.099534883716238,
+      "common_success_mean_delta_s": 0.14511627906968702
+    }
+  ],
+  "common_success_n": 43,
+  "common_success_seeds": [
+    9001,
+    9004,
+    9005,
+    9008,
+    9010,
+    9011,
+    9012,
+    9013,
+    9014,
+    9015,
+    9016,
+    9017,
+    9018,
+    9019,
+    9020,
+    9022,
+    9023,
+    9024,
+    9025,
+    9026,
+    9027,
+    9028,
+    9029,
+    9030,
+    9031,
+    9032,
+    9033,
+    9034,
+    9035,
+    9036,
+    9037,
+    9038,
+    9039,
+    9040,
+    9041,
+    9042,
+    9043,
+    9044,
+    9045,
+    9046,
+    9047,
+    9048,
+    9049
+  ]
+}

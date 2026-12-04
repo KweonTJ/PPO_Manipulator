@@ -1,0 +1,9 @@
+{
+  "environment": "gymnasium",
+  "sweep": "data/runs/ppo_sweep_20261128T103424_115948Z",
+  "residual_ablation": "data/runs/v6_full_20261128T102433_207734Z",
+  "presentation": "ppt/OMX_Gymnasium_실험결과.pptx",
+  "training": 12,
+  "evaluation_episodes": 600,
+  "residual_scale_episodes": 150
+}

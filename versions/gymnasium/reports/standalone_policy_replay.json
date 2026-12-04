@@ -1,0 +1,16 @@
+{
+  "backend": "gymnasium",
+  "version": "1.3.0",
+  "condition": "gamma_low",
+  "training_seed": 642,
+  "layout": 9000,
+  "model_sha256": "e0ddfac66e9d034ad963cc13bb9953d5f1bf2a3ade3d1f4b09ae8bd1e6c05e26",
+  "steps": 1451,
+  "success": true,
+  "seconds": 29.019999999994795,
+  "episode_return": 219.73772136520205,
+  "matched_stored_evaluation": true,
+  "gym_loaded": false,
+  "gymnasium_loaded": true,
+  "sb3_loaded": false
+}

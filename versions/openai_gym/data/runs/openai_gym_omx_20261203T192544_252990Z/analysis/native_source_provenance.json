@@ -1,0 +1,50 @@
+{
+  "native_environment": "gym.make('OMXShelf-v0')",
+  "gym_release": "0.26.2",
+  "engine": "MuJoCo 3.10.0",
+  "run_json_source_sha256": "Hashes of the frozen source used as port input in the paired experiment",
+  "files": [
+    {
+      "module": "omx_turtlebot3_shelf_env.py",
+      "original_task_sha256": "22fe0ce0eb2faf969fe1e05b25babafacb20dbd99f2f8fe3902f3b55d81de9cc",
+      "native_gym_sha256": "11973737f48cdbf78476fc6ff00c62f7a1013792b9cc1c3ba7a303a5ff9fdc3a",
+      "only_gym_imports_changed": true
+    },
+    {
+      "module": "omx_turtlebot3_v1_env.py",
+      "original_task_sha256": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+      "native_gym_sha256": "e74371e2b6f6afde78f37efa478c833cc167ae2db612ce07cfacb07d825ccbd4",
+      "only_gym_imports_changed": false
+    },
+    {
+      "module": "omx_turtlebot3_v2_env.py",
+      "original_task_sha256": "72aee5c6420f7950281fbd9aa4da2438dae2897d4a38623c95781397d4d5c9db",
+      "native_gym_sha256": "87e7d537cf0dfac25c8ef68b9cedd80ced2655d716720ded6c26600420ebb8f3",
+      "only_gym_imports_changed": true
+    },
+    {
+      "module": "omx_turtlebot3_v3_env.py",
+      "original_task_sha256": "7c52dd364983acbda1f7ebb45cdd9f3f5c83f3be7b7aa36a21b9bca84286652d",
+      "native_gym_sha256": "4c4509493ca5552d8b11ec5e57e30bec9789a7b35bb9f2945a4ca30853d4517c",
+      "only_gym_imports_changed": true
+    },
+    {
+      "module": "omx_turtlebot3_v4_env.py",
+      "original_task_sha256": "3074859fbe0787e037afa50db18b699b8e15d8e8ff98b4139b058db8cba9d57a",
+      "native_gym_sha256": "3074859fbe0787e037afa50db18b699b8e15d8e8ff98b4139b058db8cba9d57a",
+      "only_gym_imports_changed": false
+    },
+    {
+      "module": "omx_turtlebot3_v5_env.py",
+      "original_task_sha256": "ec77f16f01ca38cdcab3a024ece01c0438861b111e083639897e3081ed82daa0",
+      "native_gym_sha256": "40fb505ce983b6edcda1e04caf8efa6257cfa8a2162c0ecbfd7debb05640e28d",
+      "only_gym_imports_changed": true
+    },
+    {
+      "module": "omx_turtlebot3_v6_env.py",
+      "original_task_sha256": "c9b32bff138e788b6caf84a75de3de3a47fbc7f67db8d3d732da648a74b02953",
+      "native_gym_sha256": "c9b32bff138e788b6caf84a75de3de3a47fbc7f67db8d3d732da648a74b02953",
+      "only_gym_imports_changed": false
+    }
+  ]
+}

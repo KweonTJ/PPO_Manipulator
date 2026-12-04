@@ -1,0 +1,16 @@
+{
+  "backend": "gym",
+  "version": "0.26.2",
+  "condition": "gamma_low",
+  "training_seed": 642,
+  "layout": 9000,
+  "model_sha256": "645c757e8ce26f7ec0aeab7748df82b1b583fcbd7afef71d451c90ae19f12a51",
+  "steps": 1451,
+  "success": true,
+  "seconds": 29.019999999994795,
+  "episode_return": 219.73772136520205,
+  "matched_stored_evaluation": true,
+  "gym_loaded": true,
+  "gymnasium_loaded": false,
+  "sb3_loaded": false
+}

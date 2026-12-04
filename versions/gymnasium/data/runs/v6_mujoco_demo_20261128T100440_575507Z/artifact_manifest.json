@@ -1,0 +1,115 @@
+{
+  "run_id": "v6_mujoco_demo_20261128T100440_575507Z",
+  "files": [
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/config.yaml",
+      "bytes": 2767,
+      "sha256": "56444daca2869a709e928aa81fec5e300a4ee64e02d71c7a5d5cbe613537ab70"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/decoder_validation.log",
+      "bytes": 35,
+      "sha256": "394150eac69cc517c4ac025acbccdc0b70e40fdee95f6254f9716f300e6fbc6a"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/ffmpeg.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/ffprobe.json",
+      "bytes": 2280,
+      "sha256": "1258b452212bb0729c0240f0e7c1ba014af5680037d25a42c891bfe339055fd6"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/final_info.json",
+      "bytes": 2071,
+      "sha256": "b96e31a970ec5fe2bb5286cf26f6ecd90776245cb0ce73a787c07f32a078ec7c"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/frames.csv",
+      "bytes": 30343,
+      "sha256": "7206637b83ef0645227e301bfca2e48589b0c8024bbbfd1aa692aca2f261fbda"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/initial_info.json",
+      "bytes": 1744,
+      "sha256": "e8e18ab05bfbedd43ffea07937cf3ce2200e91a24e1d7131da21b4b2b9f00b67"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/metadata.json",
+      "bytes": 3712,
+      "sha256": "4f4e4d408ac32e2e05c9392dedbbbd31a0dc6cce0a5610d6e425bd96de12dfce"
+    },
+    {
+      "path": "data/runs/v6_mujoco_demo_20261128T100440_575507Z/trace.csv",
+      "bytes": 335778,
+      "sha256": "91ede96cd369c027d45109272d07693ba6e4307ddcf998fa94a8033bbeeaafab"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/00_START.png",
+      "bytes": 325343,
+      "sha256": "28337856ae439d4f3a28f48a8bb4294977b2fbeeb5222d9a8f3320d6420ef8ed"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/01_OPEN.png",
+      "bytes": 318796,
+      "sha256": "bb85afc3debf0730b1a91dd94be95a31e2736102cde5601a8538b7b20c7e1d28"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/02_REACH.png",
+      "bytes": 320452,
+      "sha256": "e4575bd4a476c4ffdd79c162ea05fd3f81a49fa30431adb44391963bd7d32765"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/03_GRIP.png",
+      "bytes": 313910,
+      "sha256": "8d830f380cf22323480e6d8608dfe01cbd87fc12ea70c24f2e0e85d20db4c490"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/04_RETRACT.png",
+      "bytes": 314091,
+      "sha256": "bb8c932f77d5c4c6bc977be50ff65a44265c0b2c0c82157155df8b7cb42da41b"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/05_ROTATE_RIGHT.png",
+      "bytes": 323931,
+      "sha256": "6160395c5c16b122112094bb055c43f5fb9373556e83fb650c68dbf589526d4a"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/06_EXTEND_LOWER.png",
+      "bytes": 321610,
+      "sha256": "e4e5428e9327bb9ea78b434ef0de1881efcf7249c32856805fad8fdf232eb356"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/07_PLACE.png",
+      "bytes": 315270,
+      "sha256": "d5d8d921d815805054b8fd8dcf18583214bb193ba352ca2cfd574028a1baee3f"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/08_RETURN_STAY.png",
+      "bytes": 318435,
+      "sha256": "9f1567b742eba1fd9957f04d13b00d59057f5aa3ed08b73ead1829ef6eba3a97"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/99_FINAL.png",
+      "bytes": 322092,
+      "sha256": "224a14fcc35ab0175058ccd1af78a57aef289006a43494037c80489abe0f032e"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/overview.png",
+      "bytes": 705745,
+      "sha256": "42a409ead7b67a5854f7c8e6bd7c7060fb4f2b58503c2fc80d551998f185f555"
+    },
+    {
+      "path": "image/mujoco/v6_mujoco_demo_20261128T100440_575507Z/qa/final_decoded.png",
+      "bytes": 336527,
+      "sha256": "093f18826952d4510da80c451883679fb5b77fbe671d88b48ce9ba476c4f8cd9"
+    },
+    {
+      "path": "video/mujoco/v6_mujoco_demo_20261128T100440_575507Z/v6_ppo_seed8000.mp4",
+      "bytes": 1530398,
+      "sha256": "e06fceac9d63e4e2d183e0ce03d6daa81ecd41a8ad7b366e35c1d26630f99d0a"
+    }
+  ]
+}

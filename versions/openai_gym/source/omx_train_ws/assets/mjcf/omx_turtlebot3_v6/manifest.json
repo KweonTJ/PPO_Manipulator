@@ -1,0 +1,218 @@
+{
+  "model": "omx_turtlebot3_v6",
+  "sources": [
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/urdf/leader_turtlebot3.urdf",
+      "snapshot": "source/leader_turtlebot3.urdf",
+      "sha256": "0777f766eec4d1fc40a1b3cc87f4c436ce54e26663e107febd64bc0f059acb8c"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/urdf/shelf_two_level.urdf",
+      "snapshot": "source/shelf_two_level.urdf",
+      "sha256": "c34deb0a24740099878e9a3d567c046ed17d0feb750829ddb73d5d7681a9af6f"
+    },
+    {
+      "source": "/home/ktj/turtlebot3_ws/install/turtlebot3_manipulation_description/share/turtlebot3_manipulation_description/xacro/turtlebot3_platooning.xacro",
+      "snapshot": "source/turtlebot3_platooning.xacro",
+      "sha256": "a93c5a442c3fd87b691e26c28f554e9ea151cd15bc6a0e7bb08fbc656110270a"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/scene.xml",
+      "snapshot": "source/legacy_arm_source.xml",
+      "sha256": "a62fb4c219f80d0a2020e8e741f5cbb0c5d77942e072200e1bf84bd3373c09af"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/lower_plate.stl",
+      "snapshot": "meshes/mesh_0_lower_plate.stl",
+      "sha256": "231e10a199022ece91123cc825b5301d3ad7c8eac06cc394f2a680f13f4db7c8"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/camera_plate.stl",
+      "snapshot": "meshes/mesh_1_camera_plate.stl",
+      "sha256": "231e10a199022ece91123cc825b5301d3ad7c8eac06cc394f2a680f13f4db7c8"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/track.stl",
+      "snapshot": "meshes/mesh_2_track.stl",
+      "sha256": "4c854d98ebf95451392dc9309f572c05032c5e8cafc4bfd662c43d6baca79d5a"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/motor_left.stl",
+      "snapshot": "meshes/mesh_3_motor_left.stl",
+      "sha256": "08ec8bb69fdbea540e816e1d71d1390747d1694af291c9fc11fead5fe0edcdb7"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/sprocket.stl",
+      "snapshot": "meshes/mesh_4_sprocket.stl",
+      "sha256": "1c4e584aca826b2c3835bf2989c75a7dd489912dd697ec2a508ad4fc7e20a00b"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/motor_right.stl",
+      "snapshot": "meshes/mesh_5_motor_right.stl",
+      "sha256": "f9e07d2dfdc7ff032c1a053beb406b1991096d97c275ed02185fe90adb060b25"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/leader_video/upper_plate.stl",
+      "snapshot": "meshes/mesh_6_upper_plate.stl",
+      "sha256": "231e10a199022ece91123cc825b5301d3ad7c8eac06cc394f2a680f13f4db7c8"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/meshes/open_manipulator_x/link1.stl",
+      "snapshot": "meshes/mesh_7_link1.stl",
+      "sha256": "d2b84e13ccd3f923148bb26c95723bb3c9e7af0a7cc85cd315ee70ce7629dd1f"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_description/urdf/raised_shelf_two_level.urdf",
+      "snapshot": "source/raised_shelf_two_level.urdf",
+      "sha256": "7528189d7ff25b2410ddc6daa03983b42c2462c38553d98ff9fa8104f23b3ab6"
+    },
+    {
+      "source": "/home/ktj/turtlebot3_ws/install/turtlebot3_manipulation_description/share/turtlebot3_manipulation_description/meshes/turtlebot3_waffle_pi/base.stl",
+      "snapshot": "meshes/mesh_8_base.stl",
+      "sha256": "706230121a287ff953c4c84d344014a147fc27615b0e95221aaf04cb0dca7e42"
+    },
+    {
+      "source": "/home/ktj/turtlebot3_ws/install/turtlebot3_manipulation_description/share/turtlebot3_manipulation_description/meshes/turtlebot3_waffle_pi/left_tire.stl",
+      "snapshot": "meshes/mesh_9_left_tire.stl",
+      "sha256": "578c9452ee51c2f71e5e6723b503d784e58a6ac317fa53ee308e645f204c8d6a"
+    },
+    {
+      "source": "/home/ktj/turtlebot3_ws/install/turtlebot3_manipulation_description/share/turtlebot3_manipulation_description/meshes/turtlebot3_waffle_pi/right_tire.stl",
+      "snapshot": "meshes/mesh_10_right_tire.stl",
+      "sha256": "407aaf271ba7051c6186b220e1dc36b2a6eca688fced66a3347f49747b684596"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/link2.stl",
+      "snapshot": "meshes/arm_link2.stl",
+      "sha256": "20a6cc8a673b90ab02f97e4c2f0437ff692e71daded8a82a77b54254ae877c66"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/link3.stl",
+      "snapshot": "meshes/arm_link3.stl",
+      "sha256": "e6904447bca7888acb6a3a170d220b12e92f6dbf53c560987527cfd115f6eb19"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/link4.stl",
+      "snapshot": "meshes/arm_link4.stl",
+      "sha256": "9da72baf0854e0335bf0fe199da3676c57625e17277a4fa455b995130b29ffab"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/link5.stl",
+      "snapshot": "meshes/arm_link5.stl",
+      "sha256": "75e7596295dd5f5cbc68d81b2c875058f28721f98d7402d2d431ccf2334b57a6"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/gripper_left_palm.stl",
+      "snapshot": "meshes/arm_gripper_left_palm.stl",
+      "sha256": "fb4dfabe68712bbba34deb9f8469f9187009c07579dccd5401b82d08de425267"
+    },
+    {
+      "source": "/home/ktj/omx_train_ws/assets/mjcf/turtlebot3_manipulator/meshes/open_manipulator_x/gripper_right_palm.stl",
+      "snapshot": "meshes/arm_gripper_right_palm.stl",
+      "sha256": "a5bfc10a067c806a19062e2fcb58989623a09edc0e9bbc4fd735a56d83f99752"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/turtlebot3_manipulation/turtlebot3_manipulation_bringup/config/eef_usb_camera.yaml",
+      "snapshot": "source/eef_usb_camera.yaml",
+      "sha256": "cdc86f37d18120a697f2e14417805c5c4a38a15c7ea929b308fed967ac81bd95"
+    },
+    {
+      "source": "/home/ktj/omx_turtle_ws/src/omx_leader_approach/omx_leader_approach/alignment_core.py",
+      "snapshot": "source/alignment_core.py",
+      "sha256": "e47af84bd61d454b460d977967b1bba20b93b3e4bf187b7185ac22d0f35cf2bb"
+    }
+  ],
+  "arm_joint1_origin": [
+    -0.116,
+    0.0,
+    0.21475
+  ],
+  "layout": {
+    "shelf_position": [
+      0.3,
+      0.0,
+      0.1
+    ],
+    "shelf_stack_pitch": 0.156,
+    "support_size": [
+      0.4,
+      0.4,
+      0.1
+    ],
+    "follower_position": [
+      -0.052,
+      -0.32,
+      0.0
+    ],
+    "follower_deck_z": 0.07,
+    "object_size": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "object_mass": 0.035,
+    "object_friction": 0.9,
+    "object_x": 0.237,
+    "lower_object_x": 0.22,
+    "object_y": [
+      -0.055,
+      0.055
+    ],
+    "position_jitter": 0.003
+  },
+  "fixed_bases": true,
+  "object_attachment": "physical_contacts_only",
+  "approximations": [
+    "URDF conservative chassis collision envelopes",
+    "finger pad boxes",
+    "unmeasured shelf stack pitch",
+    "5 cm user-confirmed cubes, proxy mass/friction",
+    "pose sensor surrogate, not image detection",
+    "uncalibrated placement and actuator dynamics"
+  ],
+  "confirmed_support_size": [
+    0.4,
+    0.4,
+    0.1
+  ],
+  "support_underside": "conservative solid envelope; structure not measured",
+  "target_levels": [
+    1,
+    2
+  ],
+  "follower_fixed": true,
+  "initial_base_x": 0.0,
+  "initial_front_gap": 0.118,
+  "base_model": "fixed body; no base joints, alignment or travel commands",
+  "camera_model": "rectified pinhole, frustum + 5 visibility rays per marker",
+  "camera_info_sha256": "cdc86f37d18120a697f2e14417805c5c4a38a15c7ea929b308fed967ac81bd95",
+  "generated_markers_sha256": {
+    "markers/aruco_1.png": "6e8acfb9889f45a9495c23fb00cc8b33e7bf110e0ce33aeb05eb6d1bcd2630eb",
+    "markers/aruco_2.png": "738d04db94760201fbfc3b3a9c2737924375ea4ed0f20b6716c14953c68e7c8e",
+    "markers/aruco_3.png": "957e5f790cc4f3ba6f304f3bb3951e120656ebb81f99747967a893cc65b03729",
+    "markers/aruco_4.png": "6639d8b59ca953dd982f803e9d4c6e3f88f3affd31d92db747cf6fb63b5f30e2"
+  },
+  "alignment_reference": null,
+  "depth_used": false,
+  "additional_markers": false,
+  "sensor_model": "gripper RGB/PnP only; no base odometry or IMU input",
+  "parent_scene_sha256": "41b166c0c33e6f319ced40eecdafce04b28de0c510caa6be06711c1bfc53c89c",
+  "variation": "two cubes on upper shelf only; xyz, physical riser heights, upright yaw",
+  "perception": "noisy RGB corner projection and calibrated PnP; no depth or ground-truth object-pose observations",
+  "real_robot_deployable": false,
+  "object_count": 2,
+  "marker_ids": [
+    1,
+    2
+  ],
+  "active_shelf_levels": [
+    2
+  ],
+  "lower_shelf_empty": true,
+  "shelf_geometry_preserved": true,
+  "observation_size": 69,
+  "action_size": 4,
+  "base_fixed": true,
+  "geometry_changed": false,
+  "speed_profile": "travel +20%; precision and settling unchanged"
+}

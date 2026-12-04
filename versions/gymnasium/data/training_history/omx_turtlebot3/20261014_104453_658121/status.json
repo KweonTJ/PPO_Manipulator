@@ -1,0 +1,21 @@
+{
+  "status": "training_completed_not_deployment_validated",
+  "steps": 501760,
+  "episodes": 417,
+  "training_successes": 417,
+  "max_phase_histogram": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    417
+  ],
+  "failures": {
+    "success": 417
+  },
+  "last_checkpoint": "omx_turtlebot3.zip"
+}
